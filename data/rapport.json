@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28T10:00+00:00",
+  "date": "2026-11-28T18:10+00:00",
   "premier_passage": false,
   "sources": [
     {
@@ -61,13 +61,13 @@
     {
       "source": "Trouver un logement neuf",
       "page": "https://www.trouver-un-logement-neuf.com/sitemap-programmes.txt",
-      "urls_dans_plan": 2595,
-      "deja_connues": 2595,
-      "lues": 0,
+      "urls_dans_plan": 2585,
+      "deja_connues": 2581,
+      "lues": 4,
       "idf": 0,
-      "sans_localisation": 0,
+      "sans_localisation": 4,
       "echec": 0,
-      "numero_max": 219285
+      "numero_max": 219289
     },
     {
       "source": "Nexity",
@@ -144,23 +144,20 @@
     {
       "source": "Sogeprom",
       "page": "https://www.sogeprom.com/",
-      "blocs": 0,
-      "avec_declencheur": 0,
-      "avec_mot_programme": 0,
+      "blocs": 52,
+      "avec_declencheur": 7,
+      "avec_mot_programme": 7,
       "avec_localisation": 0
     },
     {
       "source": "Sogeprom",
       "page": "https://www.sogeprom.com/programmes",
-      "blocs": 0,
-      "avec_declencheur": 0,
-      "avec_mot_programme": 0,
-      "avec_localisation": 0
+      "non_lue": true
     },
     {
       "source": "Cogedim",
       "page": "https://www.cogedim.com/",
-      "blocs": 123,
+      "blocs": 118,
       "avec_declencheur": 0,
       "avec_mot_programme": 0,
       "avec_localisation": 0
@@ -218,7 +215,7 @@
   "fiches_relues": 0,
   "enrichissement": {
     "ok": 0,
-    "echec_telechargement": 493,
+    "echec_telechargement": 498,
     "sans_promoteur": 0,
     "exemples_sans_promoteur": [],
     "erreurs": [
@@ -244,13 +241,13 @@
       }
     ]
   },
-  "fiches_a_relire": 493,
+  "fiches_a_relire": 498,
   "ventes": {
     "verifiees": 25,
     "vendus_detectes": 0,
     "declares_a_la_main": 0
   },
-  "nouvelles_fiches": 2,
-  "alertes_en_attente": 163,
+  "nouvelles_fiches": 5,
+  "alertes_en_attente": 164,
   "echec_mail": true
 }

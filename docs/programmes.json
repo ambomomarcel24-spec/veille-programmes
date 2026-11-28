@@ -4554,7 +4554,7 @@
     "promoteur_cle": "les-nouveaux-constructeurs",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Le Paris de l'Elégance à Champigny-sur-Marne (94) : programme neuf du T1 au T5, à partir de 241 100 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-19T21:15+00:00"
+    "verifie_le": "2026-11-28T18:10+00:00"
   },
   {
     "id": "9400ccc64bef4552",
@@ -4578,7 +4578,7 @@
     "promoteur_cle": "bnp-paribas-real-estate",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Infinity à Aubervilliers (93) : programme neuf T3, à partir de 399 500 €. Vendu par Bnp Paribas Real Estate.",
-    "verifie_le": "2026-11-19T21:15+00:00"
+    "verifie_le": "2026-11-28T18:10+00:00"
   },
   {
     "id": "42d6faeec1752355",
@@ -4602,7 +4602,7 @@
     "promoteur_cle": "nexity",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Les Ateliers 63 à Aubervilliers (93) : programme neuf du T1 au T5, à partir de 239 420 €. Vendu par Nexity.",
-    "verifie_le": "2026-11-19T21:15+00:00"
+    "verifie_le": "2026-11-28T18:10+00:00"
   },
   {
     "id": "971f3833bf930aa7",
@@ -4626,7 +4626,7 @@
     "promoteur_cle": "marignan",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Le Léopold à Aubervilliers (93) : programme neuf du T1 au T4, à partir de 182 900 €. Vendu par Marignan.",
-    "verifie_le": "2026-11-19T21:15+00:00"
+    "verifie_le": "2026-11-28T18:10+00:00"
   },
   {
     "id": "0069e52927162eb3",
@@ -4650,7 +4650,7 @@
     "promoteur_cle": "les-nouveaux-constructeurs",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Les Terrasses du Canal à Aubervilliers (93) : programme neuf du T1 au T5, à partir de 175 100 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-19T21:15+00:00"
+    "verifie_le": "2026-11-28T18:10+00:00"
   },
   {
     "id": "e66b723954809337",
@@ -4674,7 +4674,7 @@
     "promoteur_cle": "les-nouveaux-constructeurs",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Le Clos des Vertus à Aubervilliers (93) : programme neuf du T3 au T5, à partir de 281 000 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-19T21:15+00:00"
+    "verifie_le": "2026-11-28T18:10+00:00"
   },
   {
     "id": "c79c5edb65feebd6",
@@ -4698,7 +4698,7 @@
     "promoteur_cle": "ogic",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Botany à Aubervilliers (93) : programme neuf du T2 au T4, à partir de 227 000 €. Vendu par Ogic.",
-    "verifie_le": "2026-11-19T21:15+00:00"
+    "verifie_le": "2026-11-28T18:10+00:00"
   },
   {
     "id": "993fb1074c0b4f95",
@@ -4722,7 +4722,7 @@
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Passage Anatole à Aubervilliers (93) : programme neuf du T2 au T4, à partir de 259 354 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-11-19T21:15+00:00"
+    "verifie_le": "2026-11-28T18:10+00:00"
   },
   {
     "id": "f87bab9dedff9b12",
@@ -4746,7 +4746,7 @@
     "promoteur_cle": "marignan",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Villa Panorama à Aubervilliers (93) : programme neuf du T2 au T4, à partir de 242 000 €. Vendu par Marignan.",
-    "verifie_le": "2026-11-19T21:15+00:00"
+    "verifie_le": "2026-11-28T18:10+00:00"
   },
   {
     "id": "da53571c64c4a88d",
@@ -8646,7 +8646,7 @@
       "autre"
     ],
     "texte": "Découvrez Le Rivage à Saint-Ouen-sur-Seine (93) : programme neuf du T2 au T5, à partir de 420 000 €. Vendu par Constructa Promotion.",
-    "verifie_le": "2026-11-19T21:15+00:00",
+    "verifie_le": "2026-11-28T18:10+00:00",
     "promoteur_site": null,
     "promoteur_cle": "constructa-promotion",
     "promoteur_type": "promoteur"
@@ -8670,7 +8670,7 @@
       "autre"
     ],
     "texte": "Découvrez So Heritage à Saint-Ouen-sur-Seine (93) : programme neuf du T1 au T4, à partir de 254 637 €. Vendu par Nexity.",
-    "verifie_le": "2026-11-19T21:15+00:00",
+    "verifie_le": "2026-11-28T18:10+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "promoteur_cle": "nexity",
     "promoteur_type": "promoteur"
@@ -8694,7 +8694,7 @@
       "autre"
     ],
     "texte": "Découvrez Linéa Parc à Noisy-le-Sec (93) : programme neuf du T3 au T4, à partir de 199 000 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-11-19T21:15+00:00",
+    "verifie_le": "2026-11-28T18:10+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur"
@@ -8718,7 +8718,7 @@
       "autre"
     ],
     "texte": "Découvrez Nouvelle Résidence à Noisy-le-Sec (93) : programme neuf du T1 au T4, à partir de 159 000 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-11-19T21:15+00:00",
+    "verifie_le": "2026-11-28T18:10+00:00",
     "promoteur_site": null,
     "promoteur_cle": "kaufman-et-broad",
     "promoteur_type": "promoteur"
@@ -8742,7 +8742,7 @@
       "autre"
     ],
     "texte": "Découvrez Osmoz à Noisy-le-Sec (93) : programme neuf du T1 au T3, à partir de 164 083 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-11-19T21:15+00:00",
+    "verifie_le": "2026-11-28T18:10+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur"
@@ -8766,7 +8766,7 @@
       "autre"
     ],
     "texte": "Découvrez 89 Brement à Noisy-le-Sec (93) : programme neuf du T2 au T4, à partir de 220 000 €. Vendu par VINCI Immobilier Promotion.",
-    "verifie_le": "2026-11-19T21:15+00:00",
+    "verifie_le": "2026-11-28T18:10+00:00",
     "promoteur_site": null,
     "promoteur_cle": "vinci-immobilier-promotion",
     "promoteur_type": "promoteur"
@@ -8790,7 +8790,7 @@
       "autre"
     ],
     "texte": "Découvrez Les Terrasses Flammarion à Melun (77) : programme neuf. Vendu par Nexity.",
-    "verifie_le": "2026-11-19T21:15+00:00",
+    "verifie_le": "2026-11-28T18:10+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "promoteur_cle": "nexity",
     "promoteur_type": "promoteur"
@@ -8814,7 +8814,7 @@
       "autre"
     ],
     "texte": "Découvrez Les Allées du Bois - Tva 7% à Melun (77) : programme neuf du T2 au T3, à partir de 168 224 €. Vendu par Medicis Immobilier Neuf.",
-    "verifie_le": "2026-11-19T21:15+00:00",
+    "verifie_le": "2026-11-28T18:10+00:00",
     "promoteur_site": null,
     "promoteur_cle": "medicis-immobilier-neuf",
     "promoteur_type": "commercialisateur"
@@ -8838,7 +8838,7 @@
       "autre"
     ],
     "texte": "Découvrez Chromatic à Melun (77) : programme neuf du T3 au T4, à partir de 209 542 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-11-19T21:15+00:00",
+    "verifie_le": "2026-11-28T18:10+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur"
@@ -8862,7 +8862,7 @@
       "autre"
     ],
     "texte": "Découvrez Serenova à Melun (77) : programme neuf du T1 au T3, à partir de 136 270 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-11-19T21:15+00:00",
+    "verifie_le": "2026-11-28T18:10+00:00",
     "promoteur_site": null,
     "promoteur_cle": "kaufman-et-broad",
     "promoteur_type": "promoteur"
@@ -8886,7 +8886,7 @@
       "autre"
     ],
     "texte": "Découvrez Green Line à Bagneux (92) : programme neuf du T1 au T5, à partir de 203 088 €. Vendu par Bnp Paribas Real Estate.",
-    "verifie_le": "2026-11-19T21:15+00:00",
+    "verifie_le": "2026-11-28T18:10+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bnp-paribas-real-estate",
     "promoteur_type": "promoteur"
@@ -19191,7 +19191,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Jardins de Saint Ange à Dammarie-les-Lys (77) : programme neuf du T3 au T4, à partir de 214 517 €. Vendu par Stradim.",
-    "verifie_le": "2026-11-19T21:15+00:00",
+    "verifie_le": "2026-11-28T18:10+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -26734,7 +26734,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Hauteurs de Coeuilly à Champigny-sur-Marne (94) : programme neuf T3, à partir de 309 000 €. Vendu par Edouard Denis.",
-    "verifie_le": "2026-11-19T12:41+00:00",
+    "verifie_le": "2026-11-28T18:10+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -27591,7 +27591,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Sienne à Sartrouville (78) : programme neuf. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-11-19T12:45+00:00",
+    "verifie_le": "2026-11-28T18:10+00:00",
     "promoteur_site": "https://bouygues-impulsion.hive-project.fr",
     "alerte_envoyee": false,
     "tags": [
@@ -27617,7 +27617,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Le Panoramic à Champigny-sur-Marne (94) : programme neuf T4, à partir de 411 900 €. Vendu par Medicis Immobilier Neuf.",
-    "verifie_le": "2026-11-19T12:45+00:00",
+    "verifie_le": "2026-11-28T18:10+00:00",
     "promoteur_site": null,
     "alerte_envoyee": false,
     "tags": [
@@ -27643,7 +27643,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Balcons Clémenceau à Meaux (77) : programme neuf du T2 au T4, à partir de 184 000 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-19T12:57+00:00",
+    "verifie_le": "2026-11-28T18:10+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -29528,6 +29528,108 @@
     "enrichi": false,
     "promoteur": "à identifier",
     "origine": "catalogue",
+    "tags": [
+      "autre"
+    ]
+  },
+  {
+    "id": "0caf457b7132204c",
+    "nom": "ADRESSE RARE PARIS 14e",
+    "lieu": "Paris 14eme (75)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/paris-14eme-75/279470739/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "ADRESSE RARE PARIS 14e Paris 14ème Du 2 pièces au 5 pièces à partir de 685 000 € Terrasse Balcon Ascenseur Digicode Paris 14e : l'art de vivre la capitale autrement Au cœur d'un quartier parisien en pleine métamorphose, découvrez une adresse d'exception où patrimoine, nature et architecture contempo",
+    "numero": 279470739,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-11-28T18:10+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "autre"
+    ]
+  },
+  {
+    "id": "e9734b395a821c46",
+    "nom": "QUARTIER RESIDENTIEL",
+    "lieu": "Issy les Moulineaux (92)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/issy-les-moulineaux-92/272643347/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "QUARTIER RESIDENTIEL Issy-les-Moulineaux Du 2 pièces au 4 pièces à partir de 440 000 € Terrasse Balcon Ascenseur Digicode Située à Issy-les-Moulineaux, l’adresse bénéficie d’un environnement résidentiel recherché, entre la gare d’Issy et le centre-ville. À seulement 5 minutes à pied du RER C et à pr",
+    "numero": 272643347,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-11-28T18:10+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "autre"
+    ]
+  },
+  {
+    "id": "de98323741b30589",
+    "nom": "RETROSPECTIVE",
+    "lieu": "Ivry sur Seine (94)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/ivry-sur-seine-94/281553049/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "RETROSPECTIVE Ivry-sur-Seine Du studio au 5 pièces à partir de 199 600 € Jardin Terrasse Balcon Parking Duplex FRAIS DE NOTAIRE OFFERTS* À Ivry Confluences, entre le centre-ville et la Seine, découvrez RÉTROSPECTIVE, une résidence neuve éligible à la TVA réduite à 5,5 % , sous conditions. Elle se si",
+    "numero": 281553049,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-11-28T18:10+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "tva_reduite",
+      "frais_offerts"
+    ]
+  },
+  {
+    "id": "dc1f423fc3f40a04",
+    "nom": "La Marquette",
+    "lieu": "Antony (92)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/antony-92/284812781/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "nouvelle opportunité",
+    "date_publication": null,
+    "extrait": "La Marquette Antony Appartements 2 pièces à partir de 330 000 € Jardin Terrasse Adapté PMR Digicode Dernières opportunités à découvrir — Une adresse recherchée à Antony Appartements neufs à Antony — Idéal pour habiter ou investir Une résidence intimiste au sein d’un environnement [...]",
+    "numero": 284812781,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-11-28T18:10+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "nouvelle opportunité"
+    ]
+  },
+  {
+    "id": "0ab76cd88fb51688",
+    "nom": "ORLY 1C - Parc en Seine",
+    "lieu": "Orly (94)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/orly-94/288204039/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "ORLY 1C - Parc en Seine Orly Plusieurs logements Prix : nous contacter Découvrez cette résidence neuve à Orly, au cœur de l'écoquartier Parcs en Scène. Du studio au 5 pièces, les appartements neufs bénéficient d'espaces extérieurs, d'un jardin paysager et d'une [...]",
+    "numero": 288204039,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-11-28T18:10+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "alerte",
+    "alerte_envoyee": false,
     "tags": [
       "autre"
     ]
