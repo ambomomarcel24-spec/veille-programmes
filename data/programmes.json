@@ -4794,7 +4794,7 @@
     "promoteur_cle": "les-nouveaux-constructeurs",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Les Allées du Parc à Aubervilliers (93) : programme neuf du T1 au T5, à partir de 223 100 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-20T11:09+00:00"
+    "verifie_le": "2026-11-29T08:29+00:00"
   },
   {
     "id": "bdbc431cd8677578",
@@ -4818,7 +4818,7 @@
     "promoteur_cle": "medicis-immobilier-neuf",
     "promoteur_type": "commercialisateur",
     "texte": "Découvrez Le Lumen à Aubervilliers (93) : programme neuf du T3 au T4, à partir de 259 900 €. Vendu par Medicis Immobilier Neuf.",
-    "verifie_le": "2026-11-20T11:09+00:00"
+    "verifie_le": "2026-11-29T08:29+00:00"
   },
   {
     "id": "60d9352c5f82fcdb",
@@ -4842,7 +4842,7 @@
     "promoteur_cle": "cogedim",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Prochainement à Aubervilliers à Aubervilliers (93) : programme neuf du T2 au T4, à partir de 222 000 €. Vendu par Cogedim.",
-    "verifie_le": "2026-11-20T11:09+00:00"
+    "verifie_le": "2026-11-29T08:29+00:00"
   },
   {
     "id": "20086abbd770786c",
@@ -4866,7 +4866,7 @@
     "promoteur_cle": "vinci-immobilier-promotion",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Passerelle du Chemin Vert à Aubervilliers (93) : programme neuf du T1 au T4, à partir de 199 000 €. Vendu par VINCI Immobilier Promotion.",
-    "verifie_le": "2026-11-20T11:09+00:00"
+    "verifie_le": "2026-11-29T08:29+00:00"
   },
   {
     "id": "4a25f1ae124ea631",
@@ -9436,7 +9436,7 @@
       "autre"
     ],
     "texte": "Découvrez Villa Victoria à Saint-Fargeau-Ponthierry (77) : programme neuf du T2 au T5, à partir de 209 000 €. Vendu par Stradim.",
-    "verifie_le": "2026-11-20T11:09+00:00",
+    "verifie_le": "2026-11-29T08:29+00:00",
     "promoteur_site": null,
     "promoteur_cle": "stradim",
     "promoteur_type": "promoteur"
@@ -9461,7 +9461,7 @@
       "autre"
     ],
     "texte": "Découvrez Le Clos Gaillardet à Le Plessis-Bouchard (95) : programme neuf du T2 au T4, à partir de 161 000 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-11-20T11:09+00:00",
+    "verifie_le": "2026-11-29T08:29+00:00",
     "promoteur_site": null,
     "promoteur_cle": "kaufman-et-broad",
     "promoteur_type": "promoteur"
@@ -9486,7 +9486,7 @@
       "autre"
     ],
     "texte": "Découvrez Chennevières-sur-Marne C1 à Chennevières-sur-Marne (94) : programme neuf T3, à partir de 315 900 €. Vendu par Sas Capi.",
-    "verifie_le": "2026-11-20T11:09+00:00",
+    "verifie_le": "2026-11-29T08:29+00:00",
     "promoteur_site": null,
     "promoteur_cle": "sas-capi",
     "promoteur_type": "promoteur"
@@ -9511,7 +9511,7 @@
       "autre"
     ],
     "texte": "Découvrez Le Clos des Champagnes à Montesson (78) : programme neuf. Vendu par Cogedim.",
-    "verifie_le": "2026-11-20T11:09+00:00",
+    "verifie_le": "2026-11-29T08:29+00:00",
     "promoteur_site": "https://cogedim.com",
     "promoteur_cle": "cogedim",
     "promoteur_type": "promoteur"
@@ -9536,7 +9536,7 @@
       "autre"
     ],
     "texte": "Découvrez Envol à Vélizy-Villacoublay (78) : programme neuf T4, à partir de 520 000 €. Vendu par Bnp Paribas Real Estate.",
-    "verifie_le": "2026-11-20T11:09+00:00",
+    "verifie_le": "2026-11-29T08:29+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bnp-paribas-real-estate",
     "promoteur_type": "promoteur"
@@ -9561,7 +9561,7 @@
       "autre"
     ],
     "texte": "Découvrez Résidence Sisley à Pontoise (95) : programme neuf T3, à partir de 245 000 €. Vendu par Interconstruction Amenagement.",
-    "verifie_le": "2026-11-20T11:09+00:00",
+    "verifie_le": "2026-11-29T08:29+00:00",
     "promoteur_site": null,
     "promoteur_cle": "interconstruction-amenagement",
     "promoteur_type": "promoteur"
@@ -9586,7 +9586,7 @@
       "autre"
     ],
     "texte": "Découvrez Le Clos du Buisson à Plaisir (78) : programme neuf T2, à partir de 240 000 €. Vendu par Cogedim.",
-    "verifie_le": "2026-11-20T11:09+00:00",
+    "verifie_le": "2026-11-29T08:29+00:00",
     "promoteur_site": "https://cogedim.com",
     "promoteur_cle": "cogedim",
     "promoteur_type": "promoteur"
@@ -9611,7 +9611,7 @@
       "autre"
     ],
     "texte": "Découvrez Bientôt à Savigny le Temple à Savigny-le-Temple (77) : programme neuf du T1 au T4, à partir de 145 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-11-20T11:09+00:00",
+    "verifie_le": "2026-11-29T08:29+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "promoteur_cle": "nexity",
     "promoteur_type": "promoteur"
@@ -9636,7 +9636,7 @@
       "autre"
     ],
     "texte": "Découvrez Fresnes à Fresnes (94) : programme neuf du T1 au T5. Vendu par Icade Promotion.",
-    "verifie_le": "2026-11-20T11:09+00:00",
+    "verifie_le": "2026-11-29T08:29+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur"
@@ -9661,7 +9661,7 @@
       "autre"
     ],
     "texte": "Découvrez Villa Lena à Pierrefitte-sur-Seine (93) : programme neuf T3, à partir de 232 400 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-11-20T11:09+00:00",
+    "verifie_le": "2026-11-29T08:29+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur"
@@ -9686,7 +9686,7 @@
       "autre"
     ],
     "texte": "Découvrez Symbiose à Ballainvilliers (91) : programme neuf du T2 au T4, à partir de 199 000 €. Vendu par Medicis Immobilier Neuf.",
-    "verifie_le": "2026-11-20T11:09+00:00",
+    "verifie_le": "2026-11-29T08:29+00:00",
     "promoteur_site": null,
     "promoteur_cle": "medicis-immobilier-neuf",
     "promoteur_type": "commercialisateur"
@@ -9711,7 +9711,7 @@
       "autre"
     ],
     "texte": "Découvrez Les Jardins de Bellevue à La Courneuve (93) : programme neuf T4, à partir de 333 204 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-11-20T11:09+00:00",
+    "verifie_le": "2026-11-29T08:29+00:00",
     "promoteur_site": null,
     "promoteur_cle": "kaufman-et-broad",
     "promoteur_type": "promoteur"
@@ -9736,7 +9736,7 @@
       "autre"
     ],
     "texte": "Découvrez La Marina à Cormeilles-en-Parisis (95) : programme neuf T5, à partir de 606 000 €. Vendu par Bnp Paribas Real Estate.",
-    "verifie_le": "2026-11-20T11:09+00:00",
+    "verifie_le": "2026-11-29T08:29+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bnp-paribas-real-estate",
     "promoteur_type": "promoteur"
@@ -9761,7 +9761,7 @@
       "autre"
     ],
     "texte": "Découvrez Nozay - rue de Versailles à Nozay (91) : programme neuf. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-11-20T11:09+00:00",
+    "verifie_le": "2026-11-29T08:29+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur"
@@ -9786,7 +9786,7 @@
       "autre"
     ],
     "texte": "Découvrez Équinoxe à Orsay (91) : programme neuf du T2 au T4, à partir de 276 000 €. Vendu par Quartus.",
-    "verifie_le": "2026-11-20T11:09+00:00",
+    "verifie_le": "2026-11-29T08:29+00:00",
     "promoteur_site": null,
     "promoteur_cle": "quartus",
     "promoteur_type": "promoteur"
@@ -19429,7 +19429,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Patio des Arts à Le Perreux-sur-Marne (94) : programme neuf T4, à partir de 532 100 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-20T02:53+00:00",
+    "verifie_le": "2026-11-29T08:29+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -19454,7 +19454,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Domaine des Lys à Carrières-sous-Poissy (78) : programme neuf du T2 au T3, à partir de 207 100 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-20T02:53+00:00",
+    "verifie_le": "2026-11-29T08:29+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -19479,7 +19479,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Villa Delacroix à Saint-Maurice (94) : programme neuf T4, à partir de 736 500 €. Vendu par Edifipierre.",
-    "verifie_le": "2026-11-20T02:53+00:00",
+    "verifie_le": "2026-11-29T08:29+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -19504,7 +19504,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Vertex Typ'O à Vaujours (93) : programme neuf, à partir de 377 000 €. Vendu par Edifipierre.",
-    "verifie_le": "2026-11-20T02:53+00:00",
+    "verifie_le": "2026-11-29T08:29+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -19529,7 +19529,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Patio des Artistes à Chatou (78) : programme neuf du T3 au T4, à partir de 448 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-11-20T11:09+00:00",
+    "verifie_le": "2026-11-29T08:29+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -19554,7 +19554,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Villa des Ormes à Le Perreux-sur-Marne (94) : programme neuf du T2 au T4, à partir de 284 900 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-20T11:09+00:00",
+    "verifie_le": "2026-11-29T08:29+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -29655,6 +29655,46 @@
       "frais_offerts",
       "travaux_en_cours",
       "bons_plans"
+    ]
+  },
+  {
+    "id": "8b1baecb3e6a50c1",
+    "nom": "KOTO",
+    "lieu": "Rueil Malmaison (92)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/rueil-malmaison-92/175813173/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "nouvelle opportunité",
+    "date_publication": null,
+    "extrait": "KOTO Rueil-Malmaison Maison 6 pièces 1 150 000 € Jardin Terrasse Digicode Dernière maison a vendre , profitez des dernières opportunités. Koto est un projet rare et haut de gamme créant des villas situées sur un emplacement extrêmement prisé de Rueil-Malmaison et [...]",
+    "numero": 175813173,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-11-29T08:29+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "nouvelle opportunité"
+    ]
+  },
+  {
+    "id": "50b3275fb090be85",
+    "nom": "Hébert lot F",
+    "lieu": "Paris 18eme (75)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/paris-18eme-75/282488403/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "Hébert lot F Paris 18ème Du 2 pièces au 5 pièces à partir de 240 000 € Balcon Ascenseur Adapté PMR Jusqu'au 7 janvier 2027, candidatez sur le site internet de la Foncière de la Ville de Paris pour devenir propriétaire en Bail réel solidaire de votre futur logement neuf ! Du T2 au T5, les 71 [...]",
+    "numero": 282488403,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-11-29T08:29+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "autre"
     ]
   }
 ]

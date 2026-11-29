@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29T00:19+00:00",
+  "date": "2026-11-29T08:29+00:00",
   "premier_passage": false,
   "sources": [
     {
@@ -218,7 +218,7 @@
   "fiches_relues": 0,
   "enrichissement": {
     "ok": 0,
-    "echec_telechargement": 499,
+    "echec_telechargement": 501,
     "sans_promoteur": 0,
     "exemples_sans_promoteur": [],
     "erreurs": [
@@ -244,13 +244,13 @@
       }
     ]
   },
-  "fiches_a_relire": 499,
+  "fiches_a_relire": 501,
   "ventes": {
     "verifiees": 25,
     "vendus_detectes": 0,
     "declares_a_la_main": 0
   },
-  "nouvelles_fiches": 1,
+  "nouvelles_fiches": 2,
   "alertes_en_attente": 164,
   "echec_mail": true
 }
