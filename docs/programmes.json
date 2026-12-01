@@ -2780,7 +2780,7 @@
     "promoteur_cle": "quartus",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Reflets à Saint-Denis (93) : programme neuf du T3 au T5, à partir de 276 000 €. Vendu par Quartus.",
-    "verifie_le": "2026-11-21T22:56+00:00"
+    "verifie_le": "2026-12-01T10:31+00:00"
   },
   {
     "id": "af1015ed8edfdb64",
@@ -2804,7 +2804,7 @@
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Time à Saint-Denis (93) : programme neuf du T2 au T4, à partir de 198 800 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-11-21T22:56+00:00"
+    "verifie_le": "2026-12-01T10:31+00:00"
   },
   {
     "id": "b35a2ab0df778a99",
@@ -2828,7 +2828,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Saint Denis - les Venelles du Landy à Saint-Denis (93) : programme neuf du T3 au T5, à partir de 314 000 €. Vendu par Eiffage Immobilier.",
     "promoteur_site": "https://www.eiffage-immobilier.com",
-    "verifie_le": "2026-11-21T22:56+00:00"
+    "verifie_le": "2026-12-01T10:31+00:00"
   },
   {
     "id": "a7e5663d2474b4b3",
@@ -2852,7 +2852,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Le Jade à Saint-Denis (93) : programme neuf du T1 au T4, à partir de 184 000 €. Vendu par Marignan.",
     "promoteur_site": "https://marignan-immobilier.com",
-    "verifie_le": "2026-11-21T22:56+00:00"
+    "verifie_le": "2026-12-01T10:31+00:00"
   },
   {
     "id": "72ac596b99b84b03",
@@ -5538,7 +5538,7 @@
     "promoteur_cle": "quartus",
     "promoteur_type": "promoteur",
     "texte": "Découvrez L'Aparté à Issy-les-Moulineaux (92) : programme neuf du T2 au T3, à partir de 405 000 €. Vendu par Quartus.",
-    "verifie_le": "2026-11-21T22:56+00:00"
+    "verifie_le": "2026-12-01T10:31+00:00"
   },
   {
     "id": "3f66bdfe93c1b725",
@@ -5562,7 +5562,7 @@
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Orion à Issy-les-Moulineaux (92) : programme neuf du T1 au T5, à partir de 323 000 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-11-21T22:56+00:00"
+    "verifie_le": "2026-12-01T10:31+00:00"
   },
   {
     "id": "d97e1cbc70b6d1b4",
@@ -5586,7 +5586,7 @@
     "promoteur_cle": "demathieu-bard-immobilier",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Perle d'Issy à Issy-les-Moulineaux (92) : programme neuf du T1 au T5, à partir de 269 000 €. Vendu par Demathieu Bard Immobilier.",
-    "verifie_le": "2026-11-21T22:56+00:00"
+    "verifie_le": "2026-12-01T10:31+00:00"
   },
   {
     "id": "f9c8ac0d797bf66c",
@@ -5610,7 +5610,7 @@
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Quietude à Issy-les-Moulineaux (92) : programme neuf du T3 au T6, à partir de 529 000 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-11-21T22:56+00:00"
+    "verifie_le": "2026-12-01T10:31+00:00"
   },
   {
     "id": "42c23e1e6ea91eef",
@@ -5634,7 +5634,7 @@
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur",
     "texte": "Découvrez 29 Hoche à Issy-les-Moulineaux (92) : programme neuf T4, à partir de 798 000 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-11-21T22:56+00:00"
+    "verifie_le": "2026-12-01T10:31+00:00"
   },
   {
     "id": "794c63fbfb687fec",
@@ -12238,7 +12238,7 @@
       "autre"
     ],
     "texte": "Découvrez Prochainement à Bezons (95) : programme neuf du T2 au T4, à partir de 245 900 €. Vendu par Marignan.",
-    "verifie_le": "2026-11-21T17:14+00:00",
+    "verifie_le": "2026-12-01T10:31+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "promoteur_cle": "marignan",
     "promoteur_type": "promoteur"
@@ -12263,7 +12263,7 @@
       "autre"
     ],
     "texte": "Découvrez Villa Louis-Alexandre - Maisons à Neauphle-le-Château (78) : programme neuf du T4 au T5, à partir de 403 800 €. Vendu par Marignan.",
-    "verifie_le": "2026-11-21T22:56+00:00",
+    "verifie_le": "2026-12-01T10:31+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "promoteur_cle": "marignan",
     "promoteur_type": "promoteur"
@@ -12288,7 +12288,7 @@
       "autre"
     ],
     "texte": "Découvrez 30 Mozart à Clichy-la-Garenne (92) : programme neuf du T1 au T5, à partir de 347 700 €. Vendu par Interconstruction Amenagement.",
-    "verifie_le": "2026-11-21T22:56+00:00",
+    "verifie_le": "2026-12-01T10:31+00:00",
     "promoteur_site": null,
     "promoteur_cle": "interconstruction-amenagement",
     "promoteur_type": "promoteur"
@@ -12313,7 +12313,7 @@
       "autre"
     ],
     "texte": "Découvrez 90 République à Saint-Cloud (92) : programme neuf du T2 au T4, à partir de 355 000 €. Vendu par Emerige.",
-    "verifie_le": "2026-11-21T22:56+00:00",
+    "verifie_le": "2026-12-01T10:31+00:00",
     "promoteur_site": "https://www.emerige.com",
     "promoteur_cle": "emerige",
     "promoteur_type": "promoteur"
@@ -12338,7 +12338,7 @@
       "autre"
     ],
     "texte": "Découvrez Villa Antoinette à Poissy (78) : programme neuf du T1 au T5, à partir de 158 300 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-11-21T22:56+00:00",
+    "verifie_le": "2026-12-01T10:31+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur"
@@ -12363,7 +12363,7 @@
       "autre"
     ],
     "texte": "Découvrez Les Terrasses d'Adria II à Ermont (95) : programme neuf du T1 au T5, à partir de 191 658 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-11-21T22:56+00:00",
+    "verifie_le": "2026-12-01T10:31+00:00",
     "promoteur_site": null,
     "promoteur_cle": "kaufman-et-broad",
     "promoteur_type": "promoteur"
@@ -12388,7 +12388,7 @@
       "autre"
     ],
     "texte": "Découvrez Les Jardins Gabriel à Arcueil (94) : programme neuf du T1 au T4, à partir de 195 700 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-11-21T22:56+00:00",
+    "verifie_le": "2026-12-01T10:31+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur"
@@ -12492,7 +12492,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Prochainement à Bezons à Bezons (95) : programme neuf du T2 au T3. Vendu par Cogedim.",
-    "verifie_le": "2026-11-21T22:56+00:00",
+    "verifie_le": "2026-12-01T10:31+00:00",
     "promoteur_site": "https://cogedim.com",
     "tags": [
       "autre"
@@ -22377,7 +22377,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez L Ecrin des Cantoux à Ormesson-sur-Marne (94) : programme neuf du T2 au T3, à partir de 214 000 €. Vendu par Medicis Immobilier Neuf.",
-    "verifie_le": "2026-11-21T17:14+00:00",
+    "verifie_le": "2026-12-01T10:31+00:00",
     "promoteur_site": null,
     "alerte_envoyee": false,
     "tags": [
@@ -23481,7 +23481,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Test Ultim à Clichy (92) : programme neuf. Vendu par Edouard Denis.",
-    "verifie_le": "2026-11-21T17:14+00:00",
+    "verifie_le": "2026-12-01T10:31+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -23506,7 +23506,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Grandeur Nature à Bussy-Saint-Georges (77) : programme neuf T3, à partir de 354 000 €. Vendu par Medicis Immobilier Neuf.",
-    "verifie_le": "2026-11-21T17:14+00:00",
+    "verifie_le": "2026-12-01T10:31+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -23531,7 +23531,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Terrasses du Chateau à Le Mesnil-le-Roi (78) : programme neuf du T3 au T5, à partir de 384 800 €. Vendu par Marignan.",
-    "verifie_le": "2026-11-21T17:14+00:00",
+    "verifie_le": "2026-12-01T10:31+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "tags": [
       "autre"
@@ -26062,7 +26062,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Clos des Bleuets BRS à Beauchamp (95) : programme neuf. Vendu par Eiffage Immobilier.",
-    "verifie_le": "2026-11-21T17:14+00:00",
+    "verifie_le": "2026-12-01T10:31+00:00",
     "promoteur_site": "https://www.eiffage-immobilier.com",
     "tags": [
       "autre"
@@ -26087,7 +26087,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Rive Liberté à Clichy (92) : programme neuf du T1 au T5, à partir de 326 000 €. Vendu par Cogedim.",
-    "verifie_le": "2026-11-21T17:14+00:00",
+    "verifie_le": "2026-12-01T10:31+00:00",
     "promoteur_site": "https://cogedim.com",
     "tags": [
       "autre"
@@ -26112,7 +26112,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Voltige - Bail Réel et Solidaire à Sartrouville (78) : programme neuf du T2 au T4, à partir de 156 000 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-11-21T17:14+00:00",
+    "verifie_le": "2026-12-01T10:31+00:00",
     "promoteur_site": "https://bouygues-impulsion.hive-project.fr",
     "tags": [
       "autre"
@@ -26137,7 +26137,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Solstice à Mantes-la-Jolie (78) : programme neuf du T2 au T4, à partir de 184 300 €. Vendu par Marignan.",
-    "verifie_le": "2026-11-21T17:14+00:00",
+    "verifie_le": "2026-12-01T10:31+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "tags": [
       "autre"
@@ -29784,5 +29784,50 @@
     "tags": [
       "avant-première"
     ]
+  },
+  {
+    "id": "0fcfd36ea33a8f20",
+    "nom": "LE PANORAMIC",
+    "lieu": "Champigny sur Marne (94)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/champigny-sur-marne-94/251791729/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "LE PANORAMIC Champigny-sur-Marne Appartement 4 pièces 411 900 € Terrasse Balcon Parking Ascenseur Digicode Profitez du chèque bonus accession de 2 500€ pour devenir propriétaire ! DERNIERE OPPORTUNITE T4 !! PROFITEZ DE LA TVA RÉDUITE !! Découvrez la future résidence LE PANORAMIC à Champigny, un proj",
+    "numero": 251791729,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-12-01T10:31+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "tva_reduite"
+    ]
+  },
+  {
+    "id": "01cb56bcab1e25f4",
+    "nom": "Orly- Parcs en Scène",
+    "lieu": "Orly- Parcs en Scène - Orly (94)",
+    "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/orly-programme-orly-parcs-en-scene-219294-13179.html",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "Orly- Parcs en Scène - Orly (94)",
+    "numero": 219294,
+    "source": "Trouver un logement neuf",
+    "promoteur": "Bouygues Immobilier National",
+    "contacts": [],
+    "detecte_le": "2026-12-01T10:31+00:00",
+    "enrichi": true,
+    "origine": "catalogue",
+    "texte": "Découvrez Orly- Parcs en Scène à Orly (94) : programme neuf. Vendu par Bouygues Immobilier National.",
+    "verifie_le": "2026-12-01T10:48+00:00",
+    "promoteur_site": "https://bouygues-impulsion.hive-project.fr",
+    "tags": [
+      "autre"
+    ],
+    "promoteur_cle": "bouygues-immobilier-national",
+    "promoteur_type": "promoteur"
   }
 ]
