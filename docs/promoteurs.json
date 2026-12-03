@@ -26,7 +26,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-02T08:36+00:00",
+    "maj": "2026-12-03T11:07+00:00",
     "type": "promoteur"
   },
   "cogedim": {
@@ -321,7 +321,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-02T08:36+00:00",
+    "maj": "2026-12-03T11:07+00:00",
     "type": "promoteur"
   },
   "eiffage-immobilier": {
@@ -544,7 +544,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-02T08:36+00:00",
+    "maj": "2026-12-03T11:07+00:00",
     "type": "promoteur"
   },
   "emerige": {
@@ -683,7 +683,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-02T08:36+00:00",
+    "maj": "2026-12-03T11:07+00:00",
     "type": "promoteur"
   },
   "fair-promotion": {
@@ -719,7 +719,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-02T08:36+00:00",
+    "maj": "2026-12-03T11:07+00:00",
     "type": "promoteur"
   },
   "groupe-edouard-denis": {
@@ -737,7 +737,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-02T08:36+00:00",
+    "maj": "2026-12-03T11:07+00:00",
     "type": "promoteur"
   },
   "kaufman-broad": {
@@ -774,7 +774,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-02T08:36+00:00",
+    "maj": "2026-12-03T11:07+00:00",
     "type": "promoteur"
   },
   "legendre-immobilier": {
@@ -792,7 +792,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-02T08:36+00:00",
+    "maj": "2026-12-03T11:07+00:00",
     "type": "promoteur"
   },
   "lutetia-promotion": {
@@ -816,7 +816,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-02T08:36+00:00",
+    "maj": "2026-12-03T11:07+00:00",
     "type": "promoteur"
   },
   "les-nouveaux-constructeurs": {
@@ -1555,7 +1555,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-02T08:36+00:00",
+    "maj": "2026-12-03T11:07+00:00",
     "type": "promoteur"
   },
   "marignan": {
@@ -1910,7 +1910,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-02T08:36+00:00",
+    "maj": "2026-12-03T11:07+00:00",
     "type": "promoteur"
   },
   "nexity": {
@@ -2439,7 +2439,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-02T08:36+00:00",
+    "maj": "2026-12-03T11:07+00:00",
     "type": "promoteur"
   },
   "sogeprom-realisations": {
@@ -2457,7 +2457,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-02T08:36+00:00",
+    "maj": "2026-12-03T11:07+00:00",
     "type": "promoteur"
   },
   "valloire-habitat": {
@@ -2475,7 +2475,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-02T08:36+00:00",
+    "maj": "2026-12-03T11:07+00:00",
     "type": "promoteur"
   },
   "vinci-immobilier": {
@@ -2536,7 +2536,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-02T08:36+00:00",
+    "maj": "2026-12-03T11:07+00:00",
     "type": "promoteur"
   },
   "simmeo": {
@@ -4679,12 +4679,18 @@
         "lieu": "Orly- Parcs en Scène - Orly (94)",
         "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/orly-programme-orly-parcs-en-scene-219294-13179.html",
         "statut": "autre"
+      },
+      {
+        "nom": "Art'Mony",
+        "lieu": "Art'Mony - Thiais (94)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/thiais-programme-artmony-218149-13179.html",
+        "statut": "autre"
       }
     ],
     "sources": [
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-01T10:48+00:00",
+    "maj": "2026-12-03T11:26+00:00",
     "type": "promoteur"
   },
   "interconstruction-amenagement": {
@@ -5202,13 +5208,19 @@
         "lieu": "Les Terrasses Marceau TR2 D1 - Drancy (93)",
         "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/drancy-programme-les-terrasses-marceau-tr2-d1-208988-295.html",
         "statut": "autre"
+      },
+      {
+        "nom": "Orly Confluence",
+        "lieu": "Orly Confluence - la Loire TR 2 - Orly (94)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/orly-programme-orly-confluence-la-loire-tr-2-219299-295.html",
+        "statut": "autre"
       }
     ],
     "sources": [
       "Trouver un logement neuf",
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-11-22T19:32+00:00",
+    "maj": "2026-12-03T11:12+00:00",
     "type": "promoteur"
   },
   "kaufman-et-broad": {
@@ -5839,6 +5851,24 @@
       "Trouver un logement neuf"
     ],
     "maj": "2026-10-23T14:53+00:00",
+    "type": "promoteur"
+  },
+  "sogeprom": {
+    "nom": "Sogeprom",
+    "site": null,
+    "emails": [],
+    "programmes": [
+      {
+        "nom": "Horizon",
+        "lieu": "Horizon - Chevilly-Larue (94)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/chevilly-larue-programme-horizon-219298-13133.html",
+        "statut": "autre"
+      }
+    ],
+    "sources": [
+      "Trouver un logement neuf"
+    ],
+    "maj": "2026-12-03T11:12+00:00",
     "type": "promoteur"
   }
 }
