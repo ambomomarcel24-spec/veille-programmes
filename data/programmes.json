@@ -6683,7 +6683,7 @@
     "promoteur_cle": "bnp-paribas-real-estate",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Panorama Beaurivage - Montsouris à Clamart (92) : programme neuf du T2 au T5, à partir de 350 000 €. Vendu par Bnp Paribas Real Estate.",
-    "verifie_le": "2026-11-24T05:48+00:00"
+    "verifie_le": "2026-12-05T16:16+00:00"
   },
   {
     "id": "f6336e6ff1c6903e",
@@ -6707,7 +6707,7 @@
     "promoteur_cle": "les-nouveaux-constructeurs",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Victor's Square à Clamart (92) : programme neuf du T1 au T4, à partir de 291 100 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-24T05:48+00:00"
+    "verifie_le": "2026-12-05T16:16+00:00"
   },
   {
     "id": "d655d3bc9e42c94a",
@@ -6731,7 +6731,7 @@
     "promoteur_cle": "bnp-paribas-real-estate",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Panorama Beaurivage - Bagatelle à Clamart (92) : programme neuf du T3 au T5, à partir de 467 000 €. Vendu par Bnp Paribas Real Estate.",
-    "verifie_le": "2026-11-24T05:48+00:00"
+    "verifie_le": "2026-12-05T16:16+00:00"
   },
   {
     "id": "35a0ac71419c2c8c",
@@ -6755,7 +6755,7 @@
     "promoteur_cle": "bnp-paribas-real-estate",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Panorama Beaurivage - Tuileries à Clamart (92) : programme neuf du T2 au T5, à partir de 332 000 €. Vendu par Bnp Paribas Real Estate.",
-    "verifie_le": "2026-11-24T05:48+00:00"
+    "verifie_le": "2026-12-05T16:16+00:00"
   },
   {
     "id": "e710df21f4e280c7",
@@ -6779,7 +6779,7 @@
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Opalya à Clamart (92) : programme neuf du T2 au T4, à partir de 264 916 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-11-24T05:48+00:00"
+    "verifie_le": "2026-12-05T16:16+00:00"
   },
   {
     "id": "7d1ac5531d287c0a",
@@ -14579,7 +14579,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Central Quai 2 à Villeneuve-la-Garenne (92) : programme neuf du T1 au T5, à partir de 190 779 €. Vendu par Eiffage Immobilier.",
-    "verifie_le": "2026-11-23T21:01+00:00",
+    "verifie_le": "2026-12-05T16:16+00:00",
     "promoteur_site": "https://www.eiffage-immobilier.com",
     "tags": [
       "autre"
@@ -14604,7 +14604,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Villas Aolini à Ollainville (91) : programme neuf, à partir de 357 000 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-11-23T21:01+00:00",
+    "verifie_le": "2026-12-05T16:16+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -14629,7 +14629,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Essencia à Ormesson-sur-Marne (94) : programme neuf du T1 au T5, à partir de 172 000 €. Vendu par Demathieu Bard Immobilier.",
-    "verifie_le": "2026-11-23T21:01+00:00",
+    "verifie_le": "2026-12-05T16:16+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -14654,7 +14654,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Plaisancia à Neuilly-Plaisance (93) : programme neuf du T1 au T5, à partir de 160 009 €. Vendu par Edouard Denis.",
-    "verifie_le": "2026-11-23T21:01+00:00",
+    "verifie_le": "2026-12-05T16:16+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -14679,7 +14679,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Orly Confluence à Orly (94) : programme neuf du T2 au T4, à partir de 240 000 €. Vendu par VINCI Immobilier Promotion.",
-    "verifie_le": "2026-11-23T21:01+00:00",
+    "verifie_le": "2026-12-05T16:16+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -14704,7 +14704,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Haras à Marly-la-Ville (95) : programme neuf T3, à partir de 269 900 €. Vendu par Foncim Promotion.",
-    "verifie_le": "2026-11-23T21:01+00:00",
+    "verifie_le": "2026-12-05T16:16+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -14729,7 +14729,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Cadence à Montigny-lès-Cormeilles (95) : programme neuf du T2 au T4, à partir de 228 200 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-11-23T21:01+00:00",
+    "verifie_le": "2026-12-05T16:16+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "tags": [
       "autre"
@@ -14754,7 +14754,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez L'Atelier du Parc à Juvisy-sur-Orge (91) : programme neuf du T2 au T5, à partir de 200 400 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-24T05:48+00:00",
+    "verifie_le": "2026-12-05T16:16+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -14779,7 +14779,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez 21 Saclay à Châtenay-Malabry (92) : programme neuf du T1 au T4, à partir de 209 000 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-11-24T05:48+00:00",
+    "verifie_le": "2026-12-05T16:16+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "tags": [
       "autre"
@@ -14804,7 +14804,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Jardins de Cos à Villemomble (93) : programme neuf du T1 au T4, à partir de 230 000 €. Vendu par Edouard Denis.",
-    "verifie_le": "2026-11-24T05:48+00:00",
+    "verifie_le": "2026-12-05T16:16+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -14829,7 +14829,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Hameau des Coteaux à Villabe (91) : programme neuf du T2 au T4, à partir de 190 000 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-24T05:48+00:00",
+    "verifie_le": "2026-12-05T16:16+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -14854,7 +14854,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Clos Herbron à Viroflay (78) : programme neuf du T1 au T3, à partir de 236 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-11-24T05:48+00:00",
+    "verifie_le": "2026-12-05T16:16+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -14879,7 +14879,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Résidence Madria à Méry-sur-Oise (95) : programme neuf du T1 au T4, à partir de 141 000 €. Vendu par Cogedim.",
-    "verifie_le": "2026-11-24T05:48+00:00",
+    "verifie_le": "2026-12-05T16:16+00:00",
     "promoteur_site": "https://cogedim.com",
     "tags": [
       "autre"
@@ -14904,7 +14904,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Lignes d'Art à Thiais (94) : programme neuf du T1 au T4, à partir de 213 400 €. Vendu par Cogedim.",
-    "verifie_le": "2026-11-24T05:48+00:00",
+    "verifie_le": "2026-12-05T16:16+00:00",
     "promoteur_site": "https://cogedim.com",
     "tags": [
       "autre"
@@ -15011,7 +15011,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Seine de Vies à Villennes-sur-Seine (78) : programme neuf du T1 au T4, à partir de 156 000 €. Vendu par Cogedim.",
-    "verifie_le": "2026-11-24T05:48+00:00",
+    "verifie_le": "2026-12-05T16:16+00:00",
     "promoteur_site": "https://cogedim.com",
     "alerte_envoyee": false,
     "tags": [
@@ -15037,7 +15037,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Coeur Jardin à Stains (93) : programme neuf du T2 au T4, à partir de 169 000 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-24T05:48+00:00",
+    "verifie_le": "2026-12-05T16:16+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -23807,7 +23807,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Osmose à Fresnes (94) : programme neuf du T1 au T5. Vendu par Icade Promotion.",
-    "verifie_le": "2026-11-23T21:01+00:00",
+    "verifie_le": "2026-12-05T16:16+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "tags": [
       "autre"
@@ -27172,7 +27172,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Domaine Héritage à Châtenay-Malabry (92) : programme neuf du T2 au T3. Vendu par Cogedim.",
-    "verifie_le": "2026-11-23T21:01+00:00",
+    "verifie_le": "2026-12-05T16:16+00:00",
     "promoteur_site": "https://cogedim.com",
     "alerte_envoyee": false,
     "tags": [
@@ -27198,7 +27198,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Clos Aragon à Malakoff (92) : programme neuf du T2 au T4, à partir de 276 000 €. Vendu par Cogedim.",
-    "verifie_le": "2026-11-23T21:01+00:00",
+    "verifie_le": "2026-12-05T16:16+00:00",
     "promoteur_site": "https://cogedim.com",
     "alerte_envoyee": false,
     "tags": [
@@ -27224,7 +27224,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Node à La Courneuve (93) : programme neuf du T1 au T5, à partir de 165 000 €. Vendu par Demathieu Bard Immobilier.",
-    "verifie_le": "2026-11-23T21:01+00:00",
+    "verifie_le": "2026-12-05T16:16+00:00",
     "promoteur_site": null,
     "alerte_envoyee": false,
     "tags": [
@@ -30375,5 +30375,57 @@
     "tags": [
       "nouvelle opportunité"
     ]
+  },
+  {
+    "id": "61987cf34b314208",
+    "nom": "Villa Le Rolland",
+    "lieu": "Villa Le Rolland - Drancy (93)",
+    "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/drancy-programme-villa-le-rolland-219325-672.html",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "Villa Le Rolland - Drancy (93)",
+    "numero": 219325,
+    "source": "Trouver un logement neuf",
+    "promoteur": "Marignan",
+    "contacts": [],
+    "detecte_le": "2026-12-05T16:16+00:00",
+    "enrichi": true,
+    "origine": "alerte",
+    "texte": "Découvrez Villa Le Rolland à Drancy (93) : programme neuf du T1 au T2, à partir de 199 200 €. Vendu par Marignan.",
+    "verifie_le": "2026-12-05T16:21+00:00",
+    "promoteur_site": "https://marignan-immobilier.com",
+    "alerte_envoyee": false,
+    "tags": [
+      "autre"
+    ],
+    "promoteur_cle": "marignan",
+    "promoteur_type": "promoteur"
+  },
+  {
+    "id": "d1d1b311565aa969",
+    "nom": "Prochainement à Maisons-Alfort",
+    "lieu": "ement à Maisons-Alfort - Maisons-Alfort (94)",
+    "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/maisons-alfort-programme-prochainement-a-maisons-alfort-219315-13133.html",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "Prochainement à Maisons-Alfort - Maisons-Alfort (94)",
+    "numero": 219315,
+    "source": "Trouver un logement neuf",
+    "promoteur": "Sogeprom",
+    "contacts": [],
+    "detecte_le": "2026-12-05T16:16+00:00",
+    "enrichi": true,
+    "origine": "alerte",
+    "texte": "Découvrez Prochainement à Maisons-Alfort à Maisons-Alfort (94) : programme neuf. Vendu par Sogeprom.",
+    "verifie_le": "2026-12-05T16:21+00:00",
+    "promoteur_site": null,
+    "alerte_envoyee": false,
+    "tags": [
+      "autre"
+    ],
+    "promoteur_cle": "sogeprom",
+    "promoteur_type": "promoteur"
   }
 ]

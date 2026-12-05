@@ -26,7 +26,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-05T06:58+00:00",
+    "maj": "2026-12-05T16:16+00:00",
     "type": "promoteur"
   },
   "cogedim": {
@@ -321,7 +321,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-05T06:58+00:00",
+    "maj": "2026-12-05T16:16+00:00",
     "type": "promoteur"
   },
   "eiffage-immobilier": {
@@ -544,7 +544,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-05T06:58+00:00",
+    "maj": "2026-12-05T16:16+00:00",
     "type": "promoteur"
   },
   "emerige": {
@@ -683,7 +683,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-05T06:58+00:00",
+    "maj": "2026-12-05T16:16+00:00",
     "type": "promoteur"
   },
   "fair-promotion": {
@@ -719,7 +719,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-05T06:58+00:00",
+    "maj": "2026-12-05T16:16+00:00",
     "type": "promoteur"
   },
   "groupe-edouard-denis": {
@@ -737,7 +737,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-05T06:58+00:00",
+    "maj": "2026-12-05T16:16+00:00",
     "type": "promoteur"
   },
   "kaufman-broad": {
@@ -774,7 +774,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-05T06:58+00:00",
+    "maj": "2026-12-05T16:16+00:00",
     "type": "promoteur"
   },
   "legendre-immobilier": {
@@ -792,7 +792,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-05T06:58+00:00",
+    "maj": "2026-12-05T16:16+00:00",
     "type": "promoteur"
   },
   "lutetia-promotion": {
@@ -816,7 +816,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-05T06:58+00:00",
+    "maj": "2026-12-05T16:16+00:00",
     "type": "promoteur"
   },
   "les-nouveaux-constructeurs": {
@@ -1561,7 +1561,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-05T06:58+00:00",
+    "maj": "2026-12-05T16:16+00:00",
     "type": "promoteur"
   },
   "marignan": {
@@ -1910,13 +1910,19 @@
         "lieu": "LE 65 - Champigny-sur-Marne (94)",
         "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/champigny-sur-marne-programme-le-65-219197-672.html",
         "statut": "autre"
+      },
+      {
+        "nom": "Villa Le Rolland",
+        "lieu": "Villa Le Rolland - Drancy (93)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/drancy-programme-villa-le-rolland-219325-672.html",
+        "statut": "autre"
       }
     ],
     "sources": [
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-05T06:58+00:00",
+    "maj": "2026-12-05T16:21+00:00",
     "type": "promoteur"
   },
   "nexity": {
@@ -2445,7 +2451,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-05T06:58+00:00",
+    "maj": "2026-12-05T16:16+00:00",
     "type": "promoteur"
   },
   "sogeprom-realisations": {
@@ -2463,7 +2469,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-05T06:58+00:00",
+    "maj": "2026-12-05T16:16+00:00",
     "type": "promoteur"
   },
   "valloire-habitat": {
@@ -2481,7 +2487,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-05T06:58+00:00",
+    "maj": "2026-12-05T16:16+00:00",
     "type": "promoteur"
   },
   "vinci-immobilier": {
@@ -2542,7 +2548,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-05T06:58+00:00",
+    "maj": "2026-12-05T16:16+00:00",
     "type": "promoteur"
   },
   "simmeo": {
@@ -5869,12 +5875,18 @@
         "lieu": "Horizon - Chevilly-Larue (94)",
         "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/chevilly-larue-programme-horizon-219298-13133.html",
         "statut": "autre"
+      },
+      {
+        "nom": "Prochainement à Maisons-Alfort",
+        "lieu": "ement à Maisons-Alfort - Maisons-Alfort (94)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/maisons-alfort-programme-prochainement-a-maisons-alfort-219315-13133.html",
+        "statut": "autre"
       }
     ],
     "sources": [
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-03T11:12+00:00",
+    "maj": "2026-12-05T16:21+00:00",
     "type": "promoteur"
   }
 }
