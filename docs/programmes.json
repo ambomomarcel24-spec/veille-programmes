@@ -3475,7 +3475,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Quartier Nature à Montreuil (93) : programme neuf du T2 au T5, à partir de 268 000 €. Vendu par Nexity.",
     "promoteur_site": "https://www.nexity.fr",
-    "verifie_le": "2026-11-24T17:18+00:00"
+    "verifie_le": "2026-12-05T22:58+00:00"
   },
   {
     "id": "f350b9db2dfd6441",
@@ -6803,7 +6803,7 @@
     "promoteur_cle": "bnp-paribas-real-estate",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Esprit 153 à Le Blanc Mesnil (93) : programme neuf du T1 au T5, à partir de 136 000 €. Vendu par Bnp Paribas Real Estate.",
-    "verifie_le": "2026-11-24T17:18+00:00"
+    "verifie_le": "2026-12-05T22:58+00:00"
   },
   {
     "id": "b2b1e2c5c37d74c5",
@@ -6827,7 +6827,7 @@
     "promoteur_cle": "les-nouveaux-constructeurs",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Le Céleste à Le Blanc Mesnil (93) : programme neuf du T2 au T5, à partir de 198 800 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-24T17:18+00:00"
+    "verifie_le": "2026-12-05T22:58+00:00"
   },
   {
     "id": "830a9c3bdfd03dbf",
@@ -6851,7 +6851,7 @@
     "promoteur_cle": "edouard-denis",
     "promoteur_type": "promoteur",
     "texte": "Découvrez La Résidence des Petits Ponts à Le Blanc Mesnil (93) : programme neuf T2, à partir de 204 846 €. Vendu par Edouard Denis.",
-    "verifie_le": "2026-11-24T17:18+00:00"
+    "verifie_le": "2026-12-05T22:58+00:00"
   },
   {
     "id": "94f898181503fdfb",
@@ -6875,7 +6875,7 @@
     "promoteur_cle": "nexity",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Le Clos Duroy à Le Blanc Mesnil (93) : programme neuf T5, à partir de 369 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-11-24T17:18+00:00"
+    "verifie_le": "2026-12-05T22:58+00:00"
   },
   {
     "id": "a80fcf88375a81de",
@@ -6899,7 +6899,7 @@
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Parc Horizons à Le Blanc Mesnil (93) : programme neuf du T1 au T4, à partir de 199 571 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-11-24T17:18+00:00"
+    "verifie_le": "2026-12-05T22:58+00:00"
   },
   {
     "id": "d61f2531f8e5a12e",
@@ -6923,7 +6923,7 @@
     "promoteur_cle": "les-nouveaux-constructeurs",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Villa Comtesse à Le Blanc Mesnil (93) : programme neuf T4, à partir de 330 000 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-24T17:18+00:00"
+    "verifie_le": "2026-12-05T22:58+00:00"
   },
   {
     "id": "84d6e08cc0612d09",
@@ -6944,7 +6944,7 @@
       "autre"
     ],
     "texte": "Découvrez Pavillon Morea à Le Blanc Mesnil (93) : programme neuf du T1 au T5, à partir de 174 700 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-11-24T17:18+00:00",
+    "verifie_le": "2026-12-05T22:58+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur"
@@ -6968,7 +6968,7 @@
       "autre"
     ],
     "texte": "Découvrez Les Terrasses d'Ariane à Le Blanc Mesnil (93) : programme neuf du T2 au T5, à partir de 227 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-11-24T17:18+00:00",
+    "verifie_le": "2026-12-05T22:58+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "promoteur_cle": "nexity",
     "promoteur_type": "promoteur"
@@ -6992,7 +6992,7 @@
       "autre"
     ],
     "texte": "Découvrez Le Domaine du Chevalier à Le Blanc Mesnil (93) : programme neuf du T2 au T4, à partir de 247 003 €. Vendu par Cogedim.",
-    "verifie_le": "2026-11-24T17:18+00:00",
+    "verifie_le": "2026-12-05T22:58+00:00",
     "promoteur_site": "https://cogedim.com",
     "promoteur_cle": "cogedim",
     "promoteur_type": "promoteur"
@@ -7016,7 +7016,7 @@
       "autre"
     ],
     "texte": "Découvrez Les Jardins d'Aragon à Villejuif (94) : programme neuf T4, à partir de 547 000 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-11-24T17:18+00:00",
+    "verifie_le": "2026-12-05T22:58+00:00",
     "promoteur_site": null,
     "promoteur_cle": "kaufman-et-broad",
     "promoteur_type": "promoteur"
@@ -15062,7 +15062,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Clos Champeau à Chanteloup-les-Vignes (78) : programme neuf du T1 au T4, à partir de 142 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-11-24T05:48+00:00",
+    "verifie_le": "2026-12-05T22:58+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -15087,7 +15087,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez City Art à Thiais (94) : programme neuf du T1 au T5, à partir de 199 000 €. Vendu par Eiffage Immobilier.",
-    "verifie_le": "2026-11-24T05:48+00:00",
+    "verifie_le": "2026-12-05T22:58+00:00",
     "promoteur_site": "https://www.eiffage-immobilier.com",
     "tags": [
       "autre"
@@ -15112,7 +15112,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Horizons du Paradis à Fontenay-aux-Roses (92) : programme neuf du T2 au T4, à partir de 288 300 €. Vendu par Marignan.",
-    "verifie_le": "2026-11-24T05:48+00:00",
+    "verifie_le": "2026-12-05T22:58+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "tags": [
       "autre"
@@ -15137,7 +15137,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez L'Écrin des Étangs à Ville-d'Avray (92) : programme neuf du T2 au T5, à partir de 438 300 €. Vendu par Marignan.",
-    "verifie_le": "2026-11-24T05:48+00:00",
+    "verifie_le": "2026-12-05T22:58+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "tags": [
       "autre"
@@ -15162,7 +15162,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Domaine des Prunais Chapitre 1 à Villiers-sur-Marne (94) : programme neuf du T1 au T4, à partir de 222 000 €. Vendu par Eiffage Immobilier.",
-    "verifie_le": "2026-11-24T05:48+00:00",
+    "verifie_le": "2026-12-05T22:58+00:00",
     "promoteur_site": "https://www.eiffage-immobilier.com",
     "tags": [
       "autre"
@@ -15187,7 +15187,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Ora à Dugny (93) : programme neuf du T1 au T5, à partir de 155 000 €. Vendu par Demathieu Bard Immobilier.",
-    "verifie_le": "2026-11-24T05:48+00:00",
+    "verifie_le": "2026-12-05T22:58+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -15212,7 +15212,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez La Résidence du Chateau à Savigny-le-Temple (77) : programme neuf du T1 au T4, à partir de 146 900 €. Vendu par Marignan.",
-    "verifie_le": "2026-11-24T05:48+00:00",
+    "verifie_le": "2026-12-05T22:58+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "tags": [
       "autre"
@@ -15237,7 +15237,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Villa Rosella à L'Hay-les-Roses (94) : programme neuf du T2 au T3, à partir de 236 700 €. Vendu par Marignan.",
-    "verifie_le": "2026-11-24T17:18+00:00",
+    "verifie_le": "2026-12-05T22:58+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "tags": [
       "autre"
@@ -15262,7 +15262,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Belvédère Charles Christofle à Brunoy (91) : programme neuf du T1 au T4, à partir de 182 000 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-11-24T17:18+00:00",
+    "verifie_le": "2026-12-05T22:58+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -15287,7 +15287,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Solea à Coupvray (77) : programme neuf du T1 au T5, à partir de 198 100 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-11-24T17:18+00:00",
+    "verifie_le": "2026-12-05T22:58+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "tags": [
       "autre"
@@ -21537,7 +21537,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Les Senioriales de Meaux à Meaux (77) : programme neuf T2, à partir de 144 685 €. Vendu par Isia Immo.",
-    "verifie_le": "2026-11-24T05:48+00:00",
+    "verifie_le": "2026-12-05T22:58+00:00",
     "promoteur_site": null,
     "alerte_envoyee": false,
     "tags": [
@@ -21563,7 +21563,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Prochainement à Clichy à Clichy (92) : programme neuf du T1 au T5, à partir de 326 000 €. Vendu par Cogedim.",
-    "verifie_le": "2026-11-24T05:48+00:00",
+    "verifie_le": "2026-12-05T22:58+00:00",
     "promoteur_site": "https://cogedim.com",
     "alerte_envoyee": false,
     "tags": [
@@ -21589,7 +21589,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Les Maisons du Coteau à Champlan (91) : programme neuf, à partir de 369 000 €. Vendu par Cogedim.",
-    "verifie_le": "2026-11-24T05:48+00:00",
+    "verifie_le": "2026-12-05T22:58+00:00",
     "promoteur_site": "https://cogedim.com",
     "alerte_envoyee": false,
     "tags": [
@@ -21615,7 +21615,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Tendance Canal à Aubervilliers (93) : programme neuf du T2 au T4, à partir de 222 000 €. Vendu par Cogedim.",
-    "verifie_le": "2026-11-24T05:48+00:00",
+    "verifie_le": "2026-12-05T22:58+00:00",
     "promoteur_site": "https://cogedim.com",
     "tags": [
       "autre"
