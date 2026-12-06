@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06T03:51+00:00",
+  "date": "2026-12-06T13:05+00:00",
   "premier_passage": false,
   "sources": [
     {
@@ -62,12 +62,12 @@
       "source": "Trouver un logement neuf",
       "page": "https://www.trouver-un-logement-neuf.com/sitemap-programmes.txt",
       "urls_dans_plan": 2551,
-      "deja_connues": 2551,
-      "lues": 0,
-      "idf": 0,
-      "sans_localisation": 0,
+      "deja_connues": 2524,
+      "lues": 27,
+      "idf": 2,
+      "sans_localisation": 25,
       "echec": 0,
-      "numero_max": 219325
+      "numero_max": 219347
     },
     {
       "source": "Nexity",
@@ -144,15 +144,18 @@
     {
       "source": "Sogeprom",
       "page": "https://www.sogeprom.com/",
-      "blocs": 52,
-      "avec_declencheur": 7,
-      "avec_mot_programme": 7,
+      "blocs": 0,
+      "avec_declencheur": 0,
+      "avec_mot_programme": 0,
       "avec_localisation": 0
     },
     {
       "source": "Sogeprom",
       "page": "https://www.sogeprom.com/programmes",
-      "non_lue": true
+      "blocs": 0,
+      "avec_declencheur": 0,
+      "avec_mot_programme": 0,
+      "avec_localisation": 0
     },
     {
       "source": "Cogedim",
@@ -212,10 +215,10 @@
       "avec_localisation": 0
     }
   ],
-  "fiches_relues": 0,
+  "fiches_relues": 2,
   "enrichissement": {
-    "ok": 0,
-    "echec_telechargement": 527,
+    "ok": 2,
+    "echec_telechargement": 528,
     "sans_promoteur": 0,
     "exemples_sans_promoteur": [],
     "erreurs": [
@@ -239,15 +242,21 @@
         "lien": "https://www.selogerneuf.com/annonces/neuf/programme/montfermeil-93/256318565/#m=classified_search_results_classified_classified_detail_S",
         "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://www.selogerneuf.com/annonces/neuf/programme/montfermeil-93/256318565/#m=classified_search_results_classified_classi"
       }
-    ]
+    ],
+    "sites": {
+      "interrogés": 1,
+      "pages_lues": 2,
+      "avec_mail": 0,
+      "sans_page": []
+    }
   },
-  "fiches_a_relire": 527,
+  "fiches_a_relire": 528,
   "ventes": {
     "verifiees": 25,
     "vendus_detectes": 0,
     "declares_a_la_main": 0
   },
-  "nouvelles_fiches": 0,
-  "alertes_en_attente": 174,
+  "nouvelles_fiches": 3,
+  "alertes_en_attente": 175,
   "echec_mail": true
 }
