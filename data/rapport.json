@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07T03:09+00:00",
+  "date": "2026-12-07T14:55+00:00",
   "premier_passage": false,
   "sources": [
     {
@@ -33,9 +33,7 @@
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/92/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
@@ -55,11 +53,11 @@
     {
       "source": "Trouver un logement neuf",
       "page": "https://www.trouver-un-logement-neuf.com/sitemap-programmes.txt",
-      "urls_dans_plan": 2551,
+      "urls_dans_plan": 2552,
       "deja_connues": 2551,
-      "lues": 0,
+      "lues": 1,
       "idf": 0,
-      "sans_localisation": 0,
+      "sans_localisation": 1,
       "echec": 0,
       "numero_max": 219347
     },
@@ -151,7 +149,7 @@
     {
       "source": "Cogedim",
       "page": "https://www.cogedim.com/",
-      "blocs": 118,
+      "blocs": 123,
       "avec_declencheur": 0,
       "avec_mot_programme": 0,
       "avec_localisation": 0
@@ -209,7 +207,7 @@
   "fiches_relues": 0,
   "enrichissement": {
     "ok": 0,
-    "echec_telechargement": 529,
+    "echec_telechargement": 541,
     "sans_promoteur": 0,
     "exemples_sans_promoteur": [],
     "erreurs": [
@@ -235,13 +233,13 @@
       }
     ]
   },
-  "fiches_a_relire": 529,
+  "fiches_a_relire": 541,
   "ventes": {
     "verifiees": 25,
     "vendus_detectes": 0,
     "declares_a_la_main": 0
   },
-  "nouvelles_fiches": 0,
+  "nouvelles_fiches": 12,
   "alertes_en_attente": 175,
   "echec_mail": true
 }

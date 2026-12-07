@@ -3979,7 +3979,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Central C à Colombes (92) : programme neuf T2, à partir de 317 077 €. Vendu par Marignan.",
     "promoteur_site": "https://marignan-immobilier.com",
-    "verifie_le": "2026-11-26T14:51+00:00"
+    "verifie_le": "2026-12-07T14:55+00:00"
   },
   {
     "id": "68ec6dc6aef1460f",
@@ -4003,7 +4003,7 @@
     "promoteur_cle": "ogic",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Jardins en Seine à Vitry-sur-Seine (94) : programme neuf du T2 au T5, à partir de 233 500 €. Vendu par Ogic.",
-    "verifie_le": "2026-11-26T14:51+00:00"
+    "verifie_le": "2026-12-07T14:55+00:00"
   },
   {
     "id": "261cebe01a5822cb",
@@ -4027,7 +4027,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Koya à Courbevoie (92) : programme neuf du T1 au T4, à partir de 286 000 €. Vendu par Kaufman Et Broad.",
     "promoteur_site": null,
-    "verifie_le": "2026-11-26T14:51+00:00"
+    "verifie_le": "2026-12-07T14:55+00:00"
   },
   {
     "id": "4efeec2701db8b98",
@@ -4051,7 +4051,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez New Art à Asnières-sur-Seine (92) : programme neuf du T1 au T5, à partir de 245 000 €. Vendu par Les Nouveaux Constructeurs.",
     "promoteur_site": "https://lnc.fr",
-    "verifie_le": "2026-11-26T14:51+00:00"
+    "verifie_le": "2026-12-07T14:55+00:00"
   },
   {
     "id": "04bf9b1da7526053",
@@ -7734,7 +7734,7 @@
       "autre"
     ],
     "texte": "Découvrez Solen à Meudon (92) : programme neuf du T1 au T4, à partir de 280 000 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-11-26T14:51+00:00",
+    "verifie_le": "2026-12-07T14:55+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur"
@@ -7758,7 +7758,7 @@
       "autre"
     ],
     "texte": "Découvrez Vue en Scène à Meudon (92) : programme neuf du T1 au T4, à partir de 379 000 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-11-26T14:51+00:00",
+    "verifie_le": "2026-12-07T14:55+00:00",
     "promoteur_site": null,
     "promoteur_cle": "kaufman-et-broad",
     "promoteur_type": "promoteur"
@@ -7782,7 +7782,7 @@
       "autre"
     ],
     "texte": "Découvrez Vue en Scene à Meudon (92) : programme neuf du T1 au T4, à partir de 379 000 €. Vendu par VINCI Immobilier Promotion.",
-    "verifie_le": "2026-11-26T14:51+00:00",
+    "verifie_le": "2026-12-07T14:55+00:00",
     "promoteur_site": null,
     "promoteur_cle": "vinci-immobilier-promotion",
     "promoteur_type": "promoteur"
@@ -7806,7 +7806,7 @@
       "autre"
     ],
     "texte": "Découvrez Chrome à Meudon (92) : programme neuf du T2 au T4, à partir de 236 000 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-11-26T14:51+00:00",
+    "verifie_le": "2026-12-07T14:55+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur"
@@ -7830,7 +7830,7 @@
       "autre"
     ],
     "texte": "Découvrez Jolie Seine à Mantes-la-Jolie (78) : programme neuf du T1 au T4, à partir de 108 000 €. Vendu par Cogedim.",
-    "verifie_le": "2026-11-26T14:51+00:00",
+    "verifie_le": "2026-12-07T14:55+00:00",
     "promoteur_site": "https://cogedim.com",
     "promoteur_cle": "cogedim",
     "promoteur_type": "promoteur"
@@ -7854,7 +7854,7 @@
       "autre"
     ],
     "texte": "Découvrez Prochainement à Mantes-la-Jolie (78) : programme neuf du T2 au T4, à partir de 184 300 €. Vendu par Marignan.",
-    "verifie_le": "2026-11-26T14:51+00:00",
+    "verifie_le": "2026-12-07T14:55+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "promoteur_cle": "marignan",
     "promoteur_type": "promoteur"
@@ -7878,7 +7878,7 @@
       "autre"
     ],
     "texte": "Découvrez Villas Gassicourt à Mantes-la-Jolie (78) : programme neuf du T2 au T4, à partir de 165 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-11-26T14:51+00:00",
+    "verifie_le": "2026-12-07T14:55+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "promoteur_cle": "nexity",
     "promoteur_type": "promoteur"
@@ -16895,7 +16895,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Althea à Montmagny (95) : programme neuf du T1 au T4, à partir de 194 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-11-26T04:48+00:00",
+    "verifie_le": "2026-12-07T14:55+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -16920,7 +16920,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez L'Ecrin du Perreux à Le Perreux-sur-Marne (94) : programme neuf du T1 au T4, à partir de 229 900 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-26T04:48+00:00",
+    "verifie_le": "2026-12-07T14:55+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -16945,7 +16945,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Flore à Châtenay-Malabry (92) : programme neuf du T1 au T4, à partir de 238 000 €. Vendu par Eiffage Immobilier.",
-    "verifie_le": "2026-11-26T04:48+00:00",
+    "verifie_le": "2026-12-07T14:55+00:00",
     "promoteur_site": "https://www.eiffage-immobilier.com",
     "tags": [
       "autre"
@@ -16970,7 +16970,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Balcons de Chilly à Chilly-Mazarin (91) : programme neuf du T1 au T3, à partir de 206 000 €. Vendu par Cogedim.",
-    "verifie_le": "2026-11-26T04:48+00:00",
+    "verifie_le": "2026-12-07T14:55+00:00",
     "promoteur_site": "https://cogedim.com",
     "tags": [
       "autre"
@@ -16995,7 +16995,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Allées des Trois Ormes Chapitre 2 à Coupvray (77) : programme neuf du T2 au T6, à partir de 227 000 €. Vendu par Marignan.",
-    "verifie_le": "2026-11-26T04:48+00:00",
+    "verifie_le": "2026-12-07T14:55+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "tags": [
       "autre"
@@ -17020,7 +17020,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Millerose à L'Hay-les-Roses (94) : programme neuf du T3 au T5, à partir de 479 475 €. Vendu par Eiffage Immobilier.",
-    "verifie_le": "2026-11-26T04:48+00:00",
+    "verifie_le": "2026-12-07T14:55+00:00",
     "promoteur_site": "https://www.eiffage-immobilier.com",
     "tags": [
       "autre"
@@ -17045,7 +17045,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez L'Entracte à Romainville (93) : programme neuf du T3 au T4, à partir de 314 900 €. Vendu par Cogedim.",
-    "verifie_le": "2026-11-26T04:48+00:00",
+    "verifie_le": "2026-12-07T14:55+00:00",
     "promoteur_site": "https://cogedim.com",
     "tags": [
       "autre"
@@ -17070,7 +17070,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Villas du Vercors à Orly (94) : programme neuf du T3 au T4, à partir de 315 000 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-11-26T14:51+00:00",
+    "verifie_le": "2026-12-07T14:55+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -17095,7 +17095,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Terrasses d'Adria à Ermont (95) : programme neuf du T1 au T5, à partir de 179 000 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-11-26T14:51+00:00",
+    "verifie_le": "2026-12-07T14:55+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -17120,7 +17120,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Pavillon Mansart à Sèvres (92) : programme neuf du T2 au T5, à partir de 359 000 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-11-26T14:51+00:00",
+    "verifie_le": "2026-12-07T14:55+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -21828,7 +21828,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Mycampus - Choisy-le-Roi à Choisy-le-Roi (94) : programme neuf. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-11-26T04:48+00:00",
+    "verifie_le": "2026-12-07T14:55+00:00",
     "promoteur_site": null,
     "alerte_envoyee": false,
     "tags": [
@@ -21854,7 +21854,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Carré des Arts à Sartrouville (78) : programme neuf du T1 au T5, à partir de 167 600 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-26T04:48+00:00",
+    "verifie_le": "2026-12-07T14:55+00:00",
     "promoteur_site": "https://lnc.fr",
     "alerte_envoyee": false,
     "tags": [
@@ -21880,7 +21880,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Carré des Arts - Bail Réel Solidaire (brs) à Sartrouville (78) : programme neuf du T2 au T4, à partir de 173 100 €. Vendu par Les Nouveaux...",
-    "verifie_le": "2026-11-26T04:48+00:00",
+    "verifie_le": "2026-12-07T14:55+00:00",
     "promoteur_site": null,
     "alerte_envoyee": false,
     "tags": [
@@ -21906,7 +21906,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Villa Salucéa à Saulx-les-Chartreux (91) : programme neuf, à partir de 385 600 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-11-26T04:48+00:00",
+    "verifie_le": "2026-12-07T14:55+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "tags": [
       "autre"
@@ -30517,6 +30517,248 @@
     "origine": "catalogue",
     "tags": [
       "autre"
+    ]
+  },
+  {
+    "id": "98db7f2e37ea2e61",
+    "nom": "Le Petit Bois",
+    "lieu": "Velizy Villacoublay (78)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/velizy-villacoublay-78/286693387/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "Avant-première",
+    "statut": "avant-première",
+    "date_publication": null,
+    "extrait": "Le Petit Bois Vélizy-Villacoublay Du studio au 5 pièces à partir de 201 600 € Terrasse Balcon Ascenseur LE PETIT BOIS - AVANT-PREMIÈRE À VÉLIZY-VILLACOUBLAY GLR Immobilier vous présente en avant-première Le Petit Bois, une résidence intimiste de seulement 21 appartements, place Lucien Bossoutrot, au",
+    "numero": 286693387,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-12-07T14:55+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "avant-première"
+    ]
+  },
+  {
+    "id": "0fe68d96e21b786b",
+    "nom": "RIVE GAUCHE",
+    "lieu": "Lagny sur Marne (77)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/lagny-sur-marne-77/206719635/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "RIVE GAUCHE Lagny-sur-Marne Du studio au 5 pièces à partir de 187 450 € Jardin Terrasse Balcon Ascenseur Digicode RIVE GAUCHE séduit déjà de nombreux acquéreurs… et ce n'est pas un hasard. Au cœur du Parc Saint-Jean, en plein centre de Lagny-sur-Marne, la résidence RIVE GAUCHE offre un cadre de vie ",
+    "numero": 206719635,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-12-07T14:55+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "autre"
+    ]
+  },
+  {
+    "id": "165dd1ebd561c6bc",
+    "nom": "Le Clos Pasteur",
+    "lieu": "Houilles (78)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/houilles-78/223668671/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "Travaux en cours",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "Le Clos Pasteur Houilles Appartement 3 pièces 400 000 € Balcon Parking Digicode RETOUR D'UN 3 PIECES A LA VENTE ! TRAVAUX EN COURS Le Clos Pasteur : un écrin en cœur de ville. Découvrez la nouvelle résidence \"Le Clos Pasteur\", idéalement située au cœur d’un quartier [...]",
+    "numero": 223668671,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-12-07T14:55+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "travaux_en_cours"
+    ]
+  },
+  {
+    "id": "0e972848375e9cf6",
+    "nom": "Impulsion",
+    "lieu": "Paris 18eme (75)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/paris-18eme-75/286555833/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "Emménagement immédiat",
+    "statut": "nouvelle opportunité",
+    "date_publication": null,
+    "extrait": "Impulsion Paris 18ème Du studio au 5 pièces à partir de 319 000 € Balcon Ascenseur EMMÉNAGEMENT IMMÉDIAT | VISITE SUR RENDEZ-VOUS | UNE OPPORTUNITÉ RARE DE DEVENIR PROPRIÉTAIRE D'UN LOGEMENT NEUF À PARIS. Au cœur du 18ème arrondissement de Paris, découvrez nos derniers appartements [...]",
+    "numero": 286555833,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-12-07T14:55+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "nouvelle opportunité",
+      "livraison_immediate"
+    ]
+  },
+  {
+    "id": "1db5d06f6da161d1",
+    "nom": "LINEA PARC - Noisy-le-Sec",
+    "lieu": "Noisy le Sec (93)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/noisy-le-sec-93/228179359/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "nouvelle opportunité",
+    "date_publication": null,
+    "extrait": "LINEA PARC - Noisy-le-Sec Noisy-le-Sec Du 3 pièces au 4 pièces à partir de 199 000 € Jardin Terrasse Balcon Parking Frais de notaire offerts ! n'attendez plus et découvrez Linea Parc, une nouvelle résidence en Bail Réel Solidaire (BRS)* - en copromotion avec Bouygues Immobilier, une opportunité uniq",
+    "numero": 228179359,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-12-07T14:55+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "nouvelle opportunité",
+      "frais_offerts"
+    ]
+  },
+  {
+    "id": "44eb1b1484aae302",
+    "nom": "LES TERRASSES DU MARCHE",
+    "lieu": "Boulogne Billancourt (92)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/boulogne-billancourt-92/249098499/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "nouveau",
+    "date_publication": null,
+    "extrait": "LES TERRASSES DU MARCHE Boulogne-Billancourt Du 2 pièces au 4 pièces à partir de 505 000 € Jardin Terrasse Balcon Ascenseur Adapté PMR GRAND SUCCÈS COMMERCIAL ! - MARCEL SEMBAT Découvrez ce nouveau programme résidentiel neuf d’exception au centre-ville de Boulogne-Billancourt, situé à proximité de l",
+    "numero": 249098499,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-12-07T14:55+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "nouveau"
+    ]
+  },
+  {
+    "id": "c72af9a77ab065e1",
+    "nom": "Dernières opportunités à Chilly-Mazarin !",
+    "lieu": "Chilly Mazarin (91)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/chilly-mazarin-91/265166237/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "Offre spéciale",
+    "statut": "nouvelle opportunité",
+    "date_publication": null,
+    "extrait": "Offre spéciale Dernières opportunités à Chilly-Mazarin ! Chilly-Mazarin Du studio au 3 pièces à partir de 206 000 € Balcon Parking C'est le moment de devenir propriétaire aux Balcons de Chilly, au cœur de Paris-Saclay. Dans un environnement calme et végétalisé, cette résidence neuve bénéficie d'un e",
+    "numero": 265166237,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-12-07T14:55+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "nouvelle opportunité"
+    ]
+  },
+  {
+    "id": "bfd9f05287543510",
+    "nom": "Les Maisons Espaces Nature",
+    "lieu": "Magny le Hongre (77)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/magny-le-hongre-77/235445185/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "Les Maisons Espaces Nature Magny-le-Hongre Maison 5 pièces 514 000 € Jardin Ascenseur Digicode Un écrin de verdure, à deux pas du cœur de ville En plein centre-ville de Magny-le-Hongre, à 650 m de la mairie et à 9 min du RER A Chessy, découvrez une résidence intimiste composée de 6 maisons de [...]",
+    "numero": 235445185,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-12-07T14:55+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "autre"
+    ]
+  },
+  {
+    "id": "b49aebe4db032bc3",
+    "nom": "Jardin des Lumières",
+    "lieu": "Antony (92)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/antony-92/284602523/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "Jardin des Lumières Antony Appartement 3 pièces 530 000 € Terrasse Box VISITEZ SUR RDV, RESERVEZ ET EMMENAGEZ IMMEDIATEMENT 3 pièces neuf de 77,86 m² avec Parking À seulement 4 minutes à pied du RER et du tramway, découvrez cet appartement neuf de 77m² environ, situé [...]",
+    "numero": 284602523,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-12-07T14:55+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "autre"
+    ]
+  },
+  {
+    "id": "b526cf7977dc5165",
+    "nom": "VILLA MURALIS",
+    "lieu": "Trappes (78)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/trappes-78/238022957/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "VILLA MURALIS Trappes 1 logement Prix : nous contacter PLACES DE PARKING BOXABLES EN ENFILADE – RÉSIDENCE 2024 À VENDRE – TRAPPES (78190) Dans la résidence récente VILLA MURALIS, livrée en 2024, située 5 avenue Martin Luther King à Trappes, découvrez [...]",
+    "numero": 238022957,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-12-07T14:55+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "autre"
+    ]
+  },
+  {
+    "id": "c6dc83452821313c",
+    "nom": "RESIDENCE VILA NOVA",
+    "lieu": "Magny le Hongre (77)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/magny-le-hongre-77/199699933/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "nouvelle opportunité",
+    "date_publication": null,
+    "extrait": "RESIDENCE VILA NOVA Magny-le-Hongre Du 2 pièces au 3 pièces à partir de 243 000 € Jardin Balcon Ascenseur Adapté PMR Digicode Résidence Vila Nova – Magny-le-Hongre (77700) Dernières opportunités – Fin des travaux imminente Située au 6 rue du Toque du Bois à Magny-le-Hongre, à proximité immédiate de ",
+    "numero": 199699933,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-12-07T14:55+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "nouvelle opportunité"
+    ]
+  },
+  {
+    "id": "bceaf359f11987b2",
+    "nom": "La Cour Bouraine",
+    "lieu": "Bruyeres sur Oise (95)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/bruyeres-sur-oise-95/233602179/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "Travaux en cours",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "La Cour Bouraine Bruyères-sur-Oise Du 2 pièces au 5 pièces à partir de 182 000 € TRAVAUX EN COURS – DEVENEZ PROPRIÉTAIRE À BRUYÈRES-SUR-OISE La résidence La Cour Bouraine prend forme! L'Opac de l'Oise vous présente sa nouvelle résidence: La Cour Bouraine à Bruyères sur [...]",
+    "numero": 233602179,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-12-07T14:55+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "travaux_en_cours"
     ]
   }
 ]
