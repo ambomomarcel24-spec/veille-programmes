@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07T14:55+00:00",
+  "date": "2026-12-08T04:09+00:00",
   "premier_passage": false,
   "sources": [
     {
@@ -33,31 +33,39 @@
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/92/",
-      "non_lue": true
+      "liens_programme": 42,
+      "hors_idf": 0,
+      "idf": 21
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/93/",
-      "non_lue": true
+      "liens_programme": 42,
+      "hors_idf": 0,
+      "idf": 21
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/94/",
-      "non_lue": true
+      "liens_programme": 42,
+      "hors_idf": 0,
+      "idf": 21
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/95/",
-      "non_lue": true
+      "liens_programme": 42,
+      "hors_idf": 0,
+      "idf": 21
     },
     {
       "source": "Trouver un logement neuf",
       "page": "https://www.trouver-un-logement-neuf.com/sitemap-programmes.txt",
       "urls_dans_plan": 2552,
-      "deja_connues": 2551,
-      "lues": 1,
+      "deja_connues": 2552,
+      "lues": 0,
       "idf": 0,
-      "sans_localisation": 1,
+      "sans_localisation": 0,
       "echec": 0,
       "numero_max": 219347
     },
@@ -207,7 +215,7 @@
   "fiches_relues": 0,
   "enrichissement": {
     "ok": 0,
-    "echec_telechargement": 541,
+    "echec_telechargement": 569,
     "sans_promoteur": 0,
     "exemples_sans_promoteur": [],
     "erreurs": [
@@ -233,13 +241,13 @@
       }
     ]
   },
-  "fiches_a_relire": 541,
+  "fiches_a_relire": 569,
   "ventes": {
     "verifiees": 25,
     "vendus_detectes": 0,
     "declares_a_la_main": 0
   },
-  "nouvelles_fiches": 12,
-  "alertes_en_attente": 175,
+  "nouvelles_fiches": 28,
+  "alertes_en_attente": 202,
   "echec_mail": true
 }
