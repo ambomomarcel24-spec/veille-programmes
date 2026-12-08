@@ -1,73 +1,57 @@
 {
-  "date": "2026-12-08T04:09+00:00",
+  "date": "2026-12-08T16:26+00:00",
   "premier_passage": false,
   "sources": [
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/75/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/77/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/78/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/91/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/92/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/93/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/94/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/95/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "Trouver un logement neuf",
       "page": "https://www.trouver-un-logement-neuf.com/sitemap-programmes.txt",
-      "urls_dans_plan": 2552,
-      "deja_connues": 2552,
-      "lues": 0,
+      "urls_dans_plan": 2556,
+      "deja_connues": 2550,
+      "lues": 6,
       "idf": 0,
-      "sans_localisation": 0,
+      "sans_localisation": 6,
       "echec": 0,
-      "numero_max": 219347
+      "numero_max": 219352
     },
     {
       "source": "Nexity",
@@ -157,7 +141,7 @@
     {
       "source": "Cogedim",
       "page": "https://www.cogedim.com/",
-      "blocs": 123,
+      "blocs": 116,
       "avec_declencheur": 0,
       "avec_mot_programme": 0,
       "avec_localisation": 0
@@ -247,7 +231,7 @@
     "vendus_detectes": 0,
     "declares_a_la_main": 0
   },
-  "nouvelles_fiches": 28,
+  "nouvelles_fiches": 0,
   "alertes_en_attente": 202,
   "echec_mail": true
 }
