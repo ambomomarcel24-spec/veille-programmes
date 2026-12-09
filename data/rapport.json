@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09T02:23+00:00",
+  "date": "2026-12-09T16:13+00:00",
   "premier_passage": false,
   "sources": [
     {
@@ -105,7 +105,7 @@
     {
       "source": "Vinci Immobilier",
       "page": "https://www.vinci-immobilier.com/",
-      "blocs": 163,
+      "blocs": 164,
       "avec_declencheur": 14,
       "avec_mot_programme": 14,
       "avec_localisation": 0
@@ -215,7 +215,7 @@
   "fiches_relues": 0,
   "enrichissement": {
     "ok": 0,
-    "echec_telechargement": 571,
+    "echec_telechargement": 574,
     "sans_promoteur": 0,
     "exemples_sans_promoteur": [],
     "erreurs": [
@@ -241,13 +241,13 @@
       }
     ]
   },
-  "fiches_a_relire": 571,
+  "fiches_a_relire": 574,
   "ventes": {
     "verifiees": 25,
     "vendus_detectes": 0,
     "declares_a_la_main": 0
   },
-  "nouvelles_fiches": 2,
-  "alertes_en_attente": 203,
+  "nouvelles_fiches": 3,
+  "alertes_en_attente": 204,
   "echec_mail": true
 }
