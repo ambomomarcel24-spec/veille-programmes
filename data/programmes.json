@@ -4410,7 +4410,7 @@
     "promoteur_cle": "emerige",
     "promoteur_type": "promoteur",
     "texte": "Découvrez 87 Bellechasse à Saint-Maur-des-Fossés (94) : programme neuf du T2 au T5, à partir de 296 000 €. Vendu par Emerige.",
-    "verifie_le": "2026-11-28T01:22+00:00"
+    "verifie_le": "2026-12-10T06:40+00:00"
   },
   {
     "id": "e49f081be2dc5659",
@@ -4434,7 +4434,7 @@
     "promoteur_cle": "marignan",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Prochainement à Saint-Maur-des-Fossés (94) : programme neuf du T1 au T4, à partir de 240 000 €. Vendu par Marignan.",
-    "verifie_le": "2026-11-28T10:00+00:00"
+    "verifie_le": "2026-12-10T06:40+00:00"
   },
   {
     "id": "8e3ca67e6e08a358",
@@ -4458,7 +4458,7 @@
     "promoteur_cle": "marignan",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Duo Verde à Champigny-sur-Marne (94) : programme neuf du T2 au T4, à partir de 263 100 €. Vendu par Marignan.",
-    "verifie_le": "2026-11-28T10:00+00:00"
+    "verifie_le": "2026-12-10T06:40+00:00"
   },
   {
     "id": "f702921b40fb5048",
@@ -4482,7 +4482,7 @@
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Pietrasanta à Champigny-sur-Marne (94) : programme neuf du T2 au T5, à partir de 240 892 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-11-28T10:00+00:00"
+    "verifie_le": "2026-12-10T06:40+00:00"
   },
   {
     "id": "077dbb9ef424c2f9",
@@ -4506,7 +4506,7 @@
     "promoteur_cle": "les-nouveaux-constructeurs",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Le Dôme de Verdun à Champigny-sur-Marne (94) : programme neuf du T2 au T5, à partir de 261 800 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-28T10:00+00:00"
+    "verifie_le": "2026-12-10T06:40+00:00"
   },
   {
     "id": "f17a32d65886d4f4",
@@ -4530,7 +4530,7 @@
     "promoteur_cle": "marignan",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Le Clos 86 à Champigny-sur-Marne (94) : programme neuf du T2 au T5, à partir de 249 500 €. Vendu par Marignan.",
-    "verifie_le": "2026-11-28T10:00+00:00"
+    "verifie_le": "2026-12-10T06:40+00:00"
   },
   {
     "id": "d25a3d321a89a619",
@@ -8598,7 +8598,7 @@
       "autre"
     ],
     "texte": "Découvrez Mundo à Saint-Ouen-sur-Seine (93) : programme neuf du T2 au T5, à partir de 339 300 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-11-28T01:22+00:00",
+    "verifie_le": "2026-12-10T06:40+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur"
@@ -8622,7 +8622,7 @@
       "autre"
     ],
     "texte": "Découvrez So 2024 Saint-Ouen-sur-Seine à Saint-Ouen-sur-Seine (93) : programme neuf du T1 au T4, à partir de 263 886 €. Vendu par Nexity.",
-    "verifie_le": "2026-11-28T01:22+00:00",
+    "verifie_le": "2026-12-10T06:40+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "promoteur_cle": "nexity",
     "promoteur_type": "promoteur"
@@ -18591,7 +18591,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Balcons de Zola à Bezons (95) : programme neuf du T1 au T4, à partir de 179 100 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-28T01:22+00:00",
+    "verifie_le": "2026-12-10T06:40+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -18616,7 +18616,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Domaine des Cerisiers à Montigny-lès-Cormeilles (95) : programme neuf du T2 au T5, à partir de 237 400 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-11-28T01:22+00:00",
+    "verifie_le": "2026-12-10T06:40+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "tags": [
       "autre"
@@ -18641,7 +18641,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Eugénie à Le Plessis Robinson (92) : programme neuf du T1 au T5, à partir de 229 900 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-11-28T01:22+00:00",
+    "verifie_le": "2026-12-10T06:40+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "tags": [
       "autre"
@@ -18666,7 +18666,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Villa Georges à Sucy-en-Brie (94) : programme neuf du T2 au T4, à partir de 203 600 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-28T01:22+00:00",
+    "verifie_le": "2026-12-10T06:40+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -18691,7 +18691,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Jardins d'Ormesson à Deuil-la-Barre (95) : programme neuf du T2 au T4, à partir de 242 100 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-28T01:22+00:00",
+    "verifie_le": "2026-12-10T06:40+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -18716,7 +18716,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Ruelle aux Vignes à Provins (77) : programme neuf du T2 au T4, à partir de 159 000 €. Vendu par Edouard Denis.",
-    "verifie_le": "2026-11-28T01:22+00:00",
+    "verifie_le": "2026-12-10T06:40+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -18741,7 +18741,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Villas Flora à Saint-Thibault-des-Vignes (77) : programme neuf du T2 au T3, à partir de 212 800 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-28T01:22+00:00",
+    "verifie_le": "2026-12-10T06:40+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -18766,7 +18766,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Parc des Lumières à Vert-Saint-Denis (77) : programme neuf du T2 au T3, à partir de 179 000 €. Vendu par Stradim.",
-    "verifie_le": "2026-11-28T01:22+00:00",
+    "verifie_le": "2026-12-10T06:40+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -18791,7 +18791,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Terrasses de l'Hippodrome à Garches (92) : programme neuf du T2 au T5, à partir de 421 300 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-28T01:22+00:00",
+    "verifie_le": "2026-12-10T06:40+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -18816,7 +18816,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Domaine des Marmousets à Noiseau (94) : programme neuf du T2 au T4, à partir de 223 500 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-28T01:22+00:00",
+    "verifie_le": "2026-12-10T06:40+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -18841,7 +18841,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Coeur Jaures à Le Kremlin Bicêtre (94) : programme neuf T4, à partir de 773 800 €. Vendu par Nexity.",
-    "verifie_le": "2026-11-28T01:22+00:00",
+    "verifie_le": "2026-12-10T06:40+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -18866,7 +18866,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Terrasses Renelle à Stains (93) : programme neuf T3, à partir de 260 900 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-28T01:22+00:00",
+    "verifie_le": "2026-12-10T06:40+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -18891,7 +18891,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Clos du Marché à Sucy-en-Brie (94) : programme neuf du T3 au T4, à partir de 322 000 €. Vendu par Eiffage Immobilier.",
-    "verifie_le": "2026-11-28T01:22+00:00",
+    "verifie_le": "2026-12-10T06:40+00:00",
     "promoteur_site": "https://www.eiffage-immobilier.com",
     "tags": [
       "autre"
@@ -18916,7 +18916,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Villa Daubigny à La Frette-sur-Seine (95) : programme neuf du T2 au T3, à partir de 275 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-11-28T10:00+00:00",
+    "verifie_le": "2026-12-10T06:40+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -18941,7 +18941,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez 9ème Art à Carrières-sur-Seine (78) : programme neuf du T2 au T5, à partir de 243 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-11-28T10:00+00:00",
+    "verifie_le": "2026-12-10T06:40+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -18966,7 +18966,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Tilia à La Queue-en-Brie (94) : programme neuf T2, à partir de 220 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-11-28T10:00+00:00",
+    "verifie_le": "2026-12-10T06:40+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -18991,7 +18991,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Jardin du Pont de Bry à Le Perreux-sur-Marne (94) : programme neuf du T3 au T4, à partir de 464 200 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-28T10:00+00:00",
+    "verifie_le": "2026-12-10T06:40+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
