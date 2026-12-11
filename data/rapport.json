@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10T06:40+00:00",
+  "date": "2026-12-10T23:54+00:00",
   "premier_passage": false,
   "sources": [
     {
@@ -12,62 +12,48 @@
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/77/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/78/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/91/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/92/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/93/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/94/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/95/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "Trouver un logement neuf",
       "page": "https://www.trouver-un-logement-neuf.com/sitemap-programmes.txt",
-      "urls_dans_plan": 2556,
-      "deja_connues": 2556,
-      "lues": 0,
-      "idf": 0,
-      "sans_localisation": 0,
-      "echec": 0,
-      "numero_max": 219352
+      "urls_dans_plan": 2572,
+      "deja_connues": 2543,
+      "lues": 27,
+      "idf": 4,
+      "sans_localisation": 23,
+      "echec": 2,
+      "numero_max": 219380
     },
     {
       "source": "Nexity",
@@ -212,10 +198,10 @@
       "avec_localisation": 0
     }
   ],
-  "fiches_relues": 0,
+  "fiches_relues": 4,
   "enrichissement": {
-    "ok": 0,
-    "echec_telechargement": 574,
+    "ok": 4,
+    "echec_telechargement": 575,
     "sans_promoteur": 0,
     "exemples_sans_promoteur": [],
     "erreurs": [
@@ -241,13 +227,13 @@
       }
     ]
   },
-  "fiches_a_relire": 574,
+  "fiches_a_relire": 575,
   "ventes": {
     "verifiees": 25,
     "vendus_detectes": 0,
     "declares_a_la_main": 0
   },
-  "nouvelles_fiches": 0,
-  "alertes_en_attente": 204,
+  "nouvelles_fiches": 5,
+  "alertes_en_attente": 208,
   "echec_mail": true
 }

@@ -26,7 +26,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-10T06:40+00:00",
+    "maj": "2026-12-10T23:54+00:00",
     "type": "promoteur"
   },
   "cogedim": {
@@ -321,7 +321,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-10T06:40+00:00",
+    "maj": "2026-12-10T23:54+00:00",
     "type": "promoteur"
   },
   "eiffage-immobilier": {
@@ -544,7 +544,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-10T06:40+00:00",
+    "maj": "2026-12-10T23:54+00:00",
     "type": "promoteur"
   },
   "emerige": {
@@ -683,7 +683,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-10T06:40+00:00",
+    "maj": "2026-12-10T23:54+00:00",
     "type": "promoteur"
   },
   "fair-promotion": {
@@ -719,7 +719,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-10T06:40+00:00",
+    "maj": "2026-12-10T23:54+00:00",
     "type": "promoteur"
   },
   "groupe-edouard-denis": {
@@ -737,7 +737,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-10T06:40+00:00",
+    "maj": "2026-12-10T23:54+00:00",
     "type": "promoteur"
   },
   "kaufman-broad": {
@@ -774,7 +774,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-10T06:40+00:00",
+    "maj": "2026-12-10T23:54+00:00",
     "type": "promoteur"
   },
   "legendre-immobilier": {
@@ -792,7 +792,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-10T06:40+00:00",
+    "maj": "2026-12-10T23:54+00:00",
     "type": "promoteur"
   },
   "lutetia-promotion": {
@@ -816,7 +816,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-10T06:40+00:00",
+    "maj": "2026-12-10T23:54+00:00",
     "type": "promoteur"
   },
   "les-nouveaux-constructeurs": {
@@ -1561,7 +1561,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-10T06:40+00:00",
+    "maj": "2026-12-10T23:54+00:00",
     "type": "promoteur"
   },
   "marignan": {
@@ -1928,7 +1928,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-10T06:40+00:00",
+    "maj": "2026-12-10T23:54+00:00",
     "type": "promoteur"
   },
   "nexity": {
@@ -2457,7 +2457,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-10T06:40+00:00",
+    "maj": "2026-12-10T23:54+00:00",
     "type": "promoteur"
   },
   "sogeprom-realisations": {
@@ -2475,7 +2475,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-10T06:40+00:00",
+    "maj": "2026-12-10T23:54+00:00",
     "type": "promoteur"
   },
   "valloire-habitat": {
@@ -2493,7 +2493,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-10T06:40+00:00",
+    "maj": "2026-12-10T23:54+00:00",
     "type": "promoteur"
   },
   "vinci-immobilier": {
@@ -2554,7 +2554,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-10T06:40+00:00",
+    "maj": "2026-12-10T23:54+00:00",
     "type": "promoteur"
   },
   "simmeo": {
@@ -5057,13 +5057,25 @@
         "lieu": "Le Panoramic - Champigny-sur-Marne (94)",
         "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/champigny-sur-marne-programme-le-panoramic-219214-29.html",
         "statut": "autre"
+      },
+      {
+        "nom": "Idealia",
+        "lieu": "Idealia - Aulnay-sous-Bois (93)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/aulnay-sous-bois-programme-idealia-219357-29.html",
+        "statut": "autre"
+      },
+      {
+        "nom": "Le Jardin d'Hélène",
+        "lieu": "Le Jardin d'Hélène - Aubervilliers (93)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/aubervilliers-programme-le-jardin-dhelene-219356-29.html",
+        "statut": "autre"
       }
     ],
     "sources": [
       "Trouver un logement neuf",
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-11-19T12:45+00:00",
+    "maj": "2026-12-11T00:00+00:00",
     "type": "commercialisateur"
   },
   "vinci-immobilier-promotion": {
@@ -5893,12 +5905,24 @@
         "lieu": "ement à Maisons-Alfort - Maisons-Alfort (94)",
         "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/maisons-alfort-programme-prochainement-a-maisons-alfort-219315-13133.html",
         "statut": "autre"
+      },
+      {
+        "nom": "Intuition",
+        "lieu": "Intuition - Orsay (91)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/orsay-programme-intuition-219354-13133.html",
+        "statut": "autre"
+      },
+      {
+        "nom": "Résidence 1906",
+        "lieu": "Résidence 1906 - Champigny-sur-Marne (94)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/champigny-sur-marne-programme-residence-1906-219353-13133.html",
+        "statut": "autre"
       }
     ],
     "sources": [
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-05T16:21+00:00",
+    "maj": "2026-12-11T00:00+00:00",
     "type": "promoteur"
   }
 }
