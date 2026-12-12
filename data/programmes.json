@@ -4794,7 +4794,7 @@
     "promoteur_cle": "les-nouveaux-constructeurs",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Les Allées du Parc à Aubervilliers (93) : programme neuf du T1 au T5, à partir de 223 100 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-29T08:29+00:00"
+    "verifie_le": "2026-12-12T07:31+00:00"
   },
   {
     "id": "bdbc431cd8677578",
@@ -4818,7 +4818,7 @@
     "promoteur_cle": "medicis-immobilier-neuf",
     "promoteur_type": "commercialisateur",
     "texte": "Découvrez Le Lumen à Aubervilliers (93) : programme neuf du T3 au T4, à partir de 259 900 €. Vendu par Medicis Immobilier Neuf.",
-    "verifie_le": "2026-11-29T08:29+00:00"
+    "verifie_le": "2026-12-12T07:31+00:00"
   },
   {
     "id": "60d9352c5f82fcdb",
@@ -4842,7 +4842,7 @@
     "promoteur_cle": "cogedim",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Prochainement à Aubervilliers à Aubervilliers (93) : programme neuf du T2 au T4, à partir de 222 000 €. Vendu par Cogedim.",
-    "verifie_le": "2026-11-29T08:29+00:00"
+    "verifie_le": "2026-12-12T07:31+00:00"
   },
   {
     "id": "20086abbd770786c",
@@ -4866,7 +4866,7 @@
     "promoteur_cle": "vinci-immobilier-promotion",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Passerelle du Chemin Vert à Aubervilliers (93) : programme neuf du T1 au T4, à partir de 199 000 €. Vendu par VINCI Immobilier Promotion.",
-    "verifie_le": "2026-11-29T08:29+00:00"
+    "verifie_le": "2026-12-12T07:31+00:00"
   },
   {
     "id": "4a25f1ae124ea631",
@@ -9102,7 +9102,7 @@
       "autre"
     ],
     "texte": "Découvrez 8 Clos à Montrouge (92) : programme neuf du T2 au T5, à partir de 370 000 €. Vendu par Ogic.",
-    "verifie_le": "2026-11-29T00:19+00:00",
+    "verifie_le": "2026-12-12T07:31+00:00",
     "promoteur_site": null,
     "promoteur_cle": "ogic",
     "promoteur_type": "promoteur"
@@ -9126,7 +9126,7 @@
       "autre"
     ],
     "texte": "Découvrez Arbor & Home à Gagny (93) : programme neuf du T1 au T4, à partir de 185 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-11-29T00:19+00:00",
+    "verifie_le": "2026-12-12T07:31+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "promoteur_cle": "nexity",
     "promoteur_type": "promoteur"
@@ -9150,7 +9150,7 @@
       "autre"
     ],
     "texte": "Découvrez Villa Mare à Gagny (93) : programme neuf du T2 au T3, à partir de 199 000 €. Vendu par Marignan.",
-    "verifie_le": "2026-11-29T00:19+00:00",
+    "verifie_le": "2026-12-12T07:31+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "promoteur_cle": "marignan",
     "promoteur_type": "promoteur"
@@ -9286,7 +9286,7 @@
       "autre"
     ],
     "texte": "Découvrez Villa Farnese à Bussy-Saint-Georges (77) : programme neuf du T1 au T5, à partir de 179 000 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-11-29T00:19+00:00",
+    "verifie_le": "2026-12-12T07:31+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur"
@@ -9311,7 +9311,7 @@
       "autre"
     ],
     "texte": "Découvrez Sensation à Saclay (91) : programme neuf du T2 au T4, à partir de 264 900 €. Vendu par Marignan.",
-    "verifie_le": "2026-11-29T00:19+00:00",
+    "verifie_le": "2026-12-12T07:31+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "promoteur_cle": "marignan",
     "promoteur_type": "promoteur"
@@ -9336,7 +9336,7 @@
       "autre"
     ],
     "texte": "Découvrez Karactere à Le Kremlin Bicêtre (94) : programme neuf du T1 au T4, à partir de 225 000 €. Vendu par Priams.",
-    "verifie_le": "2026-11-29T00:19+00:00",
+    "verifie_le": "2026-12-12T07:31+00:00",
     "promoteur_site": null,
     "promoteur_cle": "priams",
     "promoteur_type": "promoteur"
@@ -9361,7 +9361,7 @@
       "autre"
     ],
     "texte": "Découvrez Synergies à Magny-le-Hongre (77) : programme neuf du T2 au T4, à partir de 214 000 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-11-29T00:19+00:00",
+    "verifie_le": "2026-12-12T07:31+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur"
@@ -9386,7 +9386,7 @@
       "autre"
     ],
     "texte": "Découvrez L'INTEMPOREL à Bezons (95) : programme neuf du T2 au T4, à partir de 199 900 €. Vendu par Preference Home.",
-    "verifie_le": "2026-11-29T00:19+00:00",
+    "verifie_le": "2026-12-12T07:31+00:00",
     "promoteur_site": null,
     "promoteur_cle": "preference-home",
     "promoteur_type": "promoteur"
@@ -9411,7 +9411,7 @@
       "autre"
     ],
     "texte": "Découvrez Prochainement à Villiers-sur-Marne à Villiers-sur-Marne (94) : programme neuf. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-29T00:19+00:00",
+    "verifie_le": "2026-12-12T07:31+00:00",
     "promoteur_site": "https://lnc.fr",
     "promoteur_cle": "les-nouveaux-constructeurs",
     "promoteur_type": "promoteur"
@@ -9436,7 +9436,7 @@
       "autre"
     ],
     "texte": "Découvrez Villa Victoria à Saint-Fargeau-Ponthierry (77) : programme neuf du T2 au T5, à partir de 209 000 €. Vendu par Stradim.",
-    "verifie_le": "2026-11-29T08:29+00:00",
+    "verifie_le": "2026-12-12T07:31+00:00",
     "promoteur_site": null,
     "promoteur_cle": "stradim",
     "promoteur_type": "promoteur"
@@ -9461,7 +9461,7 @@
       "autre"
     ],
     "texte": "Découvrez Le Clos Gaillardet à Le Plessis-Bouchard (95) : programme neuf du T2 au T4, à partir de 161 000 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-11-29T08:29+00:00",
+    "verifie_le": "2026-12-12T07:31+00:00",
     "promoteur_site": null,
     "promoteur_cle": "kaufman-et-broad",
     "promoteur_type": "promoteur"
@@ -9486,7 +9486,7 @@
       "autre"
     ],
     "texte": "Découvrez Chennevières-sur-Marne C1 à Chennevières-sur-Marne (94) : programme neuf T3, à partir de 315 900 €. Vendu par Sas Capi.",
-    "verifie_le": "2026-11-29T08:29+00:00",
+    "verifie_le": "2026-12-12T07:31+00:00",
     "promoteur_site": null,
     "promoteur_cle": "sas-capi",
     "promoteur_type": "promoteur"
@@ -9511,7 +9511,7 @@
       "autre"
     ],
     "texte": "Découvrez Le Clos des Champagnes à Montesson (78) : programme neuf. Vendu par Cogedim.",
-    "verifie_le": "2026-11-29T08:29+00:00",
+    "verifie_le": "2026-12-12T07:31+00:00",
     "promoteur_site": "https://cogedim.com",
     "promoteur_cle": "cogedim",
     "promoteur_type": "promoteur"
@@ -9536,7 +9536,7 @@
       "autre"
     ],
     "texte": "Découvrez Envol à Vélizy-Villacoublay (78) : programme neuf T4, à partir de 520 000 €. Vendu par Bnp Paribas Real Estate.",
-    "verifie_le": "2026-11-29T08:29+00:00",
+    "verifie_le": "2026-12-12T07:31+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bnp-paribas-real-estate",
     "promoteur_type": "promoteur"
@@ -19216,7 +19216,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Clos du Bois 1 et 2 à Andilly (95) : programme neuf, à partir de 398 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-11-29T00:19+00:00",
+    "verifie_le": "2026-12-12T07:31+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -19241,7 +19241,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Terrasses du Parc à Stains (93) : programme neuf T3, à partir de 264 400 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-29T00:19+00:00",
+    "verifie_le": "2026-12-12T07:31+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -19266,7 +19266,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Terrasses de la Madeleine à Pomponne (77) : programme neuf du T1 au T3, à partir de 208 000 €. Vendu par Edouard Denis.",
-    "verifie_le": "2026-11-29T00:19+00:00",
+    "verifie_le": "2026-12-12T07:31+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -19354,7 +19354,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Jardins de Villevaudé à Villevaude (77) : programme neuf, à partir de 363 800 €. Vendu par Nexity.",
-    "verifie_le": "2026-11-29T00:19+00:00",
+    "verifie_le": "2026-12-12T07:31+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -19379,7 +19379,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Demeures des Coteaux à Chennevières-sur-Marne (94) : programme neuf du T4 au T5, à partir de 448 500 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-29T00:19+00:00",
+    "verifie_le": "2026-12-12T07:31+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -19404,7 +19404,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Nouveau Jour à Roissy-en-Brie (77) : programme neuf du T2 au T3, à partir de 232 700 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-29T00:19+00:00",
+    "verifie_le": "2026-12-12T07:31+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -23125,7 +23125,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Terrasses des Canotiers à Meaux (77) : programme neuf T3, à partir de 234 000 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-29T00:19+00:00",
+    "verifie_le": "2026-12-12T07:31+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -31594,6 +31594,69 @@
     "alerte_envoyee": false,
     "tags": [
       "autre"
+    ]
+  },
+  {
+    "id": "ace0c885e06900e3",
+    "nom": "Les Terrasses d'Atlantis",
+    "lieu": "Massy (91)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/massy-91/290039571/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "Avant-première",
+    "statut": "avant-première",
+    "date_publication": null,
+    "extrait": "Les Terrasses d'Atlantis Massy Du 2 pièces au 5 pièces à partir de 210 140 € Terrasse Balcon Ascenseur LES TERRASSES D'ATLANTIS - AVANT-PREMIÈRE À MASSY GLR Immobilier vous présente en avant-première Les Terrasses d'Atlantis, une résidence de 90 appartements située 10 rue Yves-Joseph de Kerguelen, a",
+    "numero": 290039571,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-12-12T07:31+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "alerte",
+    "alerte_envoyee": false,
+    "tags": [
+      "avant-première"
+    ]
+  },
+  {
+    "id": "fa834c3f8214e087",
+    "nom": "L'Isle Lumière",
+    "lieu": "Poissy (78)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/poissy-78/290055413/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "L'Isle Lumière Poissy Du studio au 4 pièces à partir de 204 000 € Terrasse Balcon Parking L'Isle Lumière",
+    "numero": 290055413,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-12-12T07:31+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "alerte",
+    "alerte_envoyee": false,
+    "tags": [
+      "autre"
+    ]
+  },
+  {
+    "id": "a3b967c3bbef15a8",
+    "nom": "Métro 12 Aimé Césaire — du studio au 5 pièces, TVA 5,5 %",
+    "lieu": "Aubervilliers (93)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/aubervilliers-93/290116017/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "Métro 12 Aimé Césaire — du studio au 5 pièces, TVA 5,5 % Aubervilliers Du studio au 4 pièces à partir de 142 000 € Jardin Terrasse Balcon Ascenseur Adapté PMR Il ne s'agit pas d'un programme, mais d'une sélection de lots que nous avons retenus dans plusieurs résidences neuves d'Aubervilliers, autour",
+    "numero": 290116017,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-12-12T07:31+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "alerte",
+    "alerte_envoyee": false,
+    "tags": [
+      "tva_reduite"
     ]
   }
 ]
