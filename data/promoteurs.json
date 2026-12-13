@@ -152,7 +152,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-12T07:31+00:00",
+    "maj": "2026-12-12T23:52+00:00",
     "type": "promoteur"
   },
   "cogedim": {
@@ -447,7 +447,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-12T07:31+00:00",
+    "maj": "2026-12-12T23:52+00:00",
     "type": "promoteur"
   },
   "eiffage-immobilier": {
@@ -670,7 +670,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-12T07:31+00:00",
+    "maj": "2026-12-12T23:52+00:00",
     "type": "promoteur"
   },
   "emerige": {
@@ -809,7 +809,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-12T07:31+00:00",
+    "maj": "2026-12-12T23:52+00:00",
     "type": "promoteur"
   },
   "fair-promotion": {
@@ -845,7 +845,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-12T07:31+00:00",
+    "maj": "2026-12-12T23:52+00:00",
     "type": "promoteur"
   },
   "groupe-edouard-denis": {
@@ -863,7 +863,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-12T07:31+00:00",
+    "maj": "2026-12-12T23:52+00:00",
     "type": "promoteur"
   },
   "kaufman-broad": {
@@ -900,7 +900,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-12T07:31+00:00",
+    "maj": "2026-12-12T23:52+00:00",
     "type": "promoteur"
   },
   "legendre-immobilier": {
@@ -918,7 +918,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-12T07:31+00:00",
+    "maj": "2026-12-12T23:52+00:00",
     "type": "promoteur"
   },
   "lutetia-promotion": {
@@ -942,7 +942,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-12T07:31+00:00",
+    "maj": "2026-12-12T23:52+00:00",
     "type": "promoteur"
   },
   "les-nouveaux-constructeurs": {
@@ -1681,13 +1681,19 @@
         "lieu": "inement à Aubervilliers - Aubervilliers (93)",
         "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/aubervilliers-programme-prochainement-a-aubervilliers-219312-5891.html",
         "statut": "autre"
+      },
+      {
+        "nom": "Les Terrasses sur Paris",
+        "lieu": "errasses sur Paris - Villiers-sur-Marne (94)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/villiers-sur-marne-programme-les-terrasses-sur-paris-218889-5891.html",
+        "statut": "autre"
       }
     ],
     "sources": [
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-12T07:31+00:00",
+    "maj": "2026-12-13T00:16+00:00",
     "type": "promoteur"
   },
   "marignan": {
@@ -2054,7 +2060,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-12T07:31+00:00",
+    "maj": "2026-12-12T23:52+00:00",
     "type": "promoteur"
   },
   "nexity": {
@@ -2583,7 +2589,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-12T07:31+00:00",
+    "maj": "2026-12-12T23:52+00:00",
     "type": "promoteur"
   },
   "sogeprom-realisations": {
@@ -2601,7 +2607,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-12T07:31+00:00",
+    "maj": "2026-12-12T23:52+00:00",
     "type": "promoteur"
   },
   "valloire-habitat": {
@@ -2619,7 +2625,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-12T07:31+00:00",
+    "maj": "2026-12-12T23:52+00:00",
     "type": "promoteur"
   },
   "vinci-immobilier": {
@@ -2680,7 +2686,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-12T07:31+00:00",
+    "maj": "2026-12-12T23:52+00:00",
     "type": "promoteur"
   },
   "simmeo": {
@@ -4859,12 +4865,18 @@
         "lieu": "Art'Mony - Thiais (94)",
         "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/thiais-programme-artmony-218149-13179.html",
         "statut": "autre"
+      },
+      {
+        "nom": "Ellipsée",
+        "lieu": "Ellipsée - Clichy-sous-Bois (93)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/clichy-sous-bois-programme-ellipsee-219388-13179.html",
+        "statut": "autre"
       }
     ],
     "sources": [
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-03T11:26+00:00",
+    "maj": "2026-12-12T23:58+00:00",
     "type": "promoteur"
   },
   "interconstruction-amenagement": {
@@ -5400,13 +5412,19 @@
         "lieu": "Orly Confluence - la Loire TR 2 - Orly (94)",
         "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/orly-programme-orly-confluence-la-loire-tr-2-219299-295.html",
         "statut": "autre"
+      },
+      {
+        "nom": "La Loire",
+        "lieu": "La Loire - Orly (94)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/orly-programme-la-loire-219299-295.html",
+        "statut": "autre"
       }
     ],
     "sources": [
       "Trouver un logement neuf",
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-03T11:12+00:00",
+    "maj": "2026-12-13T00:14+00:00",
     "type": "promoteur"
   },
   "kaufman-et-broad": {
@@ -5665,12 +5683,18 @@
         "lieu": "Le Clos Simonne & Adrien - Achères (78)",
         "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/acheres-programme-le-clos-simonne-adrien-219148-361.html",
         "statut": "autre"
+      },
+      {
+        "nom": "Le Clos Saint-Martin",
+        "lieu": "Le Clos Saint-Martin - Moussy-le-Vieux (77)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/moussy-le-vieux-programme-le-clos-saint-martin-219386-361.html",
+        "statut": "autre"
       }
     ],
     "sources": [
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-06T13:24+00:00",
+    "maj": "2026-12-12T23:59+00:00",
     "type": "promoteur"
   },
   "edouard-denis": {
