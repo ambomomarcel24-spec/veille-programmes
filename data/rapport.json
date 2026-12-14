@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13T12:43+00:00",
+  "date": "2026-12-14T04:16+00:00",
   "premier_passage": false,
   "sources": [
     {
@@ -62,10 +62,10 @@
       "source": "Trouver un logement neuf",
       "page": "https://www.trouver-un-logement-neuf.com/sitemap-programmes.txt",
       "urls_dans_plan": 2551,
-      "deja_connues": 2543,
-      "lues": 8,
+      "deja_connues": 2551,
+      "lues": 0,
       "idf": 0,
-      "sans_localisation": 8,
+      "sans_localisation": 0,
       "echec": 0,
       "numero_max": 219397
     },
@@ -247,7 +247,7 @@
     "vendus_detectes": 0,
     "declares_a_la_main": 0
   },
-  "nouvelles_fiches": 2,
+  "nouvelles_fiches": 0,
   "alertes_en_attente": 214,
   "echec_mail": true
 }
