@@ -2780,7 +2780,7 @@
     "promoteur_cle": "quartus",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Reflets à Saint-Denis (93) : programme neuf du T3 au T5, à partir de 276 000 €. Vendu par Quartus.",
-    "verifie_le": "2026-12-01T10:31+00:00"
+    "verifie_le": "2026-12-15T16:34+00:00"
   },
   {
     "id": "af1015ed8edfdb64",
@@ -2804,7 +2804,7 @@
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Time à Saint-Denis (93) : programme neuf du T2 au T4, à partir de 198 800 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-12-01T10:31+00:00"
+    "verifie_le": "2026-12-15T16:34+00:00"
   },
   {
     "id": "b35a2ab0df778a99",
@@ -2828,7 +2828,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Saint Denis - les Venelles du Landy à Saint-Denis (93) : programme neuf du T3 au T5, à partir de 314 000 €. Vendu par Eiffage Immobilier.",
     "promoteur_site": "https://www.eiffage-immobilier.com",
-    "verifie_le": "2026-12-01T10:31+00:00"
+    "verifie_le": "2026-12-15T16:34+00:00"
   },
   {
     "id": "a7e5663d2474b4b3",
@@ -2852,7 +2852,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Le Jade à Saint-Denis (93) : programme neuf du T1 au T4, à partir de 184 000 €. Vendu par Marignan.",
     "promoteur_site": "https://marignan-immobilier.com",
-    "verifie_le": "2026-12-01T10:31+00:00"
+    "verifie_le": "2026-12-15T16:34+00:00"
   },
   {
     "id": "72ac596b99b84b03",
@@ -5538,7 +5538,7 @@
     "promoteur_cle": "quartus",
     "promoteur_type": "promoteur",
     "texte": "Découvrez L'Aparté à Issy-les-Moulineaux (92) : programme neuf du T2 au T3, à partir de 405 000 €. Vendu par Quartus.",
-    "verifie_le": "2026-12-01T10:31+00:00"
+    "verifie_le": "2026-12-15T16:34+00:00"
   },
   {
     "id": "3f66bdfe93c1b725",
@@ -5562,7 +5562,7 @@
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Orion à Issy-les-Moulineaux (92) : programme neuf du T1 au T5, à partir de 323 000 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-12-01T10:31+00:00"
+    "verifie_le": "2026-12-15T16:34+00:00"
   },
   {
     "id": "d97e1cbc70b6d1b4",
@@ -5586,7 +5586,7 @@
     "promoteur_cle": "demathieu-bard-immobilier",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Perle d'Issy à Issy-les-Moulineaux (92) : programme neuf du T1 au T5, à partir de 269 000 €. Vendu par Demathieu Bard Immobilier.",
-    "verifie_le": "2026-12-01T10:31+00:00"
+    "verifie_le": "2026-12-15T16:34+00:00"
   },
   {
     "id": "f9c8ac0d797bf66c",
@@ -5610,7 +5610,7 @@
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Quietude à Issy-les-Moulineaux (92) : programme neuf du T3 au T6, à partir de 529 000 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-01T10:31+00:00"
+    "verifie_le": "2026-12-15T16:34+00:00"
   },
   {
     "id": "42c23e1e6ea91eef",
@@ -11813,7 +11813,7 @@
       "autre"
     ],
     "texte": "Découvrez Cour Renaissance à Juvisy-sur-Orge (91) : programme neuf du T1 au T4, à partir de 154 000 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-11-30T21:00+00:00",
+    "verifie_le": "2026-12-15T16:34+00:00",
     "promoteur_site": null,
     "promoteur_cle": "kaufman-et-broad",
     "promoteur_type": "promoteur"
@@ -11838,7 +11838,7 @@
       "autre"
     ],
     "texte": "Découvrez Les Jardins de Fréville à Egly (91) : programme neuf du T1 au T5, à partir de 133 000 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-30T21:00+00:00",
+    "verifie_le": "2026-12-15T16:34+00:00",
     "promoteur_site": "https://lnc.fr",
     "promoteur_cle": "les-nouveaux-constructeurs",
     "promoteur_type": "promoteur"
@@ -11863,7 +11863,7 @@
       "autre"
     ],
     "texte": "Découvrez Accord Nature à Romainville (93) : programme neuf du T1 au T5, à partir de 213 000 €. Vendu par Cogedim.",
-    "verifie_le": "2026-11-30T21:00+00:00",
+    "verifie_le": "2026-12-15T16:34+00:00",
     "promoteur_site": "https://cogedim.com",
     "promoteur_cle": "cogedim",
     "promoteur_type": "promoteur"
@@ -11888,7 +11888,7 @@
       "autre"
     ],
     "texte": "Découvrez Aurore à Bezons (95) : programme neuf du T1 au T4, à partir de 169 000 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-11-30T21:00+00:00",
+    "verifie_le": "2026-12-15T16:34+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur"
@@ -11913,7 +11913,7 @@
       "autre"
     ],
     "texte": "Découvrez Les Terrasses Flouquet à L'Hay-les-Roses (94) : programme neuf du T1 au T4, à partir de 152 000 €. Vendu par Ogic.",
-    "verifie_le": "2026-11-30T21:00+00:00",
+    "verifie_le": "2026-12-15T16:34+00:00",
     "promoteur_site": null,
     "promoteur_cle": "ogic",
     "promoteur_type": "promoteur"
@@ -11938,7 +11938,7 @@
       "autre"
     ],
     "texte": "Découvrez Prochainement à Châtillon (92) : programme neuf du T1 au T3, à partir de 280 250 €. Vendu par Marignan.",
-    "verifie_le": "2026-11-30T21:00+00:00",
+    "verifie_le": "2026-12-15T16:34+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "promoteur_cle": "marignan",
     "promoteur_type": "promoteur"
@@ -11963,7 +11963,7 @@
       "autre"
     ],
     "texte": "Découvrez Le Clos Saint Martin à Étampes (91) : programme neuf du T2 au T3, à partir de 152 000 €. Vendu par Marignan.",
-    "verifie_le": "2026-11-30T21:00+00:00",
+    "verifie_le": "2026-12-15T16:34+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "promoteur_cle": "marignan",
     "promoteur_type": "promoteur"
@@ -11988,7 +11988,7 @@
       "autre"
     ],
     "texte": "Découvrez Le Quatorze à Thiais (94) : programme neuf du T1 au T4, à partir de 182 000 €. Vendu par Marignan.",
-    "verifie_le": "2026-11-30T21:00+00:00",
+    "verifie_le": "2026-12-15T16:34+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "promoteur_cle": "marignan",
     "promoteur_type": "promoteur"
@@ -12013,7 +12013,7 @@
       "autre"
     ],
     "texte": "Découvrez L'Archipel à Cormeilles-en-Parisis (95) : programme neuf T5, à partir de 640 000 €. Vendu par Cogedim.",
-    "verifie_le": "2026-11-30T21:00+00:00",
+    "verifie_le": "2026-12-15T16:34+00:00",
     "promoteur_site": "https://cogedim.com",
     "promoteur_cle": "cogedim",
     "promoteur_type": "promoteur"
@@ -12038,7 +12038,7 @@
       "autre"
     ],
     "texte": "Découvrez Villa Henri à L'Hay-les-Roses (94) : programme neuf du T1 au T4, à partir de 209 000 €. Vendu par Marignan.",
-    "verifie_le": "2026-11-30T21:00+00:00",
+    "verifie_le": "2026-12-15T16:34+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "promoteur_cle": "marignan",
     "promoteur_type": "promoteur"
@@ -12063,7 +12063,7 @@
       "autre"
     ],
     "texte": "Découvrez Les Quarante Arpents à Alfortville (94) : programme neuf du T1 au T5, à partir de 229 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-11-30T21:00+00:00",
+    "verifie_le": "2026-12-15T16:34+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "promoteur_cle": "nexity",
     "promoteur_type": "promoteur"
@@ -12088,7 +12088,7 @@
       "autre"
     ],
     "texte": "Découvrez Domaine de la Chesnaie à Livry-sur-Seine (77) : programme neuf du T2 au T3, à partir de 159 000 €. Vendu par Stradim.",
-    "verifie_le": "2026-11-30T21:00+00:00",
+    "verifie_le": "2026-12-15T16:34+00:00",
     "promoteur_site": null,
     "promoteur_cle": "stradim",
     "promoteur_type": "promoteur"
@@ -12113,7 +12113,7 @@
       "autre"
     ],
     "texte": "Découvrez Edenia à Châtenay-Malabry (92) : programme neuf du T2 au T5, à partir de 311 000 €. Vendu par Eiffage Immobilier.",
-    "verifie_le": "2026-11-30T21:00+00:00",
+    "verifie_le": "2026-12-15T16:34+00:00",
     "promoteur_site": "https://www.eiffage-immobilier.com",
     "promoteur_cle": "eiffage-immobilier",
     "promoteur_type": "promoteur"
@@ -12138,7 +12138,7 @@
       "autre"
     ],
     "texte": "Découvrez Limeil-Brévannes C1 à Limeil-Brévannes (94) : programme neuf du T1 au T4, à partir de 169 000 €. Vendu par Sas Capi.",
-    "verifie_le": "2026-11-30T21:00+00:00",
+    "verifie_le": "2026-12-15T16:34+00:00",
     "promoteur_site": null,
     "promoteur_cle": "sas-capi",
     "promoteur_type": "promoteur"
@@ -12163,7 +12163,7 @@
       "autre"
     ],
     "texte": "Découvrez Le Clos de Maule à Bailly (78) : programme neuf du T1 au T4, à partir de 226 100 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-11-30T21:00+00:00",
+    "verifie_le": "2026-12-15T16:34+00:00",
     "promoteur_site": "https://lnc.fr",
     "promoteur_cle": "les-nouveaux-constructeurs",
     "promoteur_type": "promoteur"
@@ -12188,7 +12188,7 @@
       "autre"
     ],
     "texte": "Découvrez Le Clos des Roches à Boissise-le-Roi (77) : programme neuf, à partir de 316 000 €. Vendu par Cogedim.",
-    "verifie_le": "2026-11-30T21:00+00:00",
+    "verifie_le": "2026-12-15T16:34+00:00",
     "promoteur_site": "https://cogedim.com",
     "promoteur_cle": "cogedim",
     "promoteur_type": "promoteur"
@@ -12213,7 +12213,7 @@
       "autre"
     ],
     "texte": "Découvrez Les Terrasses de l'Hôtel de Ville à Conflans-Sainte-Honorine (78) : programme neuf du T1 au T5, à partir de 143 200 €. Vendu par Interconstruction...",
-    "verifie_le": "2026-11-30T21:00+00:00",
+    "verifie_le": "2026-12-15T16:34+00:00",
     "promoteur_site": null,
     "promoteur_cle": "interconstruction",
     "promoteur_type": "promoteur"
@@ -31912,5 +31912,26 @@
     ],
     "promoteur_cle": "marignan",
     "promoteur_type": "promoteur"
+  },
+  {
+    "id": "49fac7be81691617",
+    "nom": "NOVA - VINCENNES",
+    "lieu": "Vincennes (94)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/vincennes-94/290530449/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "NOVA - VINCENNES Vincennes Du 2 pièces au 4 pièces à partir de 438 500 € Terrasse Balcon Parking Ascenseur Adapté PMR Un équilibre séduisant entre fonctionnalité, confort et convivialité, le tout à proximité immédiate des écoles, commerces et transports. Les espaces extérieurs sont majoritairement f",
+    "numero": 290530449,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-12-15T16:34+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "alerte",
+    "alerte_envoyee": false,
+    "tags": [
+      "autre"
+    ]
   }
 ]
