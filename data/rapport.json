@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16T07:55+00:00",
+  "date": "2026-12-16T18:47+00:00",
   "premier_passage": false,
   "sources": [
     {
@@ -61,13 +61,13 @@
     {
       "source": "Trouver un logement neuf",
       "page": "https://www.trouver-un-logement-neuf.com/sitemap-programmes.txt",
-      "urls_dans_plan": 2549,
-      "deja_connues": 2549,
-      "lues": 0,
+      "urls_dans_plan": 2547,
+      "deja_connues": 2541,
+      "lues": 6,
       "idf": 0,
-      "sans_localisation": 0,
+      "sans_localisation": 6,
       "echec": 0,
-      "numero_max": 219399
+      "numero_max": 219404
     },
     {
       "source": "Nexity",
@@ -215,7 +215,7 @@
   "fiches_relues": 0,
   "enrichissement": {
     "ok": 0,
-    "echec_telechargement": 586,
+    "echec_telechargement": 590,
     "sans_promoteur": 0,
     "exemples_sans_promoteur": [],
     "erreurs": [
@@ -241,13 +241,13 @@
       }
     ]
   },
-  "fiches_a_relire": 586,
+  "fiches_a_relire": 590,
   "ventes": {
     "verifiees": 25,
     "vendus_detectes": 0,
     "declares_a_la_main": 0
   },
-  "nouvelles_fiches": 0,
-  "alertes_en_attente": 217,
+  "nouvelles_fiches": 4,
+  "alertes_en_attente": 218,
   "echec_mail": true
 }
