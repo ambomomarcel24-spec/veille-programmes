@@ -3379,7 +3379,7 @@
     "promoteur_cle": "ogic",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Le 117 Bis à Paris 20ème (75) : programme neuf du T1 au T4, à partir de 365 000 €. Vendu par Ogic.",
-    "verifie_le": "2026-12-03T11:07+00:00"
+    "verifie_le": "2026-12-17T00:49+00:00"
   },
   {
     "id": "3e54cdac02d553f4",
@@ -3403,7 +3403,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Woodeum Paris Rive Gauche à Paris 13ème (75) : programme neuf du T1 au T4, à partir de 349 000 €. Vendu par Cogedim.",
     "promoteur_site": "https://cogedim.com",
-    "verifie_le": "2026-12-04T07:39+00:00"
+    "verifie_le": "2026-12-17T00:49+00:00"
   },
   {
     "id": "4ea7bd98c7fb64c8",
@@ -3427,7 +3427,7 @@
     "promoteur_cle": "lelievre-immobilier",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Les Jardins de Galleron à Paris 20ème (75) : programme neuf du T2 au T4, à partir de 620 000 €. Vendu par Lelievre Immobilier.",
-    "verifie_le": "2026-12-04T07:39+00:00"
+    "verifie_le": "2026-12-17T00:49+00:00"
   },
   {
     "id": "33f0bcde82d2b7f9",
@@ -3451,7 +3451,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Parc en ciel à Paris 13ème (75) : programme neuf T2, à partir de 654 200 €. Vendu par Marignan.",
     "promoteur_site": "https://marignan-immobilier.com",
-    "verifie_le": "2026-12-04T07:39+00:00"
+    "verifie_le": "2026-12-17T00:49+00:00"
   },
   {
     "id": "8ddef0d2553258a0",
@@ -5826,7 +5826,7 @@
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Retrospective à Ivry-sur-Seine (94) : programme neuf du T1 au T5, à partir de 227 000 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-12-04T07:39+00:00"
+    "verifie_le": "2026-12-17T00:49+00:00"
   },
   {
     "id": "ee378833e492cca3",
@@ -12592,7 +12592,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Quartier Lallier - Saison 2 à L'Hay-les-Roses (94) : programme neuf du T2 au T5, à partir de 274 000 €. Vendu par Emerige.",
-    "verifie_le": "2026-12-03T11:07+00:00",
+    "verifie_le": "2026-12-17T00:49+00:00",
     "promoteur_site": "https://www.emerige.com",
     "tags": [
       "autre"
@@ -12617,7 +12617,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Parc du Château à La Celle-Saint-Cloud (78) : programme neuf du T2 au T5, à partir de 305 000 €. Vendu par Ogic.",
-    "verifie_le": "2026-12-03T11:07+00:00",
+    "verifie_le": "2026-12-17T00:49+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -12642,7 +12642,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Clos des Meulières à Saclay (91) : programme neuf du T1 au T4, à partir de 244 000 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-12-03T11:07+00:00",
+    "verifie_le": "2026-12-17T00:49+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -12667,7 +12667,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Coeur Royal à Fontainebleau (77) : programme neuf du T1 au T4, à partir de 207 000 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-12-03T11:07+00:00",
+    "verifie_le": "2026-12-17T00:49+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -12692,7 +12692,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Horizon à Ormesson-sur-Marne (94) : programme neuf du T2 au T4, à partir de 219 000 €. Vendu par Marignan.",
-    "verifie_le": "2026-12-03T11:07+00:00",
+    "verifie_le": "2026-12-17T00:49+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "tags": [
       "autre"
@@ -12717,7 +12717,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Oréa à Viroflay (78) : programme neuf du T2 au T4, à partir de 308 000 €. Vendu par Marignan.",
-    "verifie_le": "2026-12-03T11:07+00:00",
+    "verifie_le": "2026-12-17T00:49+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "tags": [
       "autre"
@@ -12742,7 +12742,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Terrasses Duparc à Bezons (95) : programme neuf du T2 au T4, à partir de 210 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-12-03T11:07+00:00",
+    "verifie_le": "2026-12-17T00:49+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -12767,7 +12767,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Clos des Bleuets à Beauchamp (95) : programme neuf du T2 au T4, à partir de 209 000 €. Vendu par Eiffage Immobilier.",
-    "verifie_le": "2026-12-03T11:07+00:00",
+    "verifie_le": "2026-12-17T00:49+00:00",
     "promoteur_site": "https://www.eiffage-immobilier.com",
     "tags": [
       "autre"
@@ -12792,7 +12792,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez 63 Perrotin à Châtillon (92) : programme neuf du T1 au T5, à partir de 231 000 €. Vendu par Bnp Paribas Real Estate.",
-    "verifie_le": "2026-12-03T11:07+00:00",
+    "verifie_le": "2026-12-17T00:49+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -12817,7 +12817,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Nora à Vanves (92) : programme neuf du T2 au T4, à partir de 398 000 €. Vendu par Marignan.",
-    "verifie_le": "2026-12-03T11:07+00:00",
+    "verifie_le": "2026-12-17T00:49+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "tags": [
       "autre"
@@ -12842,7 +12842,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Aura Parc à Saint-Leu-la-Forêt (95) : programme neuf du T1 au T5, à partir de 187 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-12-03T11:07+00:00",
+    "verifie_le": "2026-12-17T00:49+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -12867,7 +12867,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Domaine des Prunais Chapitre 2 à Villiers-sur-Marne (94) : programme neuf du T1 au T3, à partir de 235 265 €. Vendu par Eiffage Immobilier.",
-    "verifie_le": "2026-12-03T11:07+00:00",
+    "verifie_le": "2026-12-17T00:49+00:00",
     "promoteur_site": "https://www.eiffage-immobilier.com",
     "tags": [
       "autre"
@@ -12892,7 +12892,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Hameau Gabrielle à Saint-Cloud (92) : programme neuf du T2 au T5, à partir de 419 000 €. Vendu par Interconstruction Amenagement.",
-    "verifie_le": "2026-12-03T11:07+00:00",
+    "verifie_le": "2026-12-17T00:49+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -12917,7 +12917,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez L'Orée des Vergers à Fontenay-aux-Roses (92) : programme neuf du T2 au T5, à partir de 253 000 €. Vendu par Marignan.",
-    "verifie_le": "2026-12-03T11:07+00:00",
+    "verifie_le": "2026-12-17T00:49+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "tags": [
       "autre"
@@ -12942,7 +12942,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le 103 à Malakoff (92) : programme neuf du T1 au T4, à partir de 279 000 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-12-03T11:07+00:00",
+    "verifie_le": "2026-12-17T00:49+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -12967,7 +12967,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Scène 3 - Ange-Jacques Gabriel à Le Plessis Robinson (92) : programme neuf du T1 au T4, à partir de 184 000 €. Vendu par Emerige.",
-    "verifie_le": "2026-12-03T11:07+00:00",
+    "verifie_le": "2026-12-17T00:49+00:00",
     "promoteur_site": "https://www.emerige.com",
     "tags": [
       "autre"
@@ -12992,7 +12992,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Hamo - BRS à Igny (91) : programme neuf T3, à partir de 252 000 €. Vendu par Eiffage Immobilier.",
-    "verifie_le": "2026-12-03T11:07+00:00",
+    "verifie_le": "2026-12-17T00:49+00:00",
     "promoteur_site": "https://www.eiffage-immobilier.com",
     "tags": [
       "autre"
@@ -30029,7 +30029,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Orly Confluence - la Loire TR 2 à Orly (94) : programme neuf. Vendu par VINCI Immobilier Promotion.",
-    "verifie_le": "2026-12-03T11:11+00:00",
+    "verifie_le": "2026-12-17T00:49+00:00",
     "promoteur_site": "https://vinci-drancy2.hive-maquette3d.fr",
     "alerte_envoyee": false,
     "tags": [
@@ -30055,7 +30055,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Horizon à Chevilly-Larue (94) : programme neuf du T1 au T5, à partir de 179 000 €. Vendu par Sogeprom.",
-    "verifie_le": "2026-12-03T11:12+00:00",
+    "verifie_le": "2026-12-17T00:49+00:00",
     "promoteur_site": null,
     "alerte_envoyee": false,
     "tags": [
@@ -30081,7 +30081,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Art'Mony à Thiais (94) : programme neuf T2, à partir de 269 000 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-03T11:25+00:00",
+    "verifie_le": "2026-12-17T00:49+00:00",
     "promoteur_site": "https://bouygues-impulsion.hive-project.fr",
     "tags": [
       "autre"
