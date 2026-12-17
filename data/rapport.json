@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17T06:58+00:00",
+  "date": "2026-12-17T14:11+00:00",
   "premier_passage": false,
   "sources": [
     {
@@ -61,13 +61,13 @@
     {
       "source": "Trouver un logement neuf",
       "page": "https://www.trouver-un-logement-neuf.com/sitemap-programmes.txt",
-      "urls_dans_plan": 2547,
-      "deja_connues": 2547,
-      "lues": 0,
-      "idf": 0,
-      "sans_localisation": 0,
-      "echec": 0,
-      "numero_max": 219404
+      "urls_dans_plan": 2544,
+      "deja_connues": 2519,
+      "lues": 18,
+      "idf": 6,
+      "sans_localisation": 12,
+      "echec": 7,
+      "numero_max": 219424
     },
     {
       "source": "Nexity",
@@ -157,7 +157,7 @@
     {
       "source": "Cogedim",
       "page": "https://www.cogedim.com/",
-      "blocs": 123,
+      "blocs": 120,
       "avec_declencheur": 0,
       "avec_mot_programme": 0,
       "avec_localisation": 0
@@ -212,9 +212,9 @@
       "avec_localisation": 0
     }
   ],
-  "fiches_relues": 0,
+  "fiches_relues": 6,
   "enrichissement": {
-    "ok": 0,
+    "ok": 6,
     "echec_telechargement": 591,
     "sans_promoteur": 0,
     "exemples_sans_promoteur": [],
@@ -247,7 +247,7 @@
     "vendus_detectes": 0,
     "declares_a_la_main": 0
   },
-  "nouvelles_fiches": 1,
-  "alertes_en_attente": 218,
+  "nouvelles_fiches": 6,
+  "alertes_en_attente": 224,
   "echec_mail": true
 }

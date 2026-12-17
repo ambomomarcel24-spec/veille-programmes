@@ -152,7 +152,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-17T06:58+00:00",
+    "maj": "2026-12-17T14:11+00:00",
     "type": "promoteur"
   },
   "cogedim": {
@@ -447,7 +447,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-17T06:58+00:00",
+    "maj": "2026-12-17T14:11+00:00",
     "type": "promoteur"
   },
   "eiffage-immobilier": {
@@ -670,7 +670,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-17T06:58+00:00",
+    "maj": "2026-12-17T14:11+00:00",
     "type": "promoteur"
   },
   "emerige": {
@@ -809,7 +809,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-17T06:58+00:00",
+    "maj": "2026-12-17T14:11+00:00",
     "type": "promoteur"
   },
   "fair-promotion": {
@@ -845,7 +845,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-17T06:58+00:00",
+    "maj": "2026-12-17T14:11+00:00",
     "type": "promoteur"
   },
   "groupe-edouard-denis": {
@@ -863,7 +863,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-17T06:58+00:00",
+    "maj": "2026-12-17T14:11+00:00",
     "type": "promoteur"
   },
   "kaufman-broad": {
@@ -900,7 +900,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-17T06:58+00:00",
+    "maj": "2026-12-17T14:11+00:00",
     "type": "promoteur"
   },
   "legendre-immobilier": {
@@ -918,7 +918,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-17T06:58+00:00",
+    "maj": "2026-12-17T14:11+00:00",
     "type": "promoteur"
   },
   "lutetia-promotion": {
@@ -942,7 +942,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-17T06:58+00:00",
+    "maj": "2026-12-17T14:11+00:00",
     "type": "promoteur"
   },
   "les-nouveaux-constructeurs": {
@@ -1693,7 +1693,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-17T06:58+00:00",
+    "maj": "2026-12-17T14:11+00:00",
     "type": "promoteur"
   },
   "marignan": {
@@ -2066,7 +2066,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-17T06:58+00:00",
+    "maj": "2026-12-17T14:11+00:00",
     "type": "promoteur"
   },
   "nexity": {
@@ -2595,7 +2595,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-17T06:58+00:00",
+    "maj": "2026-12-17T14:11+00:00",
     "type": "promoteur"
   },
   "sogeprom-realisations": {
@@ -2613,7 +2613,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-17T06:58+00:00",
+    "maj": "2026-12-17T14:11+00:00",
     "type": "promoteur"
   },
   "valloire-habitat": {
@@ -2631,7 +2631,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-17T06:58+00:00",
+    "maj": "2026-12-17T14:11+00:00",
     "type": "promoteur"
   },
   "vinci-immobilier": {
@@ -2692,7 +2692,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-17T06:58+00:00",
+    "maj": "2026-12-17T14:11+00:00",
     "type": "promoteur"
   },
   "simmeo": {
@@ -5243,13 +5243,49 @@
         "lieu": "Le Jardin d'Hélène - Aubervilliers (93)",
         "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/aubervilliers-programme-le-jardin-dhelene-219356-29.html",
         "statut": "autre"
+      },
+      {
+        "nom": "Villa Flora",
+        "lieu": "Villa Flora - Rosny-sous-Bois (93)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/rosny-sous-bois-programme-villa-flora-219417-29.html",
+        "statut": "autre"
+      },
+      {
+        "nom": "Villa Evidencia",
+        "lieu": "Villa Evidencia - Noisy-le-Grand (93)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/noisy-le-grand-programme-villa-evidencia-219416-29.html",
+        "statut": "autre"
+      },
+      {
+        "nom": "Villa Ora",
+        "lieu": "Villa Ora - Noisy-le-Grand (93)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/noisy-le-grand-programme-villa-ora-219415-29.html",
+        "statut": "autre"
+      },
+      {
+        "nom": "Villa Clementina",
+        "lieu": "Villa Clementina - Neuilly-Plaisance (93)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/neuilly-plaisance-programme-villa-clementina-219414-29.html",
+        "statut": "autre"
+      },
+      {
+        "nom": "Villa Amanda",
+        "lieu": "Villa Amanda - Neuilly-Plaisance (93)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/neuilly-plaisance-programme-villa-amanda-219413-29.html",
+        "statut": "autre"
+      },
+      {
+        "nom": "Villa Eleonora",
+        "lieu": "Villa Eleonora - Gagny (93)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/gagny-programme-villa-eleonora-219411-29.html",
+        "statut": "autre"
       }
     ],
     "sources": [
       "Trouver un logement neuf",
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-11T00:00+00:00",
+    "maj": "2026-12-17T14:17+00:00",
     "type": "commercialisateur"
   },
   "vinci-immobilier-promotion": {
