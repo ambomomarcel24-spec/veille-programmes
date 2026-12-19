@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19T13:56+00:00",
+  "date": "2026-12-19T18:13+00:00",
   "premier_passage": false,
   "sources": [
     {
@@ -144,15 +144,18 @@
     {
       "source": "Sogeprom",
       "page": "https://www.sogeprom.com/",
-      "blocs": 52,
-      "avec_declencheur": 7,
-      "avec_mot_programme": 7,
+      "blocs": 0,
+      "avec_declencheur": 0,
+      "avec_mot_programme": 0,
       "avec_localisation": 0
     },
     {
       "source": "Sogeprom",
       "page": "https://www.sogeprom.com/programmes",
-      "non_lue": true
+      "blocs": 0,
+      "avec_declencheur": 0,
+      "avec_mot_programme": 0,
+      "avec_localisation": 0
     },
     {
       "source": "Cogedim",
@@ -247,7 +250,7 @@
     "vendus_detectes": 0,
     "declares_a_la_main": 0
   },
-  "nouvelles_fiches": 1,
+  "nouvelles_fiches": 0,
   "alertes_en_attente": 228,
   "echec_mail": true
 }
