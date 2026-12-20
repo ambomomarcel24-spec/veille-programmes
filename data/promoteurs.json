@@ -152,7 +152,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-20T00:43+00:00",
+    "maj": "2026-12-20T05:58+00:00",
     "type": "promoteur"
   },
   "cogedim": {
@@ -447,7 +447,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-20T00:43+00:00",
+    "maj": "2026-12-20T05:58+00:00",
     "type": "promoteur"
   },
   "eiffage-immobilier": {
@@ -670,7 +670,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-20T00:43+00:00",
+    "maj": "2026-12-20T05:58+00:00",
     "type": "promoteur"
   },
   "emerige": {
@@ -809,7 +809,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-20T00:43+00:00",
+    "maj": "2026-12-20T05:58+00:00",
     "type": "promoteur"
   },
   "fair-promotion": {
@@ -845,7 +845,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-20T00:43+00:00",
+    "maj": "2026-12-20T05:58+00:00",
     "type": "promoteur"
   },
   "groupe-edouard-denis": {
@@ -863,7 +863,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-20T00:43+00:00",
+    "maj": "2026-12-20T05:58+00:00",
     "type": "promoteur"
   },
   "kaufman-broad": {
@@ -900,7 +900,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-20T00:43+00:00",
+    "maj": "2026-12-20T05:58+00:00",
     "type": "promoteur"
   },
   "legendre-immobilier": {
@@ -918,7 +918,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-20T00:43+00:00",
+    "maj": "2026-12-20T05:58+00:00",
     "type": "promoteur"
   },
   "lutetia-promotion": {
@@ -942,7 +942,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-20T00:43+00:00",
+    "maj": "2026-12-20T05:58+00:00",
     "type": "promoteur"
   },
   "les-nouveaux-constructeurs": {
@@ -1699,13 +1699,19 @@
         "lieu": "New Amsterdam Résidence - Puteaux (92)",
         "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/puteaux-programme-new-amsterdam-residence-213650-5891.html",
         "statut": "autre"
+      },
+      {
+        "nom": "Les Jardins Victor Hugo",
+        "lieu": "Les Jardins Victor Hugo - Aubervilliers (93)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/aubervilliers-programme-les-jardins-victor-hugo-219312-5891.html",
+        "statut": "autre"
       }
     ],
     "sources": [
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-20T00:43+00:00",
+    "maj": "2026-12-20T06:23+00:00",
     "type": "promoteur"
   },
   "marignan": {
@@ -2078,7 +2084,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-20T00:43+00:00",
+    "maj": "2026-12-20T05:58+00:00",
     "type": "promoteur"
   },
   "nexity": {
@@ -2607,7 +2613,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-20T00:43+00:00",
+    "maj": "2026-12-20T05:58+00:00",
     "type": "promoteur"
   },
   "sogeprom-realisations": {
@@ -2625,7 +2631,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-20T00:43+00:00",
+    "maj": "2026-12-20T05:58+00:00",
     "type": "promoteur"
   },
   "valloire-habitat": {
@@ -2643,7 +2649,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-20T00:43+00:00",
+    "maj": "2026-12-20T05:58+00:00",
     "type": "promoteur"
   },
   "vinci-immobilier": {
@@ -2704,7 +2710,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-20T00:43+00:00",
+    "maj": "2026-12-20T05:58+00:00",
     "type": "promoteur"
   },
   "simmeo": {
@@ -4889,12 +4895,18 @@
         "lieu": "Ellipsée - Clichy-sous-Bois (93)",
         "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/clichy-sous-bois-programme-ellipsee-219388-13179.html",
         "statut": "autre"
+      },
+      {
+        "nom": "Beloria",
+        "lieu": "re - Conflans-Sainte-Honorine / Andresy (78)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/andresy-programme-beloria-bail-reel-solidaire-219345-13179.html",
+        "statut": "autre"
       }
     ],
     "sources": [
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-12T23:58+00:00",
+    "maj": "2026-12-20T06:21+00:00",
     "type": "promoteur"
   },
   "interconstruction-amenagement": {
