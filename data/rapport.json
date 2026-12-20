@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20T17:10+00:00",
+  "date": "2026-12-20T21:19+00:00",
   "premier_passage": false,
   "sources": [
     {
@@ -33,30 +33,22 @@
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/92/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/93/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/94/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 20
+      "non_lue": true
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/95/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "Trouver un logement neuf",
