@@ -2375,7 +2375,7 @@
     "promoteur_cle": "sas-capi",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Paris C1 à Paris (75) : programme neuf T4, à partir de 1 399 900 €. Vendu par Sas Capi.",
-    "verifie_le": "2026-12-13T12:43+00:00"
+    "verifie_le": "2026-12-21T17:43+00:00"
   },
   {
     "id": "bfa105d8c42aa877",
@@ -5106,7 +5106,7 @@
     "promoteur_cle": "sas-capi",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Drancy C1 à Drancy (93) : programme neuf du T1 au T4, à partir de 192 227 €. Vendu par Sas Capi.",
-    "verifie_le": "2026-12-13T12:43+00:00"
+    "verifie_le": "2026-12-21T17:43+00:00"
   },
   {
     "id": "bc67752efd24ccac",
@@ -5130,7 +5130,7 @@
     "promoteur_cle": "nexity",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Green Melody 2 à Drancy (93) : programme neuf du T2 au T4, à partir de 222 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-12-13T12:43+00:00"
+    "verifie_le": "2026-12-21T17:43+00:00"
   },
   {
     "id": "34c3dd29ebea6d09",
@@ -5154,7 +5154,7 @@
     "promoteur_cle": "les-nouveaux-constructeurs",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Le 225 à Drancy (93) : programme neuf du T2 au T5, à partir de 209 200 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-13T12:43+00:00"
+    "verifie_le": "2026-12-21T17:43+00:00"
   },
   {
     "id": "4694af426d5eda97",
@@ -5178,7 +5178,7 @@
     "promoteur_cle": "vinci-immobilier-promotion",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Les Terrasses Marceau TR2 b à Drancy (93) : programme neuf T3, à partir de 264 000 €. Vendu par VINCI Immobilier Promotion.",
-    "verifie_le": "2026-12-13T12:43+00:00"
+    "verifie_le": "2026-12-21T17:43+00:00"
   },
   {
     "id": "1c9c04bb8ea4cf7e",
@@ -5202,7 +5202,7 @@
     "promoteur_cle": "marignan",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Le 58 Jaurès à Drancy (93) : programme neuf du T1 au T4, à partir de 172 000 €. Vendu par Marignan.",
-    "verifie_le": "2026-12-13T12:43+00:00"
+    "verifie_le": "2026-12-21T17:43+00:00"
   },
   {
     "id": "5ade9e7db55d845a",
@@ -5226,7 +5226,7 @@
     "promoteur_cle": "nexity",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Le 259 Jaurès à Drancy (93) : programme neuf du T2 au T5, à partir de 210 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-12-13T12:43+00:00"
+    "verifie_le": "2026-12-21T17:43+00:00"
   },
   {
     "id": "09c7828827103a3c",
@@ -5250,7 +5250,7 @@
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Esprit Marceau à Drancy (93) : programme neuf T3, à partir de 279 575 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-13T12:43+00:00"
+    "verifie_le": "2026-12-21T17:43+00:00"
   },
   {
     "id": "ba7bf0309e157222",
@@ -5274,7 +5274,7 @@
     "promoteur_cle": "interconstruction-amenagement",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Cadence à Drancy (93) : programme neuf du T3 au T4, à partir de 245 000 €. Vendu par Interconstruction Amenagement.",
-    "verifie_le": "2026-12-13T12:43+00:00"
+    "verifie_le": "2026-12-21T17:43+00:00"
   },
   {
     "id": "5fb192609187b202",
@@ -9811,7 +9811,7 @@
       "autre"
     ],
     "texte": "Découvrez Les Jardins d'Althéa à Le Plessis Robinson (92) : programme neuf du T1 au T5, à partir de 222 000 €. Vendu par Quartus.",
-    "verifie_le": "2026-12-13T12:43+00:00",
+    "verifie_le": "2026-12-21T17:43+00:00",
     "promoteur_site": null,
     "promoteur_cle": "quartus",
     "promoteur_type": "promoteur"
@@ -10692,7 +10692,7 @@
       "autre"
     ],
     "texte": "Découvrez Lieusaint - Place du Colombier à Lieusaint (77) : programme neuf. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-13T12:43+00:00",
+    "verifie_le": "2026-12-21T17:43+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur"
@@ -10717,7 +10717,7 @@
       "autre"
     ],
     "texte": "Découvrez 65 Coeuilly à Chennevières-sur-Marne (94) : programme neuf du T1 au T4, à partir de 233 000 €. Vendu par Emerige.",
-    "verifie_le": "2026-12-13T12:43+00:00",
+    "verifie_le": "2026-12-21T17:43+00:00",
     "promoteur_site": "https://www.emerige.com",
     "promoteur_cle": "emerige",
     "promoteur_type": "promoteur"
@@ -10742,7 +10742,7 @@
       "autre"
     ],
     "texte": "Découvrez Saint-Thibault-des-Vignes C1 à Saint-Thibault-des-Vignes (77) : programme neuf T3, à partir de 274 000 €. Vendu par Sas Capi.",
-    "verifie_le": "2026-12-13T12:43+00:00",
+    "verifie_le": "2026-12-21T17:43+00:00",
     "promoteur_site": null,
     "promoteur_cle": "sas-capi",
     "promoteur_type": "promoteur"
@@ -10767,7 +10767,7 @@
       "autre"
     ],
     "texte": "Découvrez Chevilly-Larue C1 à Chevilly-Larue (94) : programme neuf du T2 au T5, à partir de 286 000 €. Vendu par Sas Capi.",
-    "verifie_le": "2026-12-13T12:43+00:00",
+    "verifie_le": "2026-12-21T17:43+00:00",
     "promoteur_site": null,
     "promoteur_cle": "sas-capi",
     "promoteur_type": "promoteur"
@@ -10792,7 +10792,7 @@
       "autre"
     ],
     "texte": "Découvrez Ecrin du Chateau à Châtenay-Malabry (92) : programme neuf T5, à partir de 597 500 €. Vendu par Cogedim.",
-    "verifie_le": "2026-12-13T12:43+00:00",
+    "verifie_le": "2026-12-21T17:43+00:00",
     "promoteur_site": "https://cogedim.com",
     "promoteur_cle": "cogedim",
     "promoteur_type": "promoteur"
@@ -10817,7 +10817,7 @@
       "autre"
     ],
     "texte": "Découvrez Aurore LLI à Villemomble (93) : programme neuf du T1 au T3, à partir de 194 700 €. Vendu par Marignan.",
-    "verifie_le": "2026-12-13T12:43+00:00",
+    "verifie_le": "2026-12-21T17:43+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "promoteur_cle": "marignan",
     "promoteur_type": "promoteur"
@@ -19454,7 +19454,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Domaine des Lys à Carrières-sous-Poissy (78) : programme neuf du T2 au T3, à partir de 207 100 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-12T23:52+00:00",
+    "verifie_le": "2026-12-21T17:43+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -19479,7 +19479,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Villa Delacroix à Saint-Maurice (94) : programme neuf T4, à partir de 736 500 €. Vendu par Edifipierre.",
-    "verifie_le": "2026-12-12T23:52+00:00",
+    "verifie_le": "2026-12-21T17:43+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -19504,7 +19504,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Vertex Typ'O à Vaujours (93) : programme neuf, à partir de 377 000 €. Vendu par Edifipierre.",
-    "verifie_le": "2026-12-12T23:52+00:00",
+    "verifie_le": "2026-12-21T17:43+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -19529,7 +19529,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Patio des Artistes à Chatou (78) : programme neuf du T3 au T4, à partir de 448 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-12-12T23:52+00:00",
+    "verifie_le": "2026-12-21T17:43+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -19554,7 +19554,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Villa des Ormes à Le Perreux-sur-Marne (94) : programme neuf du T2 au T4, à partir de 284 900 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-12T23:52+00:00",
+    "verifie_le": "2026-12-21T17:43+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -31676,7 +31676,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Ellipsée à Clichy-sous-Bois (93) : programme neuf T1, à partir de 139 788 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-12T23:58+00:00",
+    "verifie_le": "2026-12-21T17:43+00:00",
     "promoteur_site": "https://bouygues-impulsion.hive-project.fr",
     "alerte_envoyee": false,
     "tags": [
@@ -31702,7 +31702,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Le Clos Saint-Martin à Moussy-le-Vieux (77) : programme neuf du T1 au T3, à partir de 149 000 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-12-12T23:59+00:00",
+    "verifie_le": "2026-12-21T17:43+00:00",
     "promoteur_site": null,
     "alerte_envoyee": false,
     "tags": [
@@ -31728,7 +31728,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez La Loire à Orly (94) : programme neuf. Vendu par VINCI Immobilier Promotion.",
-    "verifie_le": "2026-12-13T00:13+00:00",
+    "verifie_le": "2026-12-21T17:43+00:00",
     "promoteur_site": "https://vinci-drancy2.hive-maquette3d.fr",
     "tags": [
       "autre"
@@ -31753,7 +31753,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Terrasses sur Paris à Villiers-sur-Marne (94) : programme neuf du T1 au T5, à partir de 202 100 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-13T00:14+00:00",
+    "verifie_le": "2026-12-21T17:43+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -32484,5 +32484,25 @@
     ],
     "promoteur_cle": "vinci-immobilier-promotion",
     "promoteur_type": "promoteur"
+  },
+  {
+    "id": "7dae5bc6d5b557ea",
+    "nom": "ATRIA - MAISONS ALFORT",
+    "lieu": "Maisons Alfort (94)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/maisons-alfort-94/288612799/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "ATRIA - MAISONS ALFORT Maisons-Alfort Du 2 pièces au 4 pièces à partir de 259 100 € Terrasse Balcon Parking Climatisation Ascenseur Située aux portes de Paris, Maisons-Alfort séduit par son cadre de vie agréable, son environnement verdoyant et son excellente desserte en transports, notamment grâce a",
+    "numero": 288612799,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-12-21T17:43+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "autre"
+    ]
   }
 ]
