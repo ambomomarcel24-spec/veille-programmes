@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20T21:19+00:00",
+  "date": "2026-12-21T01:00+00:00",
   "premier_passage": false,
   "sources": [
     {
@@ -33,22 +33,30 @@
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/92/",
-      "non_lue": true
+      "liens_programme": 42,
+      "hors_idf": 0,
+      "idf": 21
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/93/",
-      "non_lue": true
+      "liens_programme": 42,
+      "hors_idf": 0,
+      "idf": 21
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/94/",
-      "non_lue": true
+      "liens_programme": 42,
+      "hors_idf": 0,
+      "idf": 21
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/95/",
-      "non_lue": true
+      "liens_programme": 42,
+      "hors_idf": 0,
+      "idf": 21
     },
     {
       "source": "Trouver un logement neuf",
@@ -123,7 +131,7 @@
     {
       "source": "Emerige",
       "page": "https://www.emerige.com/",
-      "blocs": 112,
+      "blocs": 104,
       "avec_declencheur": 0,
       "avec_mot_programme": 0,
       "avec_localisation": 0
@@ -207,7 +215,7 @@
   "fiches_relues": 0,
   "enrichissement": {
     "ok": 0,
-    "echec_telechargement": 598,
+    "echec_telechargement": 599,
     "sans_promoteur": 0,
     "exemples_sans_promoteur": [],
     "erreurs": [
@@ -233,13 +241,13 @@
       }
     ]
   },
-  "fiches_a_relire": 598,
+  "fiches_a_relire": 599,
   "ventes": {
     "verifiees": 25,
     "vendus_detectes": 0,
     "declares_a_la_main": 0
   },
-  "nouvelles_fiches": 0,
+  "nouvelles_fiches": 1,
   "alertes_en_attente": 228,
   "echec_mail": true
 }
