@@ -2876,7 +2876,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Saint Denis - les Venelles du Landy - BRS à Saint-Denis (93) : programme neuf du T2 au T5, à partir de 206 680 €. Vendu par Eiffage Immobilier.",
     "promoteur_site": "https://www.eiffage-immobilier.com",
-    "verifie_le": "2026-12-16T07:55+00:00"
+    "verifie_le": "2026-12-22T21:19+00:00"
   },
   {
     "id": "50f218cee07bd73f",
@@ -2900,7 +2900,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Le 5 à Argenteuil (95) : programme neuf du T2 au T4, à partir de 214 000 €. Vendu par Nexity.",
     "promoteur_site": "https://www.nexity.fr",
-    "verifie_le": "2026-12-16T07:55+00:00"
+    "verifie_le": "2026-12-22T21:19+00:00"
   },
   {
     "id": "ef7338f48711398e",
@@ -3139,7 +3139,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Passage de Lutece à Argenteuil (95) : programme neuf T1, à partir de 190 000 €. Vendu par Nexity.",
     "promoteur_site": "https://www.nexity.fr",
-    "verifie_le": "2026-12-16T07:55+00:00"
+    "verifie_le": "2026-12-22T21:19+00:00"
   },
   {
     "id": "ea92b5607f74f0fd",
@@ -3163,7 +3163,7 @@
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Villa Nymphea à Argenteuil (95) : programme neuf du T2 au T4, à partir de 249 000 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-12-16T07:55+00:00"
+    "verifie_le": "2026-12-22T21:19+00:00"
   },
   {
     "id": "3fb039e365fd4e4d",
@@ -3187,7 +3187,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez 15ème Merveille à Paris 15ème (75) : programme neuf du T3 au T5, à partir de 1 090 000 €. Vendu par Bouygues Immobilier National.",
     "promoteur_site": null,
-    "verifie_le": "2026-12-16T07:55+00:00"
+    "verifie_le": "2026-12-22T21:19+00:00"
   },
   {
     "id": "d3e14750e732084b",
@@ -5634,7 +5634,7 @@
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur",
     "texte": "Découvrez 29 Hoche à Issy-les-Moulineaux (92) : programme neuf T4, à partir de 798 000 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-12-16T07:55+00:00"
+    "verifie_le": "2026-12-22T21:19+00:00"
   },
   {
     "id": "794c63fbfb687fec",
@@ -5658,7 +5658,7 @@
     "promoteur_cle": "emerige",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Collection Pierret à Neuilly-sur-Seine (92) : programme neuf du T1 au T5, à partir de 495 000 €. Vendu par Emerige.",
-    "verifie_le": "2026-12-16T07:55+00:00"
+    "verifie_le": "2026-12-22T21:19+00:00"
   },
   {
     "id": "7ad404497b30fda6",
@@ -5682,7 +5682,7 @@
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur",
     "texte": "Découvrez 58 Victor Hugo à Neuilly-sur-Seine (92) : programme neuf du T1 au T5, à partir de 556 000 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-12-16T07:55+00:00"
+    "verifie_le": "2026-12-22T21:19+00:00"
   },
   {
     "id": "0d489a3fbb3b6887",
@@ -11988,7 +11988,7 @@
       "autre"
     ],
     "texte": "Découvrez Le Quatorze à Thiais (94) : programme neuf du T1 au T4, à partir de 182 000 €. Vendu par Marignan.",
-    "verifie_le": "2026-12-15T16:34+00:00",
+    "verifie_le": "2026-12-22T21:19+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "promoteur_cle": "marignan",
     "promoteur_type": "promoteur"
@@ -12013,7 +12013,7 @@
       "autre"
     ],
     "texte": "Découvrez L'Archipel à Cormeilles-en-Parisis (95) : programme neuf T5, à partir de 640 000 €. Vendu par Cogedim.",
-    "verifie_le": "2026-12-15T16:34+00:00",
+    "verifie_le": "2026-12-22T21:19+00:00",
     "promoteur_site": "https://cogedim.com",
     "promoteur_cle": "cogedim",
     "promoteur_type": "promoteur"
@@ -12038,7 +12038,7 @@
       "autre"
     ],
     "texte": "Découvrez Villa Henri à L'Hay-les-Roses (94) : programme neuf du T1 au T4, à partir de 209 000 €. Vendu par Marignan.",
-    "verifie_le": "2026-12-15T16:34+00:00",
+    "verifie_le": "2026-12-22T21:19+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "promoteur_cle": "marignan",
     "promoteur_type": "promoteur"
@@ -12063,7 +12063,7 @@
       "autre"
     ],
     "texte": "Découvrez Les Quarante Arpents à Alfortville (94) : programme neuf du T1 au T5, à partir de 229 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-12-15T16:34+00:00",
+    "verifie_le": "2026-12-22T21:19+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "promoteur_cle": "nexity",
     "promoteur_type": "promoteur"
@@ -12088,7 +12088,7 @@
       "autre"
     ],
     "texte": "Découvrez Domaine de la Chesnaie à Livry-sur-Seine (77) : programme neuf du T2 au T3, à partir de 159 000 €. Vendu par Stradim.",
-    "verifie_le": "2026-12-15T16:34+00:00",
+    "verifie_le": "2026-12-22T21:19+00:00",
     "promoteur_site": null,
     "promoteur_cle": "stradim",
     "promoteur_type": "promoteur"
@@ -12113,7 +12113,7 @@
       "autre"
     ],
     "texte": "Découvrez Edenia à Châtenay-Malabry (92) : programme neuf du T2 au T5, à partir de 311 000 €. Vendu par Eiffage Immobilier.",
-    "verifie_le": "2026-12-15T16:34+00:00",
+    "verifie_le": "2026-12-22T21:19+00:00",
     "promoteur_site": "https://www.eiffage-immobilier.com",
     "promoteur_cle": "eiffage-immobilier",
     "promoteur_type": "promoteur"
@@ -12138,7 +12138,7 @@
       "autre"
     ],
     "texte": "Découvrez Limeil-Brévannes C1 à Limeil-Brévannes (94) : programme neuf du T1 au T4, à partir de 169 000 €. Vendu par Sas Capi.",
-    "verifie_le": "2026-12-15T16:34+00:00",
+    "verifie_le": "2026-12-22T21:19+00:00",
     "promoteur_site": null,
     "promoteur_cle": "sas-capi",
     "promoteur_type": "promoteur"
@@ -12163,7 +12163,7 @@
       "autre"
     ],
     "texte": "Découvrez Le Clos de Maule à Bailly (78) : programme neuf du T1 au T4, à partir de 226 100 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-15T16:34+00:00",
+    "verifie_le": "2026-12-22T21:19+00:00",
     "promoteur_site": "https://lnc.fr",
     "promoteur_cle": "les-nouveaux-constructeurs",
     "promoteur_type": "promoteur"
@@ -12188,7 +12188,7 @@
       "autre"
     ],
     "texte": "Découvrez Le Clos des Roches à Boissise-le-Roi (77) : programme neuf, à partir de 316 000 €. Vendu par Cogedim.",
-    "verifie_le": "2026-12-15T16:34+00:00",
+    "verifie_le": "2026-12-22T21:19+00:00",
     "promoteur_site": "https://cogedim.com",
     "promoteur_cle": "cogedim",
     "promoteur_type": "promoteur"
@@ -12213,7 +12213,7 @@
       "autre"
     ],
     "texte": "Découvrez Les Terrasses de l'Hôtel de Ville à Conflans-Sainte-Honorine (78) : programme neuf du T1 au T5, à partir de 143 200 €. Vendu par Interconstruction...",
-    "verifie_le": "2026-12-15T16:34+00:00",
+    "verifie_le": "2026-12-22T21:19+00:00",
     "promoteur_site": null,
     "promoteur_cle": "interconstruction",
     "promoteur_type": "promoteur"
@@ -12238,7 +12238,7 @@
       "autre"
     ],
     "texte": "Découvrez Prochainement à Bezons (95) : programme neuf du T2 au T4, à partir de 245 900 €. Vendu par Marignan.",
-    "verifie_le": "2026-12-16T07:55+00:00",
+    "verifie_le": "2026-12-22T21:19+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "promoteur_cle": "marignan",
     "promoteur_type": "promoteur"
@@ -12263,7 +12263,7 @@
       "autre"
     ],
     "texte": "Découvrez Villa Louis-Alexandre - Maisons à Neauphle-le-Château (78) : programme neuf du T4 au T5, à partir de 403 800 €. Vendu par Marignan.",
-    "verifie_le": "2026-12-16T07:55+00:00",
+    "verifie_le": "2026-12-22T21:19+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "promoteur_cle": "marignan",
     "promoteur_type": "promoteur"
@@ -12288,7 +12288,7 @@
       "autre"
     ],
     "texte": "Découvrez 30 Mozart à Clichy-la-Garenne (92) : programme neuf du T1 au T5, à partir de 347 700 €. Vendu par Interconstruction Amenagement.",
-    "verifie_le": "2026-12-16T07:55+00:00",
+    "verifie_le": "2026-12-22T21:19+00:00",
     "promoteur_site": null,
     "promoteur_cle": "interconstruction-amenagement",
     "promoteur_type": "promoteur"
@@ -12313,7 +12313,7 @@
       "autre"
     ],
     "texte": "Découvrez 90 République à Saint-Cloud (92) : programme neuf du T2 au T4, à partir de 355 000 €. Vendu par Emerige.",
-    "verifie_le": "2026-12-16T07:55+00:00",
+    "verifie_le": "2026-12-22T21:19+00:00",
     "promoteur_site": "https://www.emerige.com",
     "promoteur_cle": "emerige",
     "promoteur_type": "promoteur"
@@ -12338,7 +12338,7 @@
       "autre"
     ],
     "texte": "Découvrez Villa Antoinette à Poissy (78) : programme neuf du T1 au T5, à partir de 158 300 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-12-16T07:55+00:00",
+    "verifie_le": "2026-12-22T21:19+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur"
@@ -12363,7 +12363,7 @@
       "autre"
     ],
     "texte": "Découvrez Les Terrasses d'Adria II à Ermont (95) : programme neuf du T1 au T5, à partir de 191 658 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-12-16T07:55+00:00",
+    "verifie_le": "2026-12-22T21:19+00:00",
     "promoteur_site": null,
     "promoteur_cle": "kaufman-et-broad",
     "promoteur_type": "promoteur"
@@ -12388,7 +12388,7 @@
       "autre"
     ],
     "texte": "Découvrez Les Jardins Gabriel à Arcueil (94) : programme neuf du T1 au T4, à partir de 195 700 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-12-16T07:55+00:00",
+    "verifie_le": "2026-12-22T21:19+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur"
@@ -32625,6 +32625,26 @@
     "numero": 270722311,
     "source": "SeLoger Neuf (Île-de-France)",
     "detecte_le": "2026-12-22T15:41+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "autre"
+    ]
+  },
+  {
+    "id": "6845536be72de8db",
+    "nom": "LE DOMAINE",
+    "lieu": "La Celle Saint Cloud (78)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/la-celle-saint-cloud-78/291480541/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "LE DOMAINE La Celle-Saint-Cloud Du studio au 5 pièces à partir de 190 000 € Jardin Terrasse Balcon Ascenseur Adapté PMR À La Celle-Saint-Cloud, dans le secteur de l’avenue du Chesnay, à proximité de deux gares : La Celle-Saint-Cloud et Vaucresson. Toutes deux sont desservies par le Transilien L, qui",
+    "numero": 291480541,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2026-12-22T21:19+00:00",
     "contacts": [],
     "enrichi": false,
     "promoteur": "à identifier",
