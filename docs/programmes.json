@@ -3523,7 +3523,7 @@
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Beau Chemin à Nanterre (92) : programme neuf du T1 au T5, à partir de 284 400 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-12-19T01:05+00:00"
+    "verifie_le": "2026-12-25T19:39+00:00"
   },
   {
     "id": "2d3044ffe29ad9e0",
@@ -3547,7 +3547,7 @@
     "promoteur_cle": "bnp-paribas-real-estate",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Central View - West Village à Nanterre (92) : programme neuf du T1 au T5, à partir de 196 000 €. Vendu par Bnp Paribas Real Estate.",
-    "verifie_le": "2026-12-19T01:05+00:00"
+    "verifie_le": "2026-12-25T19:39+00:00"
   },
   {
     "id": "0f32cbcbcaba49b7",
@@ -3571,7 +3571,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Lexington à Nanterre (92) : programme neuf du T2 au T4, à partir de 280 000 €. Vendu par Marignan.",
     "promoteur_site": "https://marignan-immobilier.com",
-    "verifie_le": "2026-12-19T01:05+00:00"
+    "verifie_le": "2026-12-25T19:39+00:00"
   },
   {
     "id": "855b948e4153566d",
@@ -3595,7 +3595,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Résidence Eklo à Nanterre (92) : programme neuf du T2 au T4, à partir de 215 000 €. Vendu par Cogedim.",
     "promoteur_site": "https://cogedim.com",
-    "verifie_le": "2026-12-19T01:05+00:00"
+    "verifie_le": "2026-12-25T19:39+00:00"
   },
   {
     "id": "e7da0ff093a8bf55",
@@ -3619,7 +3619,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez West Village - Tribeca à Nanterre (92) : programme neuf du T2 au T4, à partir de 294 000 €. Vendu par Marignan.",
     "promoteur_site": "https://marignan-immobilier.com",
-    "verifie_le": "2026-12-19T01:05+00:00"
+    "verifie_le": "2026-12-25T19:39+00:00"
   },
   {
     "id": "ff765f6ae07bbde4",
@@ -3643,7 +3643,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Station Eiffel à Créteil (94) : programme neuf du T1 au T4, à partir de 236 000 €. Vendu par Nexity.",
     "promoteur_site": "https://www.nexity.fr",
-    "verifie_le": "2026-12-19T01:05+00:00"
+    "verifie_le": "2026-12-25T19:39+00:00"
   },
   {
     "id": "d9533094f0100a92",
@@ -3667,7 +3667,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Fontaine du Mesly à Créteil (94) : programme neuf du T1 au T2, à partir de 185 000 €. Vendu par Nexity.",
     "promoteur_site": "https://www.nexity.fr",
-    "verifie_le": "2026-12-19T01:05+00:00"
+    "verifie_le": "2026-12-25T19:39+00:00"
   },
   {
     "id": "0a8fc1986e91fc6c",
@@ -3691,7 +3691,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Les Bosquets du Roi - Maisons 2 à Versailles (78) : programme neuf, à partir de 665 000 €. Vendu par Icade Promotion.",
     "promoteur_site": "http://www.icade-immobilier.com",
-    "verifie_le": "2026-12-19T01:05+00:00"
+    "verifie_le": "2026-12-25T19:39+00:00"
   },
   {
     "id": "deb0d369beff7907",
@@ -15962,7 +15962,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Carré Noyer - Appartements à Bondoufle (91) : programme neuf du T2 au T3, à partir de 180 500 €. Vendu par Nexity.",
-    "verifie_le": "2026-12-18T21:45+00:00",
+    "verifie_le": "2026-12-25T19:39+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -15987,7 +15987,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Pavillon Lakanal à Sceaux (92) : programme neuf du T1 au T5, à partir de 315 000 €. Vendu par Quartus.",
-    "verifie_le": "2026-12-18T21:45+00:00",
+    "verifie_le": "2026-12-25T19:39+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -16012,7 +16012,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Villa Mansart à Beauchamp (95) : programme neuf du T2 au T3, à partir de 261 000 €. Vendu par VINCI Immobilier Promotion.",
-    "verifie_le": "2026-12-18T21:45+00:00",
+    "verifie_le": "2026-12-25T19:39+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -16037,7 +16037,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Jardin d'Amsterdam à Montévrain (77) : programme neuf du T2 au T5, à partir de 262 700 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-18T21:45+00:00",
+    "verifie_le": "2026-12-25T19:39+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -16062,7 +16062,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Jardins Fajon à Villetaneuse (93) : programme neuf du T2 au T4, à partir de 219 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-12-18T21:45+00:00",
+    "verifie_le": "2026-12-25T19:39+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -16087,7 +16087,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Promenade Campus à Cachan (94) : programme neuf du T2 au T4, à partir de 244 000 €. Vendu par Cogedim.",
-    "verifie_le": "2026-12-18T21:45+00:00",
+    "verifie_le": "2026-12-25T19:39+00:00",
     "promoteur_site": "https://cogedim.com",
     "tags": [
       "autre"
@@ -16112,7 +16112,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Domaine du Cèdre à Saint-Martin-du-Tertre (95) : programme neuf du T1 au T4, à partir de 176 100 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-18T21:45+00:00",
+    "verifie_le": "2026-12-25T19:39+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -16137,7 +16137,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Clos de Lisle - BRS à Poissy (78) : programme neuf du T3 au T5, à partir de 214 000 €. Vendu par Emerige.",
-    "verifie_le": "2026-12-18T21:45+00:00",
+    "verifie_le": "2026-12-25T19:39+00:00",
     "promoteur_site": "https://www.emerige.com",
     "tags": [
       "autre"
@@ -16162,7 +16162,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Rue de Sercq à Le Plessis Robinson (92) : programme neuf du T1 au T5, à partir de 225 000 €. Vendu par Emerige.",
-    "verifie_le": "2026-12-18T21:45+00:00",
+    "verifie_le": "2026-12-25T19:39+00:00",
     "promoteur_site": "https://www.emerige.com",
     "tags": [
       "autre"
@@ -16187,7 +16187,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Quartier de la Roseraie à L'Hay-les-Roses (94) : programme neuf du T1 au T5, à partir de 222 000 €. Vendu par Emerige.",
-    "verifie_le": "2026-12-18T21:45+00:00",
+    "verifie_le": "2026-12-25T19:39+00:00",
     "promoteur_site": "https://www.emerige.com",
     "tags": [
       "autre"
@@ -16212,7 +16212,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Salomé à Le Plessis Robinson (92) : programme neuf du T2 au T5, à partir de 293 000 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-12-18T21:45+00:00",
+    "verifie_le": "2026-12-25T19:39+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "tags": [
       "autre"
@@ -16237,7 +16237,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Chrysalis à Cachan (94) : programme neuf du T2 au T5, à partir de 297 000 €. Vendu par Demathieu Bard Immobilier.",
-    "verifie_le": "2026-12-18T21:45+00:00",
+    "verifie_le": "2026-12-25T19:39+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -16262,7 +16262,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Domaine des Longs Champs à Houdan (78) : programme neuf T3, à partir de 233 000 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-12-18T21:45+00:00",
+    "verifie_le": "2026-12-25T19:39+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -20840,7 +20840,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Résidence La Passerelle à Melun (77) : programme neuf du T1 au T3, à partir de 145 000 €. Vendu par Stradim.",
-    "verifie_le": "2026-12-18T21:45+00:00",
+    "verifie_le": "2026-12-25T19:39+00:00",
     "promoteur_site": null,
     "alerte_envoyee": false,
     "tags": [
@@ -20866,7 +20866,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Rue Pierre Chapitre 5 à Saint-Ouen-sur-Seine (93) : programme neuf du T2 au T4, à partir de 384 754 €. Vendu par Emerige.",
-    "verifie_le": "2026-12-18T21:45+00:00",
+    "verifie_le": "2026-12-25T19:39+00:00",
     "promoteur_site": "https://www.emerige.com",
     "alerte_envoyee": false,
     "tags": [
@@ -20892,7 +20892,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Par Nature ... à Nanterre (92) : programme neuf. Vendu par Demathieu Bard Immobilier.",
-    "verifie_le": "2026-12-18T21:45+00:00",
+    "verifie_le": "2026-12-25T19:39+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -30465,7 +30465,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Lexington à Nanterre (92) : programme neuf du T2 au T4, à partir de 280 000 €. Vendu par Marignan.",
-    "verifie_le": "2026-12-18T21:45+00:00",
+    "verifie_le": "2026-12-25T19:39+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "alerte_envoyee": false,
     "tags": [

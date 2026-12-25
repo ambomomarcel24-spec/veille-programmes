@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25T13:24+00:00",
+  "date": "2026-12-25T19:39+00:00",
   "premier_passage": false,
   "sources": [
     {
@@ -33,22 +33,30 @@
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/92/",
-      "non_lue": true
+      "liens_programme": 42,
+      "hors_idf": 0,
+      "idf": 21
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/93/",
-      "non_lue": true
+      "liens_programme": 42,
+      "hors_idf": 0,
+      "idf": 21
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/94/",
-      "non_lue": true
+      "liens_programme": 42,
+      "hors_idf": 0,
+      "idf": 21
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/95/",
-      "non_lue": true
+      "liens_programme": 42,
+      "hors_idf": 0,
+      "idf": 21
     },
     {
       "source": "Trouver un logement neuf",
@@ -74,10 +82,7 @@
     {
       "source": "Bouygues Immobilier",
       "page": "https://www.bouygues-immobilier.com/",
-      "blocs": 111,
-      "avec_declencheur": 2,
-      "avec_mot_programme": 2,
-      "avec_localisation": 0
+      "non_lue": true
     },
     {
       "source": "Bouygues Immobilier",
@@ -136,15 +141,18 @@
     {
       "source": "Sogeprom",
       "page": "https://www.sogeprom.com/",
-      "blocs": 52,
-      "avec_declencheur": 7,
-      "avec_mot_programme": 7,
+      "blocs": 0,
+      "avec_declencheur": 0,
+      "avec_mot_programme": 0,
       "avec_localisation": 0
     },
     {
       "source": "Sogeprom",
       "page": "https://www.sogeprom.com/programmes",
-      "non_lue": true
+      "blocs": 0,
+      "avec_declencheur": 0,
+      "avec_mot_programme": 0,
+      "avec_localisation": 0
     },
     {
       "source": "Cogedim",
@@ -239,7 +247,7 @@
     "vendus_detectes": 0,
     "declares_a_la_main": 0
   },
-  "nouvelles_fiches": 5,
+  "nouvelles_fiches": 0,
   "alertes_en_attente": 233,
   "echec_mail": true
 }
