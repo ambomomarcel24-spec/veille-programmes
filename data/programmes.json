@@ -4075,7 +4075,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Arche Vive à Asnières-sur-Seine (92) : programme neuf du T1 au T5, à partir de 228 250 €. Vendu par Bouygues Immobilier National.",
     "promoteur_site": null,
-    "verifie_le": "2026-12-20T00:43+00:00"
+    "verifie_le": "2026-12-26T21:39+00:00"
   },
   {
     "id": "64c1b0e5c81e7edc",
@@ -8334,7 +8334,7 @@
       "autre"
     ],
     "texte": "Découvrez Wallace à Puteaux (92) : programme neuf du T1 au T5, à partir de 280 000 €. Vendu par Interconstruction Amenagement.",
-    "verifie_le": "2026-12-19T21:57+00:00",
+    "verifie_le": "2026-12-26T21:39+00:00",
     "promoteur_site": null,
     "promoteur_cle": "interconstruction-amenagement",
     "promoteur_type": "promoteur"
@@ -8358,7 +8358,7 @@
       "autre"
     ],
     "texte": "Découvrez Villa Collin à Puteaux (92) : programme neuf du T1 au T5, à partir de 311 700 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-20T00:43+00:00",
+    "verifie_le": "2026-12-26T21:39+00:00",
     "promoteur_site": "https://lnc.fr",
     "promoteur_cle": "les-nouveaux-constructeurs",
     "promoteur_type": "promoteur"
@@ -8382,7 +8382,7 @@
       "autre"
     ],
     "texte": "Découvrez Villa Marius à Puteaux (92) : programme neuf du T2 au T6, à partir de 489 000 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-20T00:43+00:00",
+    "verifie_le": "2026-12-26T21:39+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur"
@@ -8406,7 +8406,7 @@
       "autre"
     ],
     "texte": "Découvrez Villa Majesty à Puteaux (92) : programme neuf du T1 au T5, à partir de 231 000 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-20T00:43+00:00",
+    "verifie_le": "2026-12-26T21:39+00:00",
     "promoteur_site": "https://lnc.fr",
     "promoteur_cle": "les-nouveaux-constructeurs",
     "promoteur_type": "promoteur"
@@ -8430,7 +8430,7 @@
       "autre"
     ],
     "texte": "Découvrez Prochainement à Puteaux à Puteaux (92) : programme neuf. Vendu par Emerige.",
-    "verifie_le": "2026-12-20T00:43+00:00",
+    "verifie_le": "2026-12-26T21:39+00:00",
     "promoteur_site": "https://www.emerige.com",
     "promoteur_cle": "emerige",
     "promoteur_type": "promoteur"
@@ -8454,7 +8454,7 @@
       "autre"
     ],
     "texte": "Découvrez Jardin Cézanne à Corbeil-Essonnes (91) : programme neuf du T1 au T5, à partir de 139 788 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-20T00:43+00:00",
+    "verifie_le": "2026-12-26T21:39+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur"
@@ -8478,7 +8478,7 @@
       "autre"
     ],
     "texte": "Découvrez Atelier Gauguin à Corbeil-Essonnes (91) : programme neuf du T1 au T5, à partir de 99 346 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-20T00:43+00:00",
+    "verifie_le": "2026-12-26T21:39+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur"
@@ -17540,7 +17540,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Clos de la Chênaie à Le Chesnay (78) : programme neuf du T2 au T4, à partir de 275 700 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-19T21:57+00:00",
+    "verifie_le": "2026-12-26T21:39+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -17565,7 +17565,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez L'OREE DES AULNES à Vernouillet (78) : programme neuf du T2 au T4, à partir de 209 000 €. Vendu par Smci.",
-    "verifie_le": "2026-12-19T21:57+00:00",
+    "verifie_le": "2026-12-26T21:39+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -17590,7 +17590,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Terrasses d'Héloise à Saint-Cyr-l'École (78) : programme neuf du T2 au T4, à partir de 244 200 €. Vendu par Marignan.",
-    "verifie_le": "2026-12-19T21:57+00:00",
+    "verifie_le": "2026-12-26T21:39+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "tags": [
       "autre"
@@ -17615,7 +17615,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Jardins Albert 1er à Bezons (95) : programme neuf T1, à partir de 226 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-12-19T21:57+00:00",
+    "verifie_le": "2026-12-26T21:39+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -17640,7 +17640,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Verger d'Effiat à Chilly-Mazarin (91) : programme neuf du T1 au T4, à partir de 192 000 €. Vendu par VINCI Immobilier Promotion.",
-    "verifie_le": "2026-12-19T21:57+00:00",
+    "verifie_le": "2026-12-26T21:39+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -17665,7 +17665,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Arborea à Champs-sur-Marne (77) : programme neuf du T3 au T5, à partir de 265 000 €. Vendu par VINCI Immobilier Promotion.",
-    "verifie_le": "2026-12-19T21:57+00:00",
+    "verifie_le": "2026-12-26T21:39+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -17690,7 +17690,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Eclor à Brétigny-sur-Orge (91) : programme neuf du T2 au T4, à partir de 216 000 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-12-19T21:57+00:00",
+    "verifie_le": "2026-12-26T21:39+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -17715,7 +17715,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Seinographic à Villeneuve-Saint-Georges (94) : programme neuf du T2 au T4, à partir de 204 845 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-12-19T21:57+00:00",
+    "verifie_le": "2026-12-26T21:39+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -17740,7 +17740,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Emblémati'k à Vélizy-Villacoublay (78) : programme neuf du T2 au T4, à partir de 336 000 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-12-19T21:57+00:00",
+    "verifie_le": "2026-12-26T21:39+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -17765,7 +17765,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Beauparc à Bezons (95) : programme neuf du T1 au T5, à partir de 224 400 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-19T21:57+00:00",
+    "verifie_le": "2026-12-26T21:39+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -17790,7 +17790,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Coeur Vallée à Châtenay-Malabry (92) : programme neuf du T1 au T5, à partir de 265 000 €. Vendu par Eiffage Immobilier.",
-    "verifie_le": "2026-12-19T21:57+00:00",
+    "verifie_le": "2026-12-26T21:39+00:00",
     "promoteur_site": "https://www.eiffage-immobilier.com",
     "tags": [
       "autre"
@@ -17815,7 +17815,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Focus 2 à Trappes (78) : programme neuf T3, à partir de 214 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-12-19T21:57+00:00",
+    "verifie_le": "2026-12-26T21:39+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -17840,7 +17840,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Green Central à Saint-Fargeau-Ponthierry (77) : programme neuf du T2 au T3, à partir de 193 000 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-12-19T21:57+00:00",
+    "verifie_le": "2026-12-26T21:39+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -17865,7 +17865,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Terrasses du Parc à Thiais (94) : programme neuf du T3 au T5, à partir de 375 000 €. Vendu par Eiffage Immobilier.",
-    "verifie_le": "2026-12-19T21:57+00:00",
+    "verifie_le": "2026-12-26T21:39+00:00",
     "promoteur_site": "https://www.eiffage-immobilier.com",
     "tags": [
       "autre"
@@ -23009,7 +23009,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Crescendô à Noisy-le-Sec (93) : programme neuf du T1 au T4, à partir de 139 787 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-12-19T21:57+00:00",
+    "verifie_le": "2026-12-26T21:39+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -23034,7 +23034,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez En Vue à Puteaux (92) : programme neuf du T1 au T5, à partir de 218 000 €. Vendu par Emerige.",
-    "verifie_le": "2026-12-19T21:57+00:00",
+    "verifie_le": "2026-12-26T21:39+00:00",
     "promoteur_site": "https://www.emerige.com",
     "tags": [
       "autre"
@@ -29051,7 +29051,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Le Hameau des Impressionnistes à Bougival (78) : programme neuf. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-12-19T21:57+00:00",
+    "verifie_le": "2026-12-26T21:39+00:00",
     "promoteur_site": null,
     "alerte_envoyee": false,
     "tags": [
