@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25T19:39+00:00",
+  "date": "2026-12-25T23:48+00:00",
   "premier_passage": false,
   "sources": [
     {
@@ -12,51 +12,37 @@
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/77/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/78/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/91/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/92/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/93/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/94/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/95/",
-      "liens_programme": 42,
-      "hors_idf": 0,
-      "idf": 21
+      "non_lue": true
     },
     {
       "source": "Trouver un logement neuf",
@@ -82,7 +68,10 @@
     {
       "source": "Bouygues Immobilier",
       "page": "https://www.bouygues-immobilier.com/",
-      "non_lue": true
+      "blocs": 111,
+      "avec_declencheur": 2,
+      "avec_mot_programme": 2,
+      "avec_localisation": 0
     },
     {
       "source": "Bouygues Immobilier",
@@ -141,18 +130,15 @@
     {
       "source": "Sogeprom",
       "page": "https://www.sogeprom.com/",
-      "blocs": 0,
-      "avec_declencheur": 0,
-      "avec_mot_programme": 0,
+      "blocs": 52,
+      "avec_declencheur": 7,
+      "avec_mot_programme": 7,
       "avec_localisation": 0
     },
     {
       "source": "Sogeprom",
       "page": "https://www.sogeprom.com/programmes",
-      "blocs": 0,
-      "avec_declencheur": 0,
-      "avec_mot_programme": 0,
-      "avec_localisation": 0
+      "non_lue": true
     },
     {
       "source": "Cogedim",
