@@ -152,7 +152,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-25T23:48+00:00",
+    "maj": "2026-12-26T05:18+00:00",
     "type": "promoteur"
   },
   "cogedim": {
@@ -447,7 +447,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-25T23:48+00:00",
+    "maj": "2026-12-26T05:18+00:00",
     "type": "promoteur"
   },
   "eiffage-immobilier": {
@@ -670,7 +670,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-25T23:48+00:00",
+    "maj": "2026-12-26T05:18+00:00",
     "type": "promoteur"
   },
   "emerige": {
@@ -809,7 +809,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-25T23:48+00:00",
+    "maj": "2026-12-26T05:18+00:00",
     "type": "promoteur"
   },
   "fair-promotion": {
@@ -845,7 +845,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-25T23:48+00:00",
+    "maj": "2026-12-26T05:18+00:00",
     "type": "promoteur"
   },
   "groupe-edouard-denis": {
@@ -863,7 +863,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-25T23:48+00:00",
+    "maj": "2026-12-26T05:18+00:00",
     "type": "promoteur"
   },
   "kaufman-broad": {
@@ -900,7 +900,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-25T23:48+00:00",
+    "maj": "2026-12-26T05:18+00:00",
     "type": "promoteur"
   },
   "legendre-immobilier": {
@@ -918,7 +918,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-25T23:48+00:00",
+    "maj": "2026-12-26T05:18+00:00",
     "type": "promoteur"
   },
   "lutetia-promotion": {
@@ -942,7 +942,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-25T23:48+00:00",
+    "maj": "2026-12-26T05:18+00:00",
     "type": "promoteur"
   },
   "les-nouveaux-constructeurs": {
@@ -1711,7 +1711,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-25T23:48+00:00",
+    "maj": "2026-12-26T05:18+00:00",
     "type": "promoteur"
   },
   "marignan": {
@@ -2096,7 +2096,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-25T23:48+00:00",
+    "maj": "2026-12-26T05:18+00:00",
     "type": "promoteur"
   },
   "nexity": {
@@ -2619,13 +2619,19 @@
         "lieu": "Bezons Rouget de l'Isle - Bezons (95)",
         "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/bezons-programme-bezons-rouget-de-lisle-216805-10.html",
         "statut": "autre"
+      },
+      {
+        "nom": "Perspective 17",
+        "lieu": "Perspective 17 - Bagneux (92)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/bagneux-programme-perspective-17-219513-10.html",
+        "statut": "autre"
       }
     ],
     "sources": [
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-25T23:48+00:00",
+    "maj": "2026-12-26T05:25+00:00",
     "type": "promoteur"
   },
   "sogeprom-realisations": {
@@ -2643,7 +2649,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-25T23:48+00:00",
+    "maj": "2026-12-26T05:18+00:00",
     "type": "promoteur"
   },
   "valloire-habitat": {
@@ -2661,7 +2667,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-25T23:48+00:00",
+    "maj": "2026-12-26T05:18+00:00",
     "type": "promoteur"
   },
   "vinci-immobilier": {
@@ -2722,7 +2728,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2026-12-25T23:48+00:00",
+    "maj": "2026-12-26T05:18+00:00",
     "type": "promoteur"
   },
   "simmeo": {
@@ -3023,12 +3029,18 @@
         "lieu": "Rueil Malmaison (92)",
         "lien": "https://www.selogerneuf.com/annonces/neuf/programme/rueil-malmaison-92/280650113/#m=classified_search_results_classified_classified_detail_S",
         "statut": "autre"
+      },
+      {
+        "nom": "PROGRAMME NEUF CERGY",
+        "lieu": "Cergy (95)",
+        "lien": "https://www.selogerneuf.com/annonces/neuf/programme/cergy-95/251719637/#m=classified_search_results_classified_classified_detail_S",
+        "statut": "autre"
       }
     ],
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-10-13T11:42+00:00",
+    "maj": "2026-12-26T05:27+00:00",
     "type": "commercialisateur"
   },
   "nehams-consulting": {
@@ -5321,13 +5333,19 @@
         "lieu": "Villa Eleonora - Gagny (93)",
         "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/gagny-programme-villa-eleonora-219411-29.html",
         "statut": "autre"
+      },
+      {
+        "nom": "La Magny'Fiée",
+        "lieu": "La Magny'Fiée - Meaux / Magny-le-Hongre (77)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/magny-le-hongre-programme-la-magnyfiee-219496-29.html",
+        "statut": "autre"
       }
     ],
     "sources": [
       "Trouver un logement neuf",
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-17T14:17+00:00",
+    "maj": "2026-12-26T05:25+00:00",
     "type": "commercialisateur"
   },
   "vinci-immobilier-promotion": {

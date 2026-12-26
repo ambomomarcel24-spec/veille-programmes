@@ -3979,7 +3979,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Central C à Colombes (92) : programme neuf T2, à partir de 317 077 €. Vendu par Marignan.",
     "promoteur_site": "https://marignan-immobilier.com",
-    "verifie_le": "2026-12-19T13:56+00:00"
+    "verifie_le": "2026-12-26T05:18+00:00"
   },
   {
     "id": "68ec6dc6aef1460f",
@@ -4003,7 +4003,7 @@
     "promoteur_cle": "ogic",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Jardins en Seine à Vitry-sur-Seine (94) : programme neuf du T2 au T5, à partir de 233 500 €. Vendu par Ogic.",
-    "verifie_le": "2026-12-19T13:56+00:00"
+    "verifie_le": "2026-12-26T05:18+00:00"
   },
   {
     "id": "261cebe01a5822cb",
@@ -4027,7 +4027,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Koya à Courbevoie (92) : programme neuf du T1 au T4, à partir de 286 000 €. Vendu par Kaufman Et Broad.",
     "promoteur_site": null,
-    "verifie_le": "2026-12-19T13:56+00:00"
+    "verifie_le": "2026-12-26T05:18+00:00"
   },
   {
     "id": "4efeec2701db8b98",
@@ -4051,7 +4051,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez New Art à Asnières-sur-Seine (92) : programme neuf du T1 au T5, à partir de 245 000 €. Vendu par Les Nouveaux Constructeurs.",
     "promoteur_site": "https://lnc.fr",
-    "verifie_le": "2026-12-19T13:56+00:00"
+    "verifie_le": "2026-12-26T05:18+00:00"
   },
   {
     "id": "04bf9b1da7526053",
@@ -7208,7 +7208,7 @@
       "autre"
     ],
     "texte": "Découvrez Les App'Arts de l'Ourcq à Bobigny (93) : programme neuf du T1 au T5, à partir de 209 000 €. Vendu par Edouard Denis.",
-    "verifie_le": "2026-12-19T07:37+00:00",
+    "verifie_le": "2026-12-26T05:18+00:00",
     "promoteur_site": null,
     "promoteur_cle": "edouard-denis",
     "promoteur_type": "promoteur"
@@ -7232,7 +7232,7 @@
       "autre"
     ],
     "texte": "Découvrez Metamorphose à Suresnes (92) : programme neuf du T2 au T5, à partir de 398 000 €. Vendu par VINCI Immobilier Promotion.",
-    "verifie_le": "2026-12-19T07:37+00:00",
+    "verifie_le": "2026-12-26T05:18+00:00",
     "promoteur_site": null,
     "promoteur_cle": "vinci-immobilier-promotion",
     "promoteur_type": "promoteur"
@@ -7686,7 +7686,7 @@
       "autre"
     ],
     "texte": "Découvrez L'Orfèvre à Clamart (92) : programme neuf T6, à partir de 890 000 €. Vendu par Eiffage Immobilier.",
-    "verifie_le": "2026-12-19T07:37+00:00",
+    "verifie_le": "2026-12-26T05:18+00:00",
     "promoteur_site": "https://www.eiffage-immobilier.com",
     "promoteur_cle": "eiffage-immobilier",
     "promoteur_type": "promoteur"
@@ -7710,7 +7710,7 @@
       "autre"
     ],
     "texte": "Découvrez Aori à Meudon (92) : programme neuf du T4 au T5, à partir de 849 000 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-12-19T07:37+00:00",
+    "verifie_le": "2026-12-26T05:18+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur"
@@ -7734,7 +7734,7 @@
       "autre"
     ],
     "texte": "Découvrez Solen à Meudon (92) : programme neuf du T1 au T4, à partir de 280 000 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-12-19T13:56+00:00",
+    "verifie_le": "2026-12-26T05:18+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur"
@@ -7758,7 +7758,7 @@
       "autre"
     ],
     "texte": "Découvrez Vue en Scène à Meudon (92) : programme neuf du T1 au T4, à partir de 379 000 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-12-19T13:56+00:00",
+    "verifie_le": "2026-12-26T05:18+00:00",
     "promoteur_site": null,
     "promoteur_cle": "kaufman-et-broad",
     "promoteur_type": "promoteur"
@@ -7782,7 +7782,7 @@
       "autre"
     ],
     "texte": "Découvrez Vue en Scene à Meudon (92) : programme neuf du T1 au T4, à partir de 379 000 €. Vendu par VINCI Immobilier Promotion.",
-    "verifie_le": "2026-12-19T13:56+00:00",
+    "verifie_le": "2026-12-26T05:18+00:00",
     "promoteur_site": null,
     "promoteur_cle": "vinci-immobilier-promotion",
     "promoteur_type": "promoteur"
@@ -14070,12 +14070,17 @@
     "source": "SeLoger Neuf (Île-de-France)",
     "detecte_le": "2026-10-15T09:42+00:00",
     "contacts": [],
-    "enrichi": false,
-    "promoteur": "à identifier",
+    "enrichi": true,
+    "promoteur": "ELIXIUM",
     "origine": "catalogue",
     "tags": [
       "autre"
-    ]
+    ],
+    "texte": "Découvrez le programme immobilier neuf PROGRAMME NEUF CERGY - Programme à Cergy 95000 proposé par ELIXIUM. Prenez contact dès maintenant !",
+    "verifie_le": "2026-12-26T05:27+00:00",
+    "promoteur_site": null,
+    "promoteur_cle": "elixium",
+    "promoteur_type": "commercialisateur"
   },
   {
     "id": "760813dcb173ca2d",
@@ -16670,7 +16675,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez L'Amaryllis à Dammarie-les-Lys (77) : programme neuf T3, à partir de 218 913 €. Vendu par Stradim.",
-    "verifie_le": "2026-12-19T07:37+00:00",
+    "verifie_le": "2026-12-26T05:18+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -16695,7 +16700,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Althea à Montmagny (95) : programme neuf du T1 au T4, à partir de 194 000 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-12-19T07:37+00:00",
+    "verifie_le": "2026-12-26T05:18+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "tags": [
       "autre"
@@ -16720,7 +16725,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le 1930 à Neuilly-Plaisance (93) : programme neuf du T2 au T5, à partir de 296 000 €. Vendu par Bnp Paribas Real Estate.",
-    "verifie_le": "2026-12-19T07:37+00:00",
+    "verifie_le": "2026-12-26T05:18+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -16745,7 +16750,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Carré Coubertin à Goussainville (95) : programme neuf du T3 au T4, à partir de 247 925 €. Vendu par Cogedim.",
-    "verifie_le": "2026-12-19T07:37+00:00",
+    "verifie_le": "2026-12-26T05:18+00:00",
     "promoteur_site": "https://cogedim.com",
     "tags": [
       "autre"
@@ -16770,7 +16775,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Plein Sud à Pomponne (77) : programme neuf du T2 au T5, à partir de 223 000 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-19T07:37+00:00",
+    "verifie_le": "2026-12-26T05:18+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -16795,7 +16800,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez L'Orée du Parc à Choisy-le-Roi (94) : programme neuf du T1 au T4, à partir de 224 100 €. Vendu par Marignan.",
-    "verifie_le": "2026-12-19T07:37+00:00",
+    "verifie_le": "2026-12-26T05:18+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "tags": [
       "autre"
@@ -16820,7 +16825,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Clos du Centre à Gonesse (95) : programme neuf du T1 au T4, à partir de 158 000 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-19T07:37+00:00",
+    "verifie_le": "2026-12-26T05:18+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -16845,7 +16850,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Allure à Pontoise (95) : programme neuf du T1 au T4, à partir de 181 988 €. Vendu par Cogedim.",
-    "verifie_le": "2026-12-19T07:37+00:00",
+    "verifie_le": "2026-12-26T05:18+00:00",
     "promoteur_site": "https://cogedim.com",
     "tags": [
       "autre"
@@ -16870,7 +16875,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Central Quai à Villeneuve-la-Garenne (92) : programme neuf du T1 au T6, à partir de 196 845 €. Vendu par Eiffage Immobilier.",
-    "verifie_le": "2026-12-19T07:37+00:00",
+    "verifie_le": "2026-12-26T05:18+00:00",
     "promoteur_site": "https://www.eiffage-immobilier.com",
     "tags": [
       "autre"
@@ -22898,7 +22903,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Bellerose à L'Hay-les-Roses (94) : programme neuf. Vendu par Eiffage Immobilier.",
-    "verifie_le": "2026-12-19T07:37+00:00",
+    "verifie_le": "2026-12-26T05:18+00:00",
     "promoteur_site": "https://www.eiffage-immobilier.com",
     "alerte_envoyee": false,
     "tags": [
@@ -24621,7 +24626,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Résidence Sisley à Pontoise (95) : programme neuf T3, à partir de 259 000 €. Vendu par Interconstruction Amenagement.",
-    "verifie_le": "2026-12-19T07:37+00:00",
+    "verifie_le": "2026-12-26T05:18+00:00",
     "promoteur_site": null,
     "alerte_envoyee": false,
     "tags": [
@@ -24647,7 +24652,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Unisson à Wissous (91) : programme neuf T4, à partir de 428 000 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-12-19T07:37+00:00",
+    "verifie_le": "2026-12-26T05:18+00:00",
     "promoteur_site": null,
     "alerte_envoyee": false,
     "tags": [
@@ -24673,7 +24678,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Balcons de l'Echat à Créteil (94) : programme neuf. Vendu par Nexity.",
-    "verifie_le": "2026-12-19T07:37+00:00",
+    "verifie_le": "2026-12-26T05:18+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -32341,7 +32346,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez New Amsterdam Résidence à Puteaux (92) : programme neuf du T1 au T5, à partir de 279 000 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-19T07:59+00:00",
+    "verifie_le": "2026-12-26T05:18+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -32845,5 +32850,57 @@
     "tags": [
       "autre"
     ]
+  },
+  {
+    "id": "898194ea253ac5e5",
+    "nom": "Perspective 17",
+    "lieu": "Perspective 17 - Bagneux (92)",
+    "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/bagneux-programme-perspective-17-219513-10.html",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "Perspective 17 - Bagneux (92)",
+    "numero": 219513,
+    "source": "Trouver un logement neuf",
+    "promoteur": "Nexity",
+    "contacts": [],
+    "detecte_le": "2026-12-26T05:18+00:00",
+    "enrichi": true,
+    "origine": "alerte",
+    "texte": "Découvrez Perspective 17 à Bagneux (92) : programme neuf. Vendu par Nexity.",
+    "verifie_le": "2026-12-26T05:25+00:00",
+    "promoteur_site": "https://www.nexity.fr",
+    "alerte_envoyee": false,
+    "tags": [
+      "autre"
+    ],
+    "promoteur_cle": "nexity",
+    "promoteur_type": "promoteur"
+  },
+  {
+    "id": "d7957ce06f4dcb79",
+    "nom": "La Magny'Fiée",
+    "lieu": "La Magny'Fiée - Meaux / Magny-le-Hongre (77)",
+    "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/magny-le-hongre-programme-la-magnyfiee-219496-29.html",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "La Magny'Fiée - Meaux / Magny-le-Hongre (77)",
+    "numero": 219496,
+    "source": "Trouver un logement neuf",
+    "promoteur": "Medicis Immobilier Neuf",
+    "contacts": [],
+    "detecte_le": "2026-12-26T05:18+00:00",
+    "enrichi": true,
+    "origine": "alerte",
+    "texte": "Découvrez La Magny'Fiée à Magny-le-Hongre (77) : programme neuf du T2 au T4, à partir de 241 000 €. Vendu par Medicis Immobilier Neuf.",
+    "verifie_le": "2026-12-26T05:25+00:00",
+    "promoteur_site": null,
+    "alerte_envoyee": false,
+    "tags": [
+      "autre"
+    ],
+    "promoteur_cle": "medicis-immobilier-neuf",
+    "promoteur_type": "commercialisateur"
   }
 ]
