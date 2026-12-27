@@ -4267,7 +4267,7 @@
     "promoteur_cle": "bnp-paribas-real-estate",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Origami à Rueil-Malmaison (92) : programme neuf du T2 au T5, à partir de 349 000 €. Vendu par Bnp Paribas Real Estate.",
-    "verifie_le": "2026-12-20T05:58+00:00"
+    "verifie_le": "2026-12-27T08:30+00:00"
   },
   {
     "id": "18e5830a3f1d5627",
@@ -4386,7 +4386,7 @@
     "promoteur_cle": "sas-capi",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Saint-Maur-des-Fossés C1 à Saint-Maur-des-Fossés (94) : programme neuf du T1 au T4, à partir de 260 000 €. Vendu par Sas Capi.",
-    "verifie_le": "2026-12-20T05:58+00:00"
+    "verifie_le": "2026-12-27T08:30+00:00"
   },
   {
     "id": "72fba8a89e21d0ac",
@@ -4410,7 +4410,7 @@
     "promoteur_cle": "emerige",
     "promoteur_type": "promoteur",
     "texte": "Découvrez 87 Bellechasse à Saint-Maur-des-Fossés (94) : programme neuf du T2 au T5, à partir de 296 000 €. Vendu par Emerige.",
-    "verifie_le": "2026-12-20T11:57+00:00"
+    "verifie_le": "2026-12-27T08:30+00:00"
   },
   {
     "id": "e49f081be2dc5659",
@@ -4434,7 +4434,7 @@
     "promoteur_cle": "marignan",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Prochainement à Saint-Maur-des-Fossés (94) : programme neuf du T1 au T4, à partir de 240 000 €. Vendu par Marignan.",
-    "verifie_le": "2026-12-20T11:57+00:00"
+    "verifie_le": "2026-12-27T08:30+00:00"
   },
   {
     "id": "8e3ca67e6e08a358",
@@ -4458,7 +4458,7 @@
     "promoteur_cle": "marignan",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Duo Verde à Champigny-sur-Marne (94) : programme neuf du T2 au T4, à partir de 263 100 €. Vendu par Marignan.",
-    "verifie_le": "2026-12-20T11:57+00:00"
+    "verifie_le": "2026-12-27T08:30+00:00"
   },
   {
     "id": "f702921b40fb5048",
@@ -4482,7 +4482,7 @@
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Pietrasanta à Champigny-sur-Marne (94) : programme neuf du T2 au T5, à partir de 240 892 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-20T11:57+00:00"
+    "verifie_le": "2026-12-27T08:30+00:00"
   },
   {
     "id": "077dbb9ef424c2f9",
@@ -4506,7 +4506,7 @@
     "promoteur_cle": "les-nouveaux-constructeurs",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Le Dôme de Verdun à Champigny-sur-Marne (94) : programme neuf du T2 au T5, à partir de 261 800 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-20T11:57+00:00"
+    "verifie_le": "2026-12-27T08:30+00:00"
   },
   {
     "id": "f17a32d65886d4f4",
@@ -18271,7 +18271,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Villa Condorcet à Bourg-la-Reine (92) : programme neuf T3, à partir de 440 100 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-20T05:58+00:00",
+    "verifie_le": "2026-12-27T08:30+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -18296,7 +18296,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Allées de la Chesnaie à Achères (78) : programme neuf T2, à partir de 253 600 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-20T05:58+00:00",
+    "verifie_le": "2026-12-27T08:30+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -18321,7 +18321,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez L'Effigie à Draveil (91) : programme neuf du T1 au T4, à partir de 205 000 €. Vendu par Eiffage Immobilier.",
-    "verifie_le": "2026-12-20T05:58+00:00",
+    "verifie_le": "2026-12-27T08:30+00:00",
     "promoteur_site": "https://www.eiffage-immobilier.com",
     "tags": [
       "autre"
@@ -18346,7 +18346,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Castanea à Bouffemont (95) : programme neuf du T1 au T3, à partir de 203 909 €. Vendu par Nexity.",
-    "verifie_le": "2026-12-20T05:58+00:00",
+    "verifie_le": "2026-12-27T08:30+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -18371,7 +18371,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez La Plage aux Champs à Saint-Arnoult-en-Yvelines (78) : programme neuf du T2 au T3, à partir de 175 000 €. Vendu par Edouard Denis.",
-    "verifie_le": "2026-12-20T05:58+00:00",
+    "verifie_le": "2026-12-27T08:30+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -18396,7 +18396,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Jardins Foch à Orgeval (78) : programme neuf du T2 au T5, à partir de 250 000 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-20T05:58+00:00",
+    "verifie_le": "2026-12-27T08:30+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -18421,7 +18421,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Terrasses du Saule Blanc à Juvisy-sur-Orge (91) : programme neuf du T2 au T5, à partir de 222 600 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-20T05:58+00:00",
+    "verifie_le": "2026-12-27T08:30+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -18446,7 +18446,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Gabriel à L'Hay-les-Roses (94) : programme neuf T2, à partir de 225 000 €. Vendu par VINCI Immobilier Promotion.",
-    "verifie_le": "2026-12-20T05:58+00:00",
+    "verifie_le": "2026-12-27T08:30+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -18471,7 +18471,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Place et Lumières à L'Hay-les-Roses (94) : programme neuf du T1 au T4, à partir de 270 800 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-20T05:58+00:00",
+    "verifie_le": "2026-12-27T08:30+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -18496,7 +18496,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Sentier Soléa : Maisons à Collégien (77) : programme neuf, à partir de 399 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-12-20T05:58+00:00",
+    "verifie_le": "2026-12-27T08:30+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -18521,7 +18521,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez L'Opaline à Chennevières-sur-Marne (94) : programme neuf du T1 au T4, à partir de 207 200 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-20T05:58+00:00",
+    "verifie_le": "2026-12-27T08:30+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -18546,7 +18546,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Résidence Harmonie à Rambouillet (78) : programme neuf du T2 au T3, à partir de 249 000 €. Vendu par Stradim.",
-    "verifie_le": "2026-12-20T05:58+00:00",
+    "verifie_le": "2026-12-27T08:30+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -18571,7 +18571,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez L'aparté à Dammarie-les-Lys (77) : programme neuf T4, à partir de 289 246 €. Vendu par Stradim.",
-    "verifie_le": "2026-12-20T05:58+00:00",
+    "verifie_le": "2026-12-27T08:30+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -23084,7 +23084,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Instant Nature BRS à Poissy (78) : programme neuf T3, à partir de 227 024 €. Vendu par Nexity.",
-    "verifie_le": "2026-12-20T05:58+00:00",
+    "verifie_le": "2026-12-27T08:30+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -25118,7 +25118,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Bientôt à Beauchamp - Logements en BRS à Beauchamp (95) : programme neuf. Vendu par Eiffage Immobilier.",
-    "verifie_le": "2026-12-20T05:58+00:00",
+    "verifie_le": "2026-12-27T08:30+00:00",
     "promoteur_site": "https://www.eiffage-immobilier.com",
     "alerte_envoyee": false,
     "tags": [
@@ -29280,7 +29280,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Les Jardins du Parc à Stains (93) : programme neuf T3, à partir de 244 900 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-20T05:58+00:00",
+    "verifie_le": "2026-12-27T08:30+00:00",
     "promoteur_site": "https://lnc.fr",
     "alerte_envoyee": false,
     "tags": [
@@ -32411,7 +32411,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Beloria - Bail Réel Solidaire à Andresy (78) : programme neuf T5, à partir de 305 000 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-20T06:20+00:00",
+    "verifie_le": "2026-12-27T08:30+00:00",
     "promoteur_site": "https://bouygues-impulsion.hive-project.fr",
     "tags": [
       "autre"
@@ -32436,7 +32436,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Jardins Victor Hugo à Aubervilliers (93) : programme neuf. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-20T06:21+00:00",
+    "verifie_le": "2026-12-27T08:30+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
