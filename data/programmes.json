@@ -4890,7 +4890,7 @@
     "promoteur_cle": "les-nouveaux-constructeurs",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Le Domaine du Bois de la Garenne à Évry-Courcouronnes (91) : programme neuf du T2 au T6, à partir de 194 500 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-21T07:09+00:00"
+    "verifie_le": "2026-12-28T07:52+00:00"
   },
   {
     "id": "edc9622cc2b2ad55",
@@ -4914,7 +4914,7 @@
     "promoteur_cle": "cogedim",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Design à Évry-Courcouronnes (91) : programme neuf T2, à partir de 174 955 €. Vendu par Cogedim.",
-    "verifie_le": "2026-12-21T07:09+00:00"
+    "verifie_le": "2026-12-28T07:52+00:00"
   },
   {
     "id": "6b9cbad55bbfacdb",
@@ -4938,7 +4938,7 @@
     "promoteur_cle": "nexity",
     "promoteur_type": "promoteur",
     "texte": "Découvrez L'Envol à Évry-Courcouronnes (91) : programme neuf T2, à partir de 176 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-12-21T07:09+00:00"
+    "verifie_le": "2026-12-28T07:52+00:00"
   },
   {
     "id": "8eaa1a36c40ace55",
@@ -4962,7 +4962,7 @@
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Helios à Évry-Courcouronnes (91) : programme neuf T3, à partir de 224 700 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-12-21T07:09+00:00"
+    "verifie_le": "2026-12-28T07:52+00:00"
   },
   {
     "id": "264607ce62d4d4db",
@@ -4986,7 +4986,7 @@
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Néo à Évry-Courcouronnes (91) : programme neuf du T1 au T4, à partir de 139 788 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-21T07:09+00:00"
+    "verifie_le": "2026-12-28T07:52+00:00"
   },
   {
     "id": "53a7cf3885cee2a4",
@@ -9126,7 +9126,7 @@
       "autre"
     ],
     "texte": "Découvrez Arbor & Home à Gagny (93) : programme neuf du T1 au T4, à partir de 185 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-12-21T01:00+00:00",
+    "verifie_le": "2026-12-28T07:52+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "promoteur_cle": "nexity",
     "promoteur_type": "promoteur"
@@ -9150,7 +9150,7 @@
       "autre"
     ],
     "texte": "Découvrez Villa Mare à Gagny (93) : programme neuf du T2 au T3, à partir de 199 000 €. Vendu par Marignan.",
-    "verifie_le": "2026-12-21T01:00+00:00",
+    "verifie_le": "2026-12-28T07:52+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "promoteur_cle": "marignan",
     "promoteur_type": "promoteur"
@@ -9286,7 +9286,7 @@
       "autre"
     ],
     "texte": "Découvrez Villa Farnese à Bussy-Saint-Georges (77) : programme neuf du T1 au T5, à partir de 179 000 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-21T01:00+00:00",
+    "verifie_le": "2026-12-28T07:52+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur"
@@ -9311,7 +9311,7 @@
       "autre"
     ],
     "texte": "Découvrez Sensation à Saclay (91) : programme neuf du T2 au T4, à partir de 264 900 €. Vendu par Marignan.",
-    "verifie_le": "2026-12-21T01:00+00:00",
+    "verifie_le": "2026-12-28T07:52+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "promoteur_cle": "marignan",
     "promoteur_type": "promoteur"
@@ -9336,7 +9336,7 @@
       "autre"
     ],
     "texte": "Découvrez Karactere à Le Kremlin Bicêtre (94) : programme neuf du T1 au T4, à partir de 225 000 €. Vendu par Priams.",
-    "verifie_le": "2026-12-21T01:00+00:00",
+    "verifie_le": "2026-12-28T07:52+00:00",
     "promoteur_site": null,
     "promoteur_cle": "priams",
     "promoteur_type": "promoteur"
@@ -9361,7 +9361,7 @@
       "autre"
     ],
     "texte": "Découvrez Synergies à Magny-le-Hongre (77) : programme neuf du T2 au T4, à partir de 214 000 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-21T01:00+00:00",
+    "verifie_le": "2026-12-28T07:52+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur"
@@ -9386,7 +9386,7 @@
       "autre"
     ],
     "texte": "Découvrez L'INTEMPOREL à Bezons (95) : programme neuf du T2 au T4, à partir de 199 900 €. Vendu par Preference Home.",
-    "verifie_le": "2026-12-21T01:00+00:00",
+    "verifie_le": "2026-12-28T07:52+00:00",
     "promoteur_site": null,
     "promoteur_cle": "preference-home",
     "promoteur_type": "promoteur"
@@ -9411,7 +9411,7 @@
       "autre"
     ],
     "texte": "Découvrez Prochainement à Villiers-sur-Marne à Villiers-sur-Marne (94) : programme neuf. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-21T01:00+00:00",
+    "verifie_le": "2026-12-28T07:52+00:00",
     "promoteur_site": "https://lnc.fr",
     "promoteur_cle": "les-nouveaux-constructeurs",
     "promoteur_type": "promoteur"
@@ -9436,7 +9436,7 @@
       "autre"
     ],
     "texte": "Découvrez Villa Victoria à Saint-Fargeau-Ponthierry (77) : programme neuf du T2 au T5, à partir de 209 000 €. Vendu par Stradim.",
-    "verifie_le": "2026-12-21T01:00+00:00",
+    "verifie_le": "2026-12-28T07:52+00:00",
     "promoteur_site": null,
     "promoteur_cle": "stradim",
     "promoteur_type": "promoteur"
@@ -9461,7 +9461,7 @@
       "autre"
     ],
     "texte": "Découvrez Le Clos Gaillardet à Le Plessis-Bouchard (95) : programme neuf du T2 au T4, à partir de 161 000 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-12-21T01:00+00:00",
+    "verifie_le": "2026-12-28T07:52+00:00",
     "promoteur_site": null,
     "promoteur_cle": "kaufman-et-broad",
     "promoteur_type": "promoteur"
@@ -9486,7 +9486,7 @@
       "autre"
     ],
     "texte": "Découvrez Chennevières-sur-Marne C1 à Chennevières-sur-Marne (94) : programme neuf T3, à partir de 315 900 €. Vendu par Sas Capi.",
-    "verifie_le": "2026-12-21T01:00+00:00",
+    "verifie_le": "2026-12-28T07:52+00:00",
     "promoteur_site": null,
     "promoteur_cle": "sas-capi",
     "promoteur_type": "promoteur"
@@ -9511,7 +9511,7 @@
       "autre"
     ],
     "texte": "Découvrez Le Clos des Champagnes à Montesson (78) : programme neuf. Vendu par Cogedim.",
-    "verifie_le": "2026-12-21T01:00+00:00",
+    "verifie_le": "2026-12-28T07:52+00:00",
     "promoteur_site": "https://cogedim.com",
     "promoteur_cle": "cogedim",
     "promoteur_type": "promoteur"
@@ -9536,7 +9536,7 @@
       "autre"
     ],
     "texte": "Découvrez Envol à Vélizy-Villacoublay (78) : programme neuf T4, à partir de 520 000 €. Vendu par Bnp Paribas Real Estate.",
-    "verifie_le": "2026-12-21T01:00+00:00",
+    "verifie_le": "2026-12-28T07:52+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bnp-paribas-real-estate",
     "promoteur_type": "promoteur"
@@ -19196,7 +19196,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Jardins de Saint Ange à Dammarie-les-Lys (77) : programme neuf du T3 au T4, à partir de 214 517 €. Vendu par Stradim.",
-    "verifie_le": "2026-12-21T01:00+00:00",
+    "verifie_le": "2026-12-28T07:52+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -19221,7 +19221,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Clos du Bois 1 et 2 à Andilly (95) : programme neuf, à partir de 398 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-12-21T01:00+00:00",
+    "verifie_le": "2026-12-28T07:52+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -19246,7 +19246,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Terrasses du Parc à Stains (93) : programme neuf T3, à partir de 264 400 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-21T01:00+00:00",
+    "verifie_le": "2026-12-28T07:52+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -26739,7 +26739,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Hauteurs de Coeuilly à Champigny-sur-Marne (94) : programme neuf T3, à partir de 309 000 €. Vendu par Edouard Denis.",
-    "verifie_le": "2026-12-21T01:00+00:00",
+    "verifie_le": "2026-12-28T07:52+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -27596,7 +27596,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Sienne à Sartrouville (78) : programme neuf. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-21T01:00+00:00",
+    "verifie_le": "2026-12-28T07:52+00:00",
     "promoteur_site": "https://bouygues-impulsion.hive-project.fr",
     "alerte_envoyee": false,
     "tags": [
@@ -27622,7 +27622,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Le Panoramic à Champigny-sur-Marne (94) : programme neuf T4, à partir de 411 900 €. Vendu par Medicis Immobilier Neuf.",
-    "verifie_le": "2026-12-21T01:00+00:00",
+    "verifie_le": "2026-12-28T07:52+00:00",
     "promoteur_site": null,
     "alerte_envoyee": false,
     "tags": [
@@ -27648,7 +27648,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Balcons Clémenceau à Meaux (77) : programme neuf du T2 au T4, à partir de 184 000 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-21T01:00+00:00",
+    "verifie_le": "2026-12-28T07:52+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"

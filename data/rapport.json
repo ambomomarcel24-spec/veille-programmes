@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28T00:48+00:00",
+  "date": "2026-12-28T07:52+00:00",
   "premier_passage": false,
   "sources": [
     {
@@ -47,23 +47,27 @@
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/94/",
-      "non_lue": true
+      "liens_programme": 42,
+      "hors_idf": 0,
+      "idf": 21
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/95/",
-      "non_lue": true
+      "liens_programme": 42,
+      "hors_idf": 0,
+      "idf": 21
     },
     {
       "source": "Trouver un logement neuf",
       "page": "https://www.trouver-un-logement-neuf.com/sitemap-programmes.txt",
-      "urls_dans_plan": 2527,
-      "deja_connues": 2527,
-      "lues": 0,
+      "urls_dans_plan": 2525,
+      "deja_connues": 2524,
+      "lues": 1,
       "idf": 0,
-      "sans_localisation": 0,
+      "sans_localisation": 1,
       "echec": 0,
-      "numero_max": 219513
+      "numero_max": 219514
     },
     {
       "source": "Nexity",
