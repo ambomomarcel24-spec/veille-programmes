@@ -4794,7 +4794,7 @@
     "promoteur_cle": "les-nouveaux-constructeurs",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Les Allées du Parc à Aubervilliers (93) : programme neuf du T1 au T5, à partir de 223 100 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-21T01:00+00:00"
+    "verifie_le": "2026-12-28T00:48+00:00"
   },
   {
     "id": "bdbc431cd8677578",
@@ -4818,7 +4818,7 @@
     "promoteur_cle": "medicis-immobilier-neuf",
     "promoteur_type": "commercialisateur",
     "texte": "Découvrez Le Lumen à Aubervilliers (93) : programme neuf du T3 au T4, à partir de 259 900 €. Vendu par Medicis Immobilier Neuf.",
-    "verifie_le": "2026-12-21T01:00+00:00"
+    "verifie_le": "2026-12-28T00:48+00:00"
   },
   {
     "id": "60d9352c5f82fcdb",
@@ -4842,7 +4842,7 @@
     "promoteur_cle": "cogedim",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Prochainement à Aubervilliers à Aubervilliers (93) : programme neuf du T2 au T4, à partir de 222 000 €. Vendu par Cogedim.",
-    "verifie_le": "2026-12-21T01:00+00:00"
+    "verifie_le": "2026-12-28T00:48+00:00"
   },
   {
     "id": "20086abbd770786c",
@@ -4866,7 +4866,7 @@
     "promoteur_cle": "vinci-immobilier-promotion",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Passerelle du Chemin Vert à Aubervilliers (93) : programme neuf du T1 au T4, à partir de 199 000 €. Vendu par VINCI Immobilier Promotion.",
-    "verifie_le": "2026-12-21T01:00+00:00"
+    "verifie_le": "2026-12-28T00:48+00:00"
   },
   {
     "id": "4a25f1ae124ea631",
@@ -8742,7 +8742,7 @@
       "autre"
     ],
     "texte": "Découvrez Osmoz à Noisy-le-Sec (93) : programme neuf du T1 au T3, à partir de 164 083 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-20T21:19+00:00",
+    "verifie_le": "2026-12-28T00:48+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur"
@@ -8766,7 +8766,7 @@
       "autre"
     ],
     "texte": "Découvrez 89 Brement à Noisy-le-Sec (93) : programme neuf du T2 au T4, à partir de 220 000 €. Vendu par VINCI Immobilier Promotion.",
-    "verifie_le": "2026-12-20T21:19+00:00",
+    "verifie_le": "2026-12-28T00:48+00:00",
     "promoteur_site": null,
     "promoteur_cle": "vinci-immobilier-promotion",
     "promoteur_type": "promoteur"
@@ -8790,7 +8790,7 @@
       "autre"
     ],
     "texte": "Découvrez Les Terrasses Flammarion à Melun (77) : programme neuf. Vendu par Nexity.",
-    "verifie_le": "2026-12-20T21:19+00:00",
+    "verifie_le": "2026-12-28T00:48+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "promoteur_cle": "nexity",
     "promoteur_type": "promoteur"
@@ -8814,7 +8814,7 @@
       "autre"
     ],
     "texte": "Découvrez Les Allées du Bois - Tva 7% à Melun (77) : programme neuf du T2 au T3, à partir de 168 224 €. Vendu par Medicis Immobilier Neuf.",
-    "verifie_le": "2026-12-20T21:19+00:00",
+    "verifie_le": "2026-12-28T00:48+00:00",
     "promoteur_site": null,
     "promoteur_cle": "medicis-immobilier-neuf",
     "promoteur_type": "commercialisateur"
@@ -8838,7 +8838,7 @@
       "autre"
     ],
     "texte": "Découvrez Chromatic à Melun (77) : programme neuf du T3 au T4, à partir de 209 542 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-20T21:19+00:00",
+    "verifie_le": "2026-12-28T00:48+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur"
@@ -8862,7 +8862,7 @@
       "autre"
     ],
     "texte": "Découvrez Serenova à Melun (77) : programme neuf du T1 au T3, à partir de 136 270 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-12-20T21:19+00:00",
+    "verifie_le": "2026-12-28T00:48+00:00",
     "promoteur_site": null,
     "promoteur_cle": "kaufman-et-broad",
     "promoteur_type": "promoteur"
@@ -8886,7 +8886,7 @@
       "autre"
     ],
     "texte": "Découvrez Green Line à Bagneux (92) : programme neuf du T1 au T5, à partir de 203 088 €. Vendu par Bnp Paribas Real Estate.",
-    "verifie_le": "2026-12-20T21:19+00:00",
+    "verifie_le": "2026-12-28T00:48+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bnp-paribas-real-estate",
     "promoteur_type": "promoteur"
@@ -8910,7 +8910,7 @@
       "autre"
     ],
     "texte": "Découvrez Virtuo à Bagneux (92) : programme neuf du T2 au T5, à partir de 239 000 €. Vendu par Interconstruction Amenagement.",
-    "verifie_le": "2026-12-20T21:19+00:00",
+    "verifie_le": "2026-12-28T00:48+00:00",
     "promoteur_site": null,
     "promoteur_cle": "interconstruction-amenagement",
     "promoteur_type": "promoteur"
@@ -8934,7 +8934,7 @@
       "autre"
     ],
     "texte": "Découvrez Upside à Bagneux (92) : programme neuf du T2 au T5, à partir de 233 308 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-12-20T21:19+00:00",
+    "verifie_le": "2026-12-28T00:48+00:00",
     "promoteur_site": null,
     "promoteur_cle": "kaufman-et-broad",
     "promoteur_type": "promoteur"
@@ -8958,7 +8958,7 @@
       "autre"
     ],
     "texte": "Découvrez Les Iris à Massy (91) : programme neuf du T2 au T5, à partir de 227 000 €. Vendu par VINCI Immobilier Promotion.",
-    "verifie_le": "2026-12-20T21:19+00:00",
+    "verifie_le": "2026-12-28T00:48+00:00",
     "promoteur_site": null,
     "promoteur_cle": "vinci-immobilier-promotion",
     "promoteur_type": "promoteur"
@@ -8982,7 +8982,7 @@
       "autre"
     ],
     "texte": "Découvrez Reminiscence à Massy (91) : programme neuf du T2 au T4, à partir de 210 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-12-20T21:19+00:00",
+    "verifie_le": "2026-12-28T00:48+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "promoteur_cle": "nexity",
     "promoteur_type": "promoteur"
@@ -9006,7 +9006,7 @@
       "autre"
     ],
     "texte": "Découvrez Le Patterson à Massy (91) : programme neuf du T2 au T5, à partir de 256 000 €. Vendu par Interconstruction Amenagement.",
-    "verifie_le": "2026-12-20T21:19+00:00",
+    "verifie_le": "2026-12-28T00:48+00:00",
     "promoteur_site": null,
     "promoteur_cle": "interconstruction-amenagement",
     "promoteur_type": "promoteur"
@@ -9030,7 +9030,7 @@
       "autre"
     ],
     "texte": "Découvrez Reminiscence à Massy (91) : programme neuf T5, à partir de 495 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-12-20T21:19+00:00",
+    "verifie_le": "2026-12-28T00:48+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "promoteur_cle": "nexity",
     "promoteur_type": "promoteur"
@@ -9054,7 +9054,7 @@
       "autre"
     ],
     "texte": "Découvrez Urban Eden à Massy (91) : programme neuf du T2 au T5, à partir de 229 023 €. Vendu par Nexity.",
-    "verifie_le": "2026-12-20T21:19+00:00",
+    "verifie_le": "2026-12-28T00:48+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "promoteur_cle": "nexity",
     "promoteur_type": "promoteur"
@@ -9078,7 +9078,7 @@
       "autre"
     ],
     "texte": "Découvrez Gravure à Montrouge (92) : programme neuf du T1 au T5, à partir de 269 000 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-20T21:19+00:00",
+    "verifie_le": "2026-12-28T00:48+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur"
@@ -9102,7 +9102,7 @@
       "autre"
     ],
     "texte": "Découvrez 8 Clos à Montrouge (92) : programme neuf du T2 au T5, à partir de 370 000 €. Vendu par Ogic.",
-    "verifie_le": "2026-12-21T01:00+00:00",
+    "verifie_le": "2026-12-28T00:48+00:00",
     "promoteur_site": null,
     "promoteur_cle": "ogic",
     "promoteur_type": "promoteur"
@@ -26714,7 +26714,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Rooftop Elegance à Antony (92) : programme neuf T2, à partir de 390 000 €. Vendu par Medicis Immobilier Neuf.",
-    "verifie_le": "2026-12-20T21:19+00:00",
+    "verifie_le": "2026-12-28T00:48+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -31493,7 +31493,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Idealia à Aulnay-sous-Bois (93) : programme neuf du T2 au T4, à partir de 179 000 €. Vendu par Medicis Immobilier Neuf.",
-    "verifie_le": "2026-12-20T21:19+00:00",
+    "verifie_le": "2026-12-28T00:48+00:00",
     "promoteur_site": null,
     "alerte_envoyee": false,
     "tags": [
@@ -31519,7 +31519,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Le Jardin d'Hélène à Aubervilliers (93) : programme neuf T2, à partir de 221 000 €. Vendu par Medicis Immobilier Neuf.",
-    "verifie_le": "2026-12-20T21:19+00:00",
+    "verifie_le": "2026-12-28T00:48+00:00",
     "promoteur_site": null,
     "alerte_envoyee": false,
     "tags": [
@@ -31545,7 +31545,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Intuition à Orsay (91) : programme neuf du T2 au T4, à partir de 214 000 €. Vendu par Sogeprom.",
-    "verifie_le": "2026-12-20T21:19+00:00",
+    "verifie_le": "2026-12-28T00:48+00:00",
     "promoteur_site": null,
     "alerte_envoyee": false,
     "tags": [
@@ -31571,7 +31571,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Résidence 1906 à Champigny-sur-Marne (94) : programme neuf du T2 au T5, à partir de 265 000 €. Vendu par Sogeprom.",
-    "verifie_le": "2026-12-20T21:19+00:00",
+    "verifie_le": "2026-12-28T00:48+00:00",
     "promoteur_site": null,
     "alerte_envoyee": false,
     "tags": [
