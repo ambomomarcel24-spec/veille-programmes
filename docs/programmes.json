@@ -2780,7 +2780,7 @@
     "promoteur_cle": "quartus",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Reflets à Saint-Denis (93) : programme neuf du T3 au T5, à partir de 276 000 €. Vendu par Quartus.",
-    "verifie_le": "2026-12-22T15:41+00:00"
+    "verifie_le": "2026-12-29T18:39+00:00"
   },
   {
     "id": "af1015ed8edfdb64",
@@ -2804,7 +2804,7 @@
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Time à Saint-Denis (93) : programme neuf du T2 au T4, à partir de 198 800 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-12-22T15:41+00:00"
+    "verifie_le": "2026-12-29T18:39+00:00"
   },
   {
     "id": "b35a2ab0df778a99",
@@ -2828,7 +2828,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Saint Denis - les Venelles du Landy à Saint-Denis (93) : programme neuf du T3 au T5, à partir de 314 000 €. Vendu par Eiffage Immobilier.",
     "promoteur_site": "https://www.eiffage-immobilier.com",
-    "verifie_le": "2026-12-22T15:41+00:00"
+    "verifie_le": "2026-12-29T18:39+00:00"
   },
   {
     "id": "a7e5663d2474b4b3",
@@ -5466,7 +5466,7 @@
     "promoteur_cle": "les-nouveaux-constructeurs",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Horizon Marne à Noisy-le-Grand (93) : programme neuf du T1 au T5, à partir de 218 300 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-22T07:25+00:00"
+    "verifie_le": "2026-12-29T18:39+00:00"
   },
   {
     "id": "75d808a33d59c9c3",
@@ -5490,7 +5490,7 @@
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Signature Levallois à Levallois-Perret (92) : programme neuf du T1 au T5, à partir de 389 000 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-22T07:25+00:00"
+    "verifie_le": "2026-12-29T18:39+00:00"
   },
   {
     "id": "559c399c801cee26",
@@ -5514,7 +5514,7 @@
     "promoteur_cle": "les-nouveaux-constructeurs",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Les Allées Hoche à Issy-les-Moulineaux (92) : programme neuf du T1 au T3, à partir de 367 800 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-22T07:25+00:00"
+    "verifie_le": "2026-12-29T18:39+00:00"
   },
   {
     "id": "d384f234795b7d3d",
@@ -11295,7 +11295,7 @@
       "autre"
     ],
     "texte": "Découvrez Evidence à Villeneuve-la-Garenne (92) : programme neuf du T1 au T5, à partir de 169 679 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-22T07:25+00:00",
+    "verifie_le": "2026-12-29T18:39+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur"
@@ -11320,7 +11320,7 @@
       "autre"
     ],
     "texte": "Découvrez Terra Nova à Vanves (92) : programme neuf du T1 au T5, à partir de 269 000 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-22T07:25+00:00",
+    "verifie_le": "2026-12-29T18:39+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur"
@@ -11345,7 +11345,7 @@
       "autre"
     ],
     "texte": "Découvrez L'Essentiel à Bussy-Saint-Georges (77) : programme neuf du T3 au T4, à partir de 349 000 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-22T07:25+00:00",
+    "verifie_le": "2026-12-29T18:39+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur"
@@ -11370,7 +11370,7 @@
       "autre"
     ],
     "texte": "Découvrez Domaine des Fauvettes à Étampes (91) : programme neuf. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-22T07:25+00:00",
+    "verifie_le": "2026-12-29T18:39+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur"
@@ -11395,7 +11395,7 @@
       "autre"
     ],
     "texte": "Découvrez Beloria à Andresy (78) : programme neuf du T2 au T4, à partir de 207 166 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-22T07:25+00:00",
+    "verifie_le": "2026-12-29T18:39+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur"
@@ -11420,7 +11420,7 @@
       "autre"
     ],
     "texte": "Découvrez 88 rue de Paris à Gonesse (95) : programme neuf T4, à partir de 309 000 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-22T07:25+00:00",
+    "verifie_le": "2026-12-29T18:39+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur"
@@ -11445,7 +11445,7 @@
       "autre"
     ],
     "texte": "Découvrez Lumens à Thiais (94) : programme neuf. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-22T07:25+00:00",
+    "verifie_le": "2026-12-29T18:39+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur"
@@ -11470,7 +11470,7 @@
       "autre"
     ],
     "texte": "Découvrez Voltige à Sartrouville (78) : programme neuf T3, à partir de 279 575 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-22T07:25+00:00",
+    "verifie_le": "2026-12-29T18:39+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur"
@@ -11495,7 +11495,7 @@
       "autre"
     ],
     "texte": "Découvrez Arca Verde à Le Perreux-sur-Marne (94) : programme neuf du T2 au T5, à partir de 319 000 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-22T07:25+00:00",
+    "verifie_le": "2026-12-29T18:39+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur"
@@ -11520,7 +11520,7 @@
       "autre"
     ],
     "texte": "Découvrez Art'Chipel à Vanves (92) : programme neuf T4, à partir de 699 000 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-22T07:25+00:00",
+    "verifie_le": "2026-12-29T18:39+00:00",
     "promoteur_site": null,
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur"
@@ -19679,7 +19679,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Esprit Village à Crespières (78) : programme neuf, à partir de 420 000 €. Vendu par Batim Invest.",
-    "verifie_le": "2026-12-22T07:25+00:00",
+    "verifie_le": "2026-12-29T18:39+00:00",
     "promoteur_site": null,
     "alerte_envoyee": false,
     "tags": [
@@ -25871,7 +25871,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Les Sycomores à Massy (91) : programme neuf T2, à partir de 259 000 €. Vendu par VINCI Immobilier Promotion.",
-    "verifie_le": "2026-12-22T07:25+00:00",
+    "verifie_le": "2026-12-29T18:39+00:00",
     "promoteur_site": null,
     "alerte_envoyee": false,
     "tags": [
@@ -25897,7 +25897,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Lieusaint - le Colombier à Lieusaint (77) : programme neuf. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-22T07:25+00:00",
+    "verifie_le": "2026-12-29T18:39+00:00",
     "promoteur_site": "https://bouygues-impulsion.hive-project.fr",
     "tags": [
       "autre"
@@ -28312,7 +28312,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Villa d'Este à Vélizy-Villacoublay (78) : programme neuf du T1 au T4, à partir de 249 000 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-22T07:25+00:00",
+    "verifie_le": "2026-12-29T18:39+00:00",
     "promoteur_site": "https://bouygues-impulsion.hive-project.fr",
     "alerte_envoyee": false,
     "tags": [
@@ -28338,7 +28338,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Central Nature à Melun (77) : programme neuf, à partir de 299 000 €. Vendu par Cogedim.",
-    "verifie_le": "2026-12-22T07:25+00:00",
+    "verifie_le": "2026-12-29T18:39+00:00",
     "promoteur_site": "https://cogedim.com",
     "alerte_envoyee": false,
     "tags": [
@@ -28364,7 +28364,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Jardins Réaubourg à Mantes-la-Jolie (78) : programme neuf du T2 au T4, à partir de 145 000 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-22T07:25+00:00",
+    "verifie_le": "2026-12-29T18:39+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -28389,7 +28389,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Allées du Roi à Versailles (78) : programme neuf T4, à partir de 636 000 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-22T07:25+00:00",
+    "verifie_le": "2026-12-29T18:39+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -28414,7 +28414,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Green Melody à Drancy (93) : programme neuf du T2 au T4, à partir de 218 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-12-22T07:25+00:00",
+    "verifie_le": "2026-12-29T18:39+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -32567,7 +32567,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Le Camélinat à Mantes-la-Ville (78) : programme neuf T2, à partir de 176 800 €. Vendu par Marignan.",
-    "verifie_le": "2026-12-22T07:31+00:00",
+    "verifie_le": "2026-12-29T18:39+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "alerte_envoyee": false,
     "tags": [
