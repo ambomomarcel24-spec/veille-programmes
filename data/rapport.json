@@ -1,41 +1,55 @@
 {
-  "date": "2026-12-30T15:54+00:00",
+  "date": "2026-12-30T21:55+00:00",
   "premier_passage": false,
   "sources": [
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/75/",
-      "non_lue": true
+      "liens_programme": 42,
+      "hors_idf": 0,
+      "idf": 21
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/77/",
-      "non_lue": true
+      "liens_programme": 42,
+      "hors_idf": 0,
+      "idf": 21
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/78/",
-      "non_lue": true
+      "liens_programme": 42,
+      "hors_idf": 0,
+      "idf": 21
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/91/",
-      "non_lue": true
+      "liens_programme": 42,
+      "hors_idf": 0,
+      "idf": 21
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/92/",
-      "non_lue": true
+      "liens_programme": 42,
+      "hors_idf": 0,
+      "idf": 21
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/93/",
-      "non_lue": true
+      "liens_programme": 42,
+      "hors_idf": 0,
+      "idf": 21
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
       "page": "https://www.selogerneuf.com/immobilier/neuf/bien-programme/ile-de-france/94/",
-      "non_lue": true
+      "liens_programme": 42,
+      "hors_idf": 0,
+      "idf": 21
     },
     {
       "source": "SeLoger Neuf (Île-de-France)",
@@ -128,18 +142,15 @@
     {
       "source": "Sogeprom",
       "page": "https://www.sogeprom.com/",
-      "blocs": 0,
-      "avec_declencheur": 0,
-      "avec_mot_programme": 0,
+      "blocs": 52,
+      "avec_declencheur": 7,
+      "avec_mot_programme": 7,
       "avec_localisation": 0
     },
     {
       "source": "Sogeprom",
       "page": "https://www.sogeprom.com/programmes",
-      "blocs": 0,
-      "avec_declencheur": 0,
-      "avec_mot_programme": 0,
-      "avec_localisation": 0
+      "non_lue": true
     },
     {
       "source": "Cogedim",
@@ -202,7 +213,7 @@
   "fiches_relues": 0,
   "enrichissement": {
     "ok": 0,
-    "echec_telechargement": 617,
+    "echec_telechargement": 618,
     "sans_promoteur": 0,
     "exemples_sans_promoteur": [],
     "erreurs": [
@@ -228,13 +239,13 @@
       }
     ]
   },
-  "fiches_a_relire": 617,
+  "fiches_a_relire": 618,
   "ventes": {
     "verifiees": 25,
     "vendus_detectes": 0,
     "declares_a_la_main": 0
   },
-  "nouvelles_fiches": 0,
-  "alertes_en_attente": 238,
+  "nouvelles_fiches": 1,
+  "alertes_en_attente": 239,
   "echec_mail": true
 }
