@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01T16:33+00:00",
+  "date": "2027-01-01T22:37+00:00",
   "premier_passage": false,
   "sources": [
     {
@@ -154,7 +154,7 @@
     {
       "source": "Cogedim",
       "page": "https://www.cogedim.com/",
-      "blocs": 117,
+      "blocs": 122,
       "avec_declencheur": 0,
       "avec_mot_programme": 0,
       "avec_localisation": 0
@@ -212,7 +212,7 @@
   "fiches_relues": 0,
   "enrichissement": {
     "ok": 0,
-    "echec_telechargement": 623,
+    "echec_telechargement": 625,
     "sans_promoteur": 0,
     "exemples_sans_promoteur": [],
     "erreurs": [
@@ -238,13 +238,13 @@
       }
     ]
   },
-  "fiches_a_relire": 623,
+  "fiches_a_relire": 625,
   "ventes": {
     "verifiees": 25,
     "vendus_detectes": 0,
     "declares_a_la_main": 0
   },
-  "nouvelles_fiches": 6,
+  "nouvelles_fiches": 2,
   "alertes_en_attente": 245,
   "echec_mail": true
 }
