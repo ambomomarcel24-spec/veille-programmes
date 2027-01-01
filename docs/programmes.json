@@ -6827,7 +6827,7 @@
     "promoteur_cle": "les-nouveaux-constructeurs",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Le Céleste à Le Blanc Mesnil (93) : programme neuf du T2 au T5, à partir de 198 800 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-24T23:23+00:00"
+    "verifie_le": "2027-01-01T16:33+00:00"
   },
   {
     "id": "830a9c3bdfd03dbf",
@@ -6851,7 +6851,7 @@
     "promoteur_cle": "edouard-denis",
     "promoteur_type": "promoteur",
     "texte": "Découvrez La Résidence des Petits Ponts à Le Blanc Mesnil (93) : programme neuf T2, à partir de 204 846 €. Vendu par Edouard Denis.",
-    "verifie_le": "2026-12-24T23:23+00:00"
+    "verifie_le": "2027-01-01T16:33+00:00"
   },
   {
     "id": "94f898181503fdfb",
@@ -6875,7 +6875,7 @@
     "promoteur_cle": "nexity",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Le Clos Duroy à Le Blanc Mesnil (93) : programme neuf T5, à partir de 369 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-12-24T23:23+00:00"
+    "verifie_le": "2027-01-01T16:33+00:00"
   },
   {
     "id": "a80fcf88375a81de",
@@ -6899,7 +6899,7 @@
     "promoteur_cle": "bouygues-immobilier-national",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Parc Horizons à Le Blanc Mesnil (93) : programme neuf du T1 au T4, à partir de 199 571 €. Vendu par Bouygues Immobilier National.",
-    "verifie_le": "2026-12-24T23:23+00:00"
+    "verifie_le": "2027-01-01T16:33+00:00"
   },
   {
     "id": "d61f2531f8e5a12e",
@@ -6923,7 +6923,7 @@
     "promoteur_cle": "les-nouveaux-constructeurs",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Villa Comtesse à Le Blanc Mesnil (93) : programme neuf T4, à partir de 330 000 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-24T23:23+00:00"
+    "verifie_le": "2027-01-01T16:33+00:00"
   },
   {
     "id": "84d6e08cc0612d09",
@@ -6944,7 +6944,7 @@
       "autre"
     ],
     "texte": "Découvrez Pavillon Morea à Le Blanc Mesnil (93) : programme neuf du T1 au T5, à partir de 174 700 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-12-24T23:23+00:00",
+    "verifie_le": "2027-01-01T16:33+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "promoteur_cle": "icade-promotion",
     "promoteur_type": "promoteur"
@@ -6968,7 +6968,7 @@
       "autre"
     ],
     "texte": "Découvrez Les Terrasses d'Ariane à Le Blanc Mesnil (93) : programme neuf du T2 au T5, à partir de 227 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-12-24T23:23+00:00",
+    "verifie_le": "2027-01-01T16:33+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "promoteur_cle": "nexity",
     "promoteur_type": "promoteur"
@@ -6992,7 +6992,7 @@
       "autre"
     ],
     "texte": "Découvrez Le Domaine du Chevalier à Le Blanc Mesnil (93) : programme neuf du T2 au T4, à partir de 247 003 €. Vendu par Cogedim.",
-    "verifie_le": "2026-12-25T05:22+00:00",
+    "verifie_le": "2027-01-01T16:33+00:00",
     "promoteur_site": "https://cogedim.com",
     "promoteur_cle": "cogedim",
     "promoteur_type": "promoteur"
@@ -7016,7 +7016,7 @@
       "autre"
     ],
     "texte": "Découvrez Les Jardins d'Aragon à Villejuif (94) : programme neuf T4, à partir de 547 000 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-12-25T05:22+00:00",
+    "verifie_le": "2027-01-01T16:33+00:00",
     "promoteur_site": null,
     "promoteur_cle": "kaufman-et-broad",
     "promoteur_type": "promoteur"
@@ -14734,7 +14734,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Cadence à Montigny-lès-Cormeilles (95) : programme neuf du T2 au T4, à partir de 228 200 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-12-24T23:23+00:00",
+    "verifie_le": "2027-01-01T16:33+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "tags": [
       "autre"
@@ -14759,7 +14759,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez L'Atelier du Parc à Juvisy-sur-Orge (91) : programme neuf du T2 au T5, à partir de 200 400 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-24T23:23+00:00",
+    "verifie_le": "2027-01-01T16:33+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -14784,7 +14784,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez 21 Saclay à Châtenay-Malabry (92) : programme neuf du T1 au T4, à partir de 209 000 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-12-24T23:23+00:00",
+    "verifie_le": "2027-01-01T16:33+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "tags": [
       "autre"
@@ -14809,7 +14809,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Jardins de Cos à Villemomble (93) : programme neuf du T1 au T4, à partir de 230 000 €. Vendu par Edouard Denis.",
-    "verifie_le": "2026-12-24T23:23+00:00",
+    "verifie_le": "2027-01-01T16:33+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -14834,7 +14834,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Hameau des Coteaux à Villabe (91) : programme neuf du T2 au T4, à partir de 190 000 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-24T23:23+00:00",
+    "verifie_le": "2027-01-01T16:33+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -14859,7 +14859,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Clos Herbron à Viroflay (78) : programme neuf du T1 au T3, à partir de 236 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-12-24T23:23+00:00",
+    "verifie_le": "2027-01-01T16:33+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -14884,7 +14884,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Résidence Madria à Méry-sur-Oise (95) : programme neuf du T1 au T4, à partir de 141 000 €. Vendu par Cogedim.",
-    "verifie_le": "2026-12-24T23:23+00:00",
+    "verifie_le": "2027-01-01T16:33+00:00",
     "promoteur_site": "https://cogedim.com",
     "tags": [
       "autre"
@@ -14909,7 +14909,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Lignes d'Art à Thiais (94) : programme neuf du T1 au T4, à partir de 213 400 €. Vendu par Cogedim.",
-    "verifie_le": "2026-12-24T23:23+00:00",
+    "verifie_le": "2027-01-01T16:33+00:00",
     "promoteur_site": "https://cogedim.com",
     "tags": [
       "autre"
@@ -15016,7 +15016,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Seine de Vies à Villennes-sur-Seine (78) : programme neuf du T1 au T4, à partir de 156 000 €. Vendu par Cogedim.",
-    "verifie_le": "2026-12-24T23:23+00:00",
+    "verifie_le": "2027-01-01T16:33+00:00",
     "promoteur_site": "https://cogedim.com",
     "alerte_envoyee": false,
     "tags": [
@@ -15042,7 +15042,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Coeur Jardin à Stains (93) : programme neuf du T2 au T4, à partir de 169 000 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-24T23:23+00:00",
+    "verifie_le": "2027-01-01T16:33+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -23812,7 +23812,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Osmose à Fresnes (94) : programme neuf du T1 au T5. Vendu par Icade Promotion.",
-    "verifie_le": "2026-12-24T23:23+00:00",
+    "verifie_le": "2027-01-01T16:33+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "tags": [
       "autre"
@@ -27177,7 +27177,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Domaine Héritage à Châtenay-Malabry (92) : programme neuf du T2 au T3. Vendu par Cogedim.",
-    "verifie_le": "2026-12-24T23:23+00:00",
+    "verifie_le": "2027-01-01T16:33+00:00",
     "promoteur_site": "https://cogedim.com",
     "alerte_envoyee": false,
     "tags": [
@@ -27203,7 +27203,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Clos Aragon à Malakoff (92) : programme neuf du T2 au T4, à partir de 276 000 €. Vendu par Cogedim.",
-    "verifie_le": "2026-12-24T23:23+00:00",
+    "verifie_le": "2027-01-01T16:33+00:00",
     "promoteur_site": "https://cogedim.com",
     "alerte_envoyee": false,
     "tags": [
@@ -27229,7 +27229,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Node à La Courneuve (93) : programme neuf du T1 au T5, à partir de 165 000 €. Vendu par Demathieu Bard Immobilier.",
-    "verifie_le": "2026-12-24T23:23+00:00",
+    "verifie_le": "2027-01-01T16:33+00:00",
     "promoteur_site": null,
     "alerte_envoyee": false,
     "tags": [
@@ -30403,7 +30403,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Villa Le Rolland à Drancy (93) : programme neuf du T1 au T2, à partir de 199 200 €. Vendu par Marignan.",
-    "verifie_le": "2026-12-24T23:23+00:00",
+    "verifie_le": "2027-01-01T16:33+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "alerte_envoyee": false,
     "tags": [
@@ -30429,7 +30429,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Prochainement à Maisons-Alfort à Maisons-Alfort (94) : programme neuf. Vendu par Sogeprom.",
-    "verifie_le": "2026-12-24T23:23+00:00",
+    "verifie_le": "2027-01-01T16:33+00:00",
     "promoteur_site": null,
     "alerte_envoyee": false,
     "tags": [
@@ -33164,5 +33164,126 @@
     ],
     "promoteur_cle": "medicis-immobilier-neuf",
     "promoteur_type": "commercialisateur"
+  },
+  {
+    "id": "3ff796153d28e072",
+    "nom": "Emblémati'K",
+    "lieu": "Velizy Villacoublay (78)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/velizy-villacoublay-78/247433177/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "nouvelle opportunité",
+    "date_publication": null,
+    "extrait": "Emblémati'K Vélizy-Villacoublay Appartements 2 pièces à partir de 336 000 € Terrasse Balcon Cave Parking Dernières opportunités, découvrez des appartements de 2 pièces ouverts sur de beaux espaces extérieurs . Conjuguez le bien-être de l'immobilier haut de gamme à une adresse privilégiée. À quelques",
+    "numero": 247433177,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2027-01-01T16:33+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "nouvelle opportunité"
+    ]
+  },
+  {
+    "id": "06e3b02295987f93",
+    "nom": "VOLTIGE - Bail Réel et Solidaire",
+    "lieu": "Sartrouville (78)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/sartrouville-78/292384541/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "VOLTIGE - Bail Réel et Solidaire Sartrouville Appartement 4 pièces 243 000 € Ascenseur Prochainement à Sartrouville ! À seulement 15 km de Paris et à10 km de La Défense, Sartrouville est nichée dans une boucle de la Seine et bénéficie d'une bonne desserte routière et des transports en [...]",
+    "numero": 292384541,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2027-01-01T16:33+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "alerte",
+    "alerte_envoyee": false,
+    "tags": [
+      "autre"
+    ]
+  },
+  {
+    "id": "e741a88cc615a532",
+    "nom": "Avenue François Arago - BRS",
+    "lieu": "Antony (92)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/antony-92/229215495/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "Avenue François Arago - BRS Antony Du 2 pièces au 4 pièces à partir de 178 000 € Terrasse Balcon Ascenseur Digicode ÇA NE COÛTE PAS PLUS CHER DE DEVENIR PROPRIÉTAIRE ! Votre 3 pièces dès 899 €/mois* Devenez propriétaire à prix réduit grâce au Bail Réel Solidaire (BRS)** à Antony, dans une résidence ",
+    "numero": 229215495,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2027-01-01T16:33+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "autre"
+    ]
+  },
+  {
+    "id": "ee7f19cdf202bdf1",
+    "nom": "SOLEN",
+    "lieu": "Meudon (92)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/meudon-92/264264615/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "SOLEN Meudon Du studio au 4 pièces à partir de 280 000 € À MEUDON - APPARTEMENTS NEUFS AVEC BALCON OU TERRASSE Découvrez une résidence contemporaine et intimiste de seulement 23 appartements, déclinés du studio au 4 pièces. Chaque logement bénéficie [...]",
+    "numero": 264264615,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2027-01-01T16:33+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "autre"
+    ]
+  },
+  {
+    "id": "0dbcec30be3261f5",
+    "nom": "L'Allée des Roses",
+    "lieu": "Versailles (78)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/versailles-78/269697943/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "L'Allée des Roses Versailles Du 2 pièces au 5 pièces à partir de 286 500 € LE QUARTIER DE GALLY VOUS OUVRE SON 3ème CHAPITRE. À Versailles, découvrez cette nouvelle adresse au cœur du Quartier de Gally. Dans ce cadre naturel et paisible, tout est aussi pensé pour un [...]",
+    "numero": 269697943,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2027-01-01T16:33+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "autre"
+    ]
+  },
+  {
+    "id": "dc3049c17cc32096",
+    "nom": "Les Jardins d'Aragon",
+    "lieu": "Villejuif (94)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/villejuif-94/247433169/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "Les Jardins d'Aragon Villejuif Appartements 4 pièces à partir de 539 000 € Terrasse Balcon Parking Piscine A 4 km au sud de la porte d'Italie , Villejuif propose un cadre de vie agréable et facile à vivre grâce à un réseau de transports exceptionnel. Pour vous offrir le meilleur de la ville, Kaufman",
+    "numero": 247433169,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2027-01-01T16:33+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "autre"
+    ]
   }
 ]
