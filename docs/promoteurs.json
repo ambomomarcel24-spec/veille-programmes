@@ -26,7 +26,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2027-01-01T00:09+00:00",
+    "maj": "2027-01-01T07:58+00:00",
     "type": "promoteur"
   },
   "cogedim": {
@@ -321,7 +321,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2027-01-01T00:09+00:00",
+    "maj": "2027-01-01T07:58+00:00",
     "type": "promoteur"
   },
   "eiffage-immobilier": {
@@ -544,7 +544,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2027-01-01T00:09+00:00",
+    "maj": "2027-01-01T07:58+00:00",
     "type": "promoteur"
   },
   "emerige": {
@@ -683,7 +683,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2027-01-01T00:09+00:00",
+    "maj": "2027-01-01T07:58+00:00",
     "type": "promoteur"
   },
   "fair-promotion": {
@@ -719,7 +719,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2027-01-01T00:09+00:00",
+    "maj": "2027-01-01T07:58+00:00",
     "type": "promoteur"
   },
   "groupe-edouard-denis": {
@@ -737,7 +737,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2027-01-01T00:09+00:00",
+    "maj": "2027-01-01T07:58+00:00",
     "type": "promoteur"
   },
   "kaufman-broad": {
@@ -774,7 +774,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2027-01-01T00:09+00:00",
+    "maj": "2027-01-01T07:58+00:00",
     "type": "promoteur"
   },
   "legendre-immobilier": {
@@ -792,7 +792,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2027-01-01T00:09+00:00",
+    "maj": "2027-01-01T07:58+00:00",
     "type": "promoteur"
   },
   "lutetia-promotion": {
@@ -816,7 +816,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2027-01-01T00:09+00:00",
+    "maj": "2027-01-01T07:58+00:00",
     "type": "promoteur"
   },
   "les-nouveaux-constructeurs": {
@@ -1585,7 +1585,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2027-01-01T00:09+00:00",
+    "maj": "2027-01-01T07:58+00:00",
     "type": "promoteur"
   },
   "marignan": {
@@ -1970,7 +1970,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2027-01-01T00:09+00:00",
+    "maj": "2027-01-01T07:58+00:00",
     "type": "promoteur"
   },
   "nexity": {
@@ -2505,7 +2505,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2027-01-01T00:09+00:00",
+    "maj": "2027-01-01T07:58+00:00",
     "type": "promoteur"
   },
   "sogeprom-realisations": {
@@ -2523,7 +2523,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2027-01-01T00:09+00:00",
+    "maj": "2027-01-01T07:58+00:00",
     "type": "promoteur"
   },
   "valloire-habitat": {
@@ -2541,7 +2541,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2027-01-01T00:09+00:00",
+    "maj": "2027-01-01T07:58+00:00",
     "type": "promoteur"
   },
   "vinci-immobilier": {
@@ -2602,7 +2602,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2027-01-01T00:09+00:00",
+    "maj": "2027-01-01T07:58+00:00",
     "type": "promoteur"
   },
   "simmeo": {
@@ -5183,13 +5183,43 @@
         "lieu": "La Magny'Fiée - Meaux / Magny-le-Hongre (77)",
         "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/magny-le-hongre-programme-la-magnyfiee-219496-29.html",
         "statut": "autre"
+      },
+      {
+        "nom": "Villa Cyria",
+        "lieu": "Villa Cyria - Saint-Cyr-l'École (78)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/saint-cyr-lecole-programme-villa-cyria-219535-29.html",
+        "statut": "autre"
+      },
+      {
+        "nom": "Résidence du Parc de l'Abbaye",
+        "lieu": "du Parc de l'Abbaye - Saint-Cyr-l'École (78)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/saint-cyr-lecole-programme-residence-du-parc-de-labbaye-219534-29.html",
+        "statut": "autre"
+      },
+      {
+        "nom": "Villa Marnéa (93)",
+        "lieu": "Villa Marnéa (93) - Ne",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/neuilly-plaisance-programme-villa-marnea-93-219532-29.html",
+        "statut": "autre"
+      },
+      {
+        "nom": "L'Essentiel",
+        "lieu": "L'Essentiel - Drancy (93)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/drancy-programme-lessentiel-219522-29.html",
+        "statut": "autre"
+      },
+      {
+        "nom": "Villa Elegance",
+        "lieu": "Villa Elegance - Drancy (93)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/drancy-programme-villa-elegance-219521-29.html",
+        "statut": "autre"
       }
     ],
     "sources": [
       "Trouver un logement neuf",
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2026-12-26T05:25+00:00",
+    "maj": "2027-01-01T08:04+00:00",
     "type": "commercialisateur"
   },
   "vinci-immobilier-promotion": {
