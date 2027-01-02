@@ -3547,7 +3547,7 @@
     "promoteur_cle": "bnp-paribas-real-estate",
     "promoteur_type": "promoteur",
     "texte": "Découvrez Central View - West Village à Nanterre (92) : programme neuf du T1 au T5, à partir de 196 000 €. Vendu par Bnp Paribas Real Estate.",
-    "verifie_le": "2026-12-25T19:39+00:00"
+    "verifie_le": "2027-01-02T11:13+00:00"
   },
   {
     "id": "0f32cbcbcaba49b7",
@@ -3571,7 +3571,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Lexington à Nanterre (92) : programme neuf du T2 au T4, à partir de 280 000 €. Vendu par Marignan.",
     "promoteur_site": "https://marignan-immobilier.com",
-    "verifie_le": "2026-12-25T19:39+00:00"
+    "verifie_le": "2027-01-02T11:13+00:00"
   },
   {
     "id": "855b948e4153566d",
@@ -3595,7 +3595,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Résidence Eklo à Nanterre (92) : programme neuf du T2 au T4, à partir de 215 000 €. Vendu par Cogedim.",
     "promoteur_site": "https://cogedim.com",
-    "verifie_le": "2026-12-25T19:39+00:00"
+    "verifie_le": "2027-01-02T11:13+00:00"
   },
   {
     "id": "e7da0ff093a8bf55",
@@ -3619,7 +3619,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez West Village - Tribeca à Nanterre (92) : programme neuf du T2 au T4, à partir de 294 000 €. Vendu par Marignan.",
     "promoteur_site": "https://marignan-immobilier.com",
-    "verifie_le": "2026-12-25T19:39+00:00"
+    "verifie_le": "2027-01-02T11:13+00:00"
   },
   {
     "id": "ff765f6ae07bbde4",
@@ -3643,7 +3643,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Station Eiffel à Créteil (94) : programme neuf du T1 au T4, à partir de 236 000 €. Vendu par Nexity.",
     "promoteur_site": "https://www.nexity.fr",
-    "verifie_le": "2026-12-25T19:39+00:00"
+    "verifie_le": "2027-01-02T11:13+00:00"
   },
   {
     "id": "d9533094f0100a92",
@@ -3667,7 +3667,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Fontaine du Mesly à Créteil (94) : programme neuf du T1 au T2, à partir de 185 000 €. Vendu par Nexity.",
     "promoteur_site": "https://www.nexity.fr",
-    "verifie_le": "2026-12-25T19:39+00:00"
+    "verifie_le": "2027-01-02T11:13+00:00"
   },
   {
     "id": "0a8fc1986e91fc6c",
@@ -3691,7 +3691,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez Les Bosquets du Roi - Maisons 2 à Versailles (78) : programme neuf, à partir de 665 000 €. Vendu par Icade Promotion.",
     "promoteur_site": "http://www.icade-immobilier.com",
-    "verifie_le": "2026-12-25T19:39+00:00"
+    "verifie_le": "2027-01-02T11:13+00:00"
   },
   {
     "id": "deb0d369beff7907",
@@ -3715,7 +3715,7 @@
     "promoteur_type": "promoteur",
     "texte": "Découvrez L'Allée des Roses à Versailles (78) : programme neuf du T2 au T5, à partir de 295 500 €. Vendu par Icade Promotion.",
     "promoteur_site": "http://www.icade-immobilier.com",
-    "verifie_le": "2026-12-25T23:48+00:00"
+    "verifie_le": "2027-01-02T11:13+00:00"
   },
   {
     "id": "4f21db92474b2c72",
@@ -15967,7 +15967,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Carré Noyer - Appartements à Bondoufle (91) : programme neuf du T2 au T3, à partir de 180 500 €. Vendu par Nexity.",
-    "verifie_le": "2026-12-25T19:39+00:00",
+    "verifie_le": "2027-01-02T11:13+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -15992,7 +15992,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Pavillon Lakanal à Sceaux (92) : programme neuf du T1 au T5, à partir de 315 000 €. Vendu par Quartus.",
-    "verifie_le": "2026-12-25T19:39+00:00",
+    "verifie_le": "2027-01-02T11:13+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -16017,7 +16017,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Villa Mansart à Beauchamp (95) : programme neuf du T2 au T3, à partir de 261 000 €. Vendu par VINCI Immobilier Promotion.",
-    "verifie_le": "2026-12-25T19:39+00:00",
+    "verifie_le": "2027-01-02T11:13+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -16042,7 +16042,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Jardin d'Amsterdam à Montévrain (77) : programme neuf du T2 au T5, à partir de 262 700 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-25T19:39+00:00",
+    "verifie_le": "2027-01-02T11:13+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -16067,7 +16067,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Les Jardins Fajon à Villetaneuse (93) : programme neuf du T2 au T4, à partir de 219 000 €. Vendu par Nexity.",
-    "verifie_le": "2026-12-25T19:39+00:00",
+    "verifie_le": "2027-01-02T11:13+00:00",
     "promoteur_site": "https://www.nexity.fr",
     "tags": [
       "autre"
@@ -16092,7 +16092,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Promenade Campus à Cachan (94) : programme neuf du T2 au T4, à partir de 244 000 €. Vendu par Cogedim.",
-    "verifie_le": "2026-12-25T19:39+00:00",
+    "verifie_le": "2027-01-02T11:13+00:00",
     "promoteur_site": "https://cogedim.com",
     "tags": [
       "autre"
@@ -16117,7 +16117,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Domaine du Cèdre à Saint-Martin-du-Tertre (95) : programme neuf du T1 au T4, à partir de 176 100 €. Vendu par Les Nouveaux Constructeurs.",
-    "verifie_le": "2026-12-25T19:39+00:00",
+    "verifie_le": "2027-01-02T11:13+00:00",
     "promoteur_site": "https://lnc.fr",
     "tags": [
       "autre"
@@ -16142,7 +16142,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Le Clos de Lisle - BRS à Poissy (78) : programme neuf du T3 au T5, à partir de 214 000 €. Vendu par Emerige.",
-    "verifie_le": "2026-12-25T19:39+00:00",
+    "verifie_le": "2027-01-02T11:13+00:00",
     "promoteur_site": "https://www.emerige.com",
     "tags": [
       "autre"
@@ -16167,7 +16167,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Rue de Sercq à Le Plessis Robinson (92) : programme neuf du T1 au T5, à partir de 225 000 €. Vendu par Emerige.",
-    "verifie_le": "2026-12-25T19:39+00:00",
+    "verifie_le": "2027-01-02T11:13+00:00",
     "promoteur_site": "https://www.emerige.com",
     "tags": [
       "autre"
@@ -16192,7 +16192,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Quartier de la Roseraie à L'Hay-les-Roses (94) : programme neuf du T1 au T5, à partir de 222 000 €. Vendu par Emerige.",
-    "verifie_le": "2026-12-25T19:39+00:00",
+    "verifie_le": "2027-01-02T11:13+00:00",
     "promoteur_site": "https://www.emerige.com",
     "tags": [
       "autre"
@@ -16217,7 +16217,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Salomé à Le Plessis Robinson (92) : programme neuf du T2 au T5, à partir de 293 000 €. Vendu par Icade Promotion.",
-    "verifie_le": "2026-12-25T19:39+00:00",
+    "verifie_le": "2027-01-02T11:13+00:00",
     "promoteur_site": "http://www.icade-immobilier.com",
     "tags": [
       "autre"
@@ -16242,7 +16242,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Chrysalis à Cachan (94) : programme neuf du T2 au T5, à partir de 297 000 €. Vendu par Demathieu Bard Immobilier.",
-    "verifie_le": "2026-12-25T19:39+00:00",
+    "verifie_le": "2027-01-02T11:13+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -16267,7 +16267,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Domaine des Longs Champs à Houdan (78) : programme neuf T3, à partir de 233 000 €. Vendu par Kaufman Et Broad.",
-    "verifie_le": "2026-12-25T19:39+00:00",
+    "verifie_le": "2027-01-02T11:13+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -20845,7 +20845,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Résidence La Passerelle à Melun (77) : programme neuf du T1 au T3, à partir de 145 000 €. Vendu par Stradim.",
-    "verifie_le": "2026-12-25T19:39+00:00",
+    "verifie_le": "2027-01-02T11:13+00:00",
     "promoteur_site": null,
     "alerte_envoyee": false,
     "tags": [
@@ -20871,7 +20871,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Rue Pierre Chapitre 5 à Saint-Ouen-sur-Seine (93) : programme neuf du T2 au T4, à partir de 384 754 €. Vendu par Emerige.",
-    "verifie_le": "2026-12-25T19:39+00:00",
+    "verifie_le": "2027-01-02T11:13+00:00",
     "promoteur_site": "https://www.emerige.com",
     "alerte_envoyee": false,
     "tags": [
@@ -20897,7 +20897,7 @@
     "enrichi": true,
     "origine": "catalogue",
     "texte": "Découvrez Par Nature ... à Nanterre (92) : programme neuf. Vendu par Demathieu Bard Immobilier.",
-    "verifie_le": "2026-12-25T19:39+00:00",
+    "verifie_le": "2027-01-02T11:13+00:00",
     "promoteur_site": null,
     "tags": [
       "autre"
@@ -30475,7 +30475,7 @@
     "enrichi": true,
     "origine": "alerte",
     "texte": "Découvrez Lexington à Nanterre (92) : programme neuf du T2 au T4, à partir de 280 000 €. Vendu par Marignan.",
-    "verifie_le": "2026-12-25T19:39+00:00",
+    "verifie_le": "2027-01-02T11:13+00:00",
     "promoteur_site": "https://marignan-immobilier.com",
     "alerte_envoyee": false,
     "tags": [
@@ -33507,5 +33507,167 @@
     ],
     "promoteur_cle": "demathieu-bard-immobilier",
     "promoteur_type": "promoteur"
+  },
+  {
+    "id": "15803daf22b31cc1",
+    "nom": "Agora Initio",
+    "lieu": "Jouy le Moutier (95)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/jouy-le-moutier-95/273706469/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "Offre spéciale",
+    "statut": "nouvelle opportunité",
+    "date_publication": null,
+    "extrait": "Offre spéciale Agora Initio Jouy-le-Moutier Du studio au 4 pièces à partir de 169 000 € Terrasse Balcon Parking AGORA INITIO : appartements neufs du studio au 4 pièces à Jouy-le-Moutier (95). Bénéficiez de notre OFFRE DE LANCEMENT pour DEVENIR PROPRIÉTAIRE à JOUY-LE-MOUTIER : frais de notaire offert",
+    "numero": 273706469,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2027-01-02T11:13+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "nouvelle opportunité",
+      "frais_offerts"
+    ]
+  },
+  {
+    "id": "45fe0a6ca34945d9",
+    "nom": "SAINT DENIS - LES VENELLES DU LANDY",
+    "lieu": "Saint Denis (93)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/saint-denis-93/247279943/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "Offre spéciale",
+    "statut": "nouvelle opportunité",
+    "date_publication": null,
+    "extrait": "Offre spéciale SAINT DENIS - LES VENELLES DU LANDY Saint-Denis Du 2 pièces au 5 pièces à partir de 259 000 € Jardin Terrasse Balcon Parking Ascenseur Démarrage des travaux ! Profitez d'une remise jusqu'à 15 000 €* ! Au cœur d'un futur parc boisé de plus de 6 000 m², la nouvelle résidence Les Venelle",
+    "numero": 247279943,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2027-01-02T11:13+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "nouvelle opportunité"
+    ]
+  },
+  {
+    "id": "7fd538ae5171fc19",
+    "nom": "Le Hameau des Impressionnistes",
+    "lieu": "Bougival (78)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/bougival-78/287772847/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "Le Hameau des Impressionnistes Bougival Du 5 pièces au 7 pièces à partir de 1 210 000 € Terrasse Balcon Au cœur de Bougival, découvrez un domaine intimiste composé de seulement trois maisons neuves et d'une belle demeure existante , nichées dans un environnement verdoyant et préservé . Implantées [.",
+    "numero": 287772847,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2027-01-02T11:13+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "autre"
+    ]
+  },
+  {
+    "id": "11a549d438919f28",
+    "nom": "CrescendÔ",
+    "lieu": "Noisy le Sec (93)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/noisy-le-sec-93/281108411/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "CrescendÔ Noisy-le-Sec Du studio au 4 pièces à partir de 159 000 € Jardin Terrasse Balcon Parking Ascenseur À quelques pas du canal de l'Ourcq et tout proche de la gare de Noisy-le-Sec , cette nouvelle résidence Kaufman & Broad s'inscrit au cœur d'un quartier en pleine transformation . Son architect",
+    "numero": 281108411,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2027-01-02T11:13+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "autre"
+    ]
+  },
+  {
+    "id": "94fab0b2b756bdca",
+    "nom": "Le Clos D'Agathe",
+    "lieu": "Sannois (95)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/sannois-95/288221205/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "Lancement commercial",
+    "statut": "avant-première",
+    "date_publication": null,
+    "extrait": "Le Clos D'Agathe Sannois Du 2 pièces au 5 pièces à partir de 239 000 € Terrasse Ascenseur Adapté PMR Digicode Lancement commercial en avant-première – Le Clos d’Agathe à Sannois Découvrez en exclusivité cette nouvelle réalisation et bénéficiez des avantages du lancement commercial pour sélectionner ",
+    "numero": 288221205,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2027-01-02T11:13+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "avant-première"
+    ]
+  },
+  {
+    "id": "0cfc118340189499",
+    "nom": "BELLE PLACE",
+    "lieu": "Arcueil (94)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/arcueil-94/274721901/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "nouvelle opportunité",
+    "date_publication": null,
+    "extrait": "BELLE PLACE Arcueil Appartement 2 pièces 290 000 € Ascenseur Digicode DERNIÈRE OPPORTUNITÉ ! DERNIER APPARTEMENT T2 NEUF DISPONIBLE À ARCUEIL ! Et si vous deveniez propriétaire de votre appartement neuf avec terrasse à Arcueil ? Dernière opportunité pour devenir [...]",
+    "numero": 274721901,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2027-01-02T11:13+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "nouvelle opportunité"
+    ]
+  },
+  {
+    "id": "2e2b48fe3e289ac7",
+    "nom": "Le Parc des Vignes",
+    "lieu": "Saint Thibault des Vignes (77)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/saint-thibault-des-vignes-77/247433189/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "",
+    "statut": "autre",
+    "date_publication": null,
+    "extrait": "Le Parc des Vignes Saint-Thibault-des-Vignes Appartements 3 pièces à partir de 265 000 € Jardin Terrasse Balcon Cave Parking Kaufman & Broad signe une nouvelle résidence neuve de standing , alliant architecture classique et forte performance énergétique . Cette adresse privilégiée propose des appart",
+    "numero": 247433189,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2027-01-02T11:13+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "autre"
+    ]
+  },
+  {
+    "id": "9fdc3728f906d260",
+    "nom": "Very design",
+    "lieu": "Villejuif (94)",
+    "lien": "https://www.selogerneuf.com/annonces/neuf/programme/villejuif-94/292345553/#m=classified_search_results_classified_classified_detail_S",
+    "mention": "Offre spéciale",
+    "statut": "nouvelle opportunité",
+    "date_publication": null,
+    "extrait": "Offre spéciale Very design Villejuif Appartement 3 pièces 367 700 € Balcon Ascenseur FRAIS DE NOTAIRE OFFERTS * Idéalement située aux portes de Paris et sublimée par le parc départemental des Hautes-Bruyères, Villejuif coche toutes les cases d'une ville où il fait bon vivre : [...]",
+    "numero": 292345553,
+    "source": "SeLoger Neuf (Île-de-France)",
+    "detecte_le": "2027-01-02T11:13+00:00",
+    "contacts": [],
+    "enrichi": false,
+    "promoteur": "à identifier",
+    "origine": "catalogue",
+    "tags": [
+      "nouvelle opportunité",
+      "frais_offerts"
+    ]
   }
 ]
