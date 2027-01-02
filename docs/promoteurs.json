@@ -26,7 +26,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2027-01-01T22:37+00:00",
+    "maj": "2027-01-02T03:13+00:00",
     "type": "promoteur"
   },
   "cogedim": {
@@ -321,7 +321,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2027-01-01T22:37+00:00",
+    "maj": "2027-01-02T03:13+00:00",
     "type": "promoteur"
   },
   "eiffage-immobilier": {
@@ -544,7 +544,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2027-01-01T22:37+00:00",
+    "maj": "2027-01-02T03:13+00:00",
     "type": "promoteur"
   },
   "emerige": {
@@ -683,7 +683,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2027-01-01T22:37+00:00",
+    "maj": "2027-01-02T03:13+00:00",
     "type": "promoteur"
   },
   "fair-promotion": {
@@ -719,7 +719,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2027-01-01T22:37+00:00",
+    "maj": "2027-01-02T03:13+00:00",
     "type": "promoteur"
   },
   "groupe-edouard-denis": {
@@ -737,7 +737,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2027-01-01T22:37+00:00",
+    "maj": "2027-01-02T03:13+00:00",
     "type": "promoteur"
   },
   "kaufman-broad": {
@@ -774,7 +774,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2027-01-01T22:37+00:00",
+    "maj": "2027-01-02T03:13+00:00",
     "type": "promoteur"
   },
   "legendre-immobilier": {
@@ -792,7 +792,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2027-01-01T22:37+00:00",
+    "maj": "2027-01-02T03:13+00:00",
     "type": "promoteur"
   },
   "lutetia-promotion": {
@@ -816,7 +816,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2027-01-01T22:37+00:00",
+    "maj": "2027-01-02T03:13+00:00",
     "type": "promoteur"
   },
   "les-nouveaux-constructeurs": {
@@ -1585,7 +1585,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2027-01-01T22:37+00:00",
+    "maj": "2027-01-02T03:13+00:00",
     "type": "promoteur"
   },
   "marignan": {
@@ -1970,7 +1970,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2027-01-01T22:37+00:00",
+    "maj": "2027-01-02T03:13+00:00",
     "type": "promoteur"
   },
   "nexity": {
@@ -2505,7 +2505,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2027-01-01T22:37+00:00",
+    "maj": "2027-01-02T03:13+00:00",
     "type": "promoteur"
   },
   "sogeprom-realisations": {
@@ -2523,7 +2523,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2027-01-01T22:37+00:00",
+    "maj": "2027-01-02T03:13+00:00",
     "type": "promoteur"
   },
   "valloire-habitat": {
@@ -2541,7 +2541,7 @@
     "sources": [
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2027-01-01T22:37+00:00",
+    "maj": "2027-01-02T03:13+00:00",
     "type": "promoteur"
   },
   "vinci-immobilier": {
@@ -2602,7 +2602,7 @@
       "SeLoger Neuf (Île-de-France)",
       "Trouver un logement neuf"
     ],
-    "maj": "2027-01-01T22:37+00:00",
+    "maj": "2027-01-02T03:13+00:00",
     "type": "promoteur"
   },
   "simmeo": {
@@ -4283,12 +4283,18 @@
         "lieu": "Node - La Courneuve (93)",
         "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/la-courneuve-programme-node-219186-11636.html",
         "statut": "autre"
+      },
+      {
+        "nom": "Ekla",
+        "lieu": "Ekla - Évry-Courcouronnes (91)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/evry-courcouronnes-programme-ekla-219546-11636.html",
+        "statut": "autre"
       }
     ],
     "sources": [
       "Trouver un logement neuf"
     ],
-    "maj": "2026-11-15T16:19+00:00",
+    "maj": "2027-01-02T03:19+00:00",
     "type": "promoteur"
   },
   "ogic": {
@@ -5213,13 +5219,49 @@
         "lieu": "Villa Elegance - Drancy (93)",
         "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/drancy-programme-villa-elegance-219521-29.html",
         "statut": "autre"
+      },
+      {
+        "nom": "Convergence",
+        "lieu": "Convergence - Tremblay-en-France (93)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/tremblay-en-france-programme-convergence-219563-29.html",
+        "statut": "autre"
+      },
+      {
+        "nom": "Synopsis",
+        "lieu": "Synopsis - Roissy-en-Brie (77)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/roissy-en-brie-programme-synopsis-219562-29.html",
+        "statut": "autre"
+      },
+      {
+        "nom": "L'Edgar (93)",
+        "lieu": "L'Edgar (93) - La",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/la-courneuve-programme-ledgar-93-219556-29.html",
+        "statut": "autre"
+      },
+      {
+        "nom": "Villa Alicia",
+        "lieu": "Villa Alicia - Gagny (93)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/gagny-programme-villa-alicia-219555-29.html",
+        "statut": "autre"
+      },
+      {
+        "nom": "La Clef des Champs (77)",
+        "lieu": "La Clef des Champs (77) - Ch",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/champs-sur-marne-programme-la-clef-des-champs-77-219553-29.html",
+        "statut": "autre"
+      },
+      {
+        "nom": "Galerie Princet",
+        "lieu": "Galerie Princet - Aulnay-sous-Bois (93)",
+        "lien": "https://www.trouver-un-logement-neuf.com/immobilier-neuf/aulnay-sous-bois-programme-galerie-princet-219548-29.html",
+        "statut": "autre"
       }
     ],
     "sources": [
       "Trouver un logement neuf",
       "SeLoger Neuf (Île-de-France)"
     ],
-    "maj": "2027-01-01T08:04+00:00",
+    "maj": "2027-01-02T03:19+00:00",
     "type": "commercialisateur"
   },
   "vinci-immobilier-promotion": {
